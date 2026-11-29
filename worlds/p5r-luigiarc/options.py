@@ -14,6 +14,7 @@ PALACE_KEYS = frozenset({
     "okumura",
     "niijima",
     "shido",
+    "yaldabaoth",
     "maruki",
 })
 
@@ -23,12 +24,12 @@ class GoalPalaces(OptionSet):
     Multiple are allowed and if multiple are specified, all must be cleared to goal
     Clear is sent after the respective boss is defeated.
 
-    Valid names: kamoshida, madarame, kaneshiro, futaba, okumura, niijima, shido, maruki (has issues)
+    Valid names: kamoshida, madarame, kaneshiro, futaba, okumura, niijima, shido, yaldabaoth, maruki (has issues)
     """
 
     display_name = "Goal Palaces"
     valid_keys = PALACE_KEYS
-    default = frozenset({"shido"})
+    default = frozenset({"yaldabaoth"})
 
 
 class MementosChestsPerPath(Range):
@@ -41,7 +42,7 @@ class MementosChestsPerPath(Range):
 
 
 class CompendiumSanity(Toggle):
-    """Adds one AP location for each of the 232 tracked Persona registrations."""
+    """Adds Persona registration checks up to the goal's tier (up to 232)."""
 
     display_name = "Compendium Sanity"
     default = False
@@ -126,7 +127,7 @@ class DeathLinkDamagePercent(Range):
 class DeathLink(BaseDeathLink):
     """Send a DeathLink on a party wipe. Received links apply the configured nonlethal damage."""
 
-    default = True
+    default = False
 
 
 class _InventoryListInput:
@@ -169,7 +170,6 @@ class CategoryItemCount(Range):
     default = 0
 
     def __init__(self, value):
-        # Keep old automatic/true configurations readable without exposing them in templates.
         if value == -1:
             self.value = value
         else:
@@ -232,7 +232,7 @@ class RandomizeConsumables(CategoryItemCount):
     Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
     """
     display_name = "Consumable Pool Count"
-    default = 48
+    default = -1
 
 
 class RandomizeMaterials(CategoryItemCount):

@@ -203,3 +203,6 @@ _speedups.html
 .LSOverride
 Thumbs.db
 [Dd]esktop.ini
+
+worlds/p5r-luigiarc/test/
+worlds/p5r-luigiarc/tools/

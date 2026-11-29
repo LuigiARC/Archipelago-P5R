@@ -45,21 +45,21 @@ Persona 5 Royal (luigiarc):
   # Which Palace clears are required to goal. Multiple are allowed and if multiple are specified, all must be cleared to goal
   # Clear is sent after the respective boss is defeated.
   #
-  # Valid palaces: kamoshida, madarame, kaneshiro, futaba, okumura, niijima, shido, maruki (has issues)
+  # Valid palaces: kamoshida, maarame, kaneshiro, futaba, okumura, niijima, shido, yaldabaoth, maruki
   goal_palaces:
-    - shido
+    - yaldabaoth
 
   # Require registering every tracked Persona. This can also be combined with Palace goals.
   goal_compendium:
     "false": 50
     "true": 0
 
-  # Add 232 Persona registration checks.
+  # Add Persona registration checks up to the palace tier (up to 232).
   compendium_sanity:
     "false": 50
     "true": 0
 
-  # Range 0–500. Shop checks unlock across the eight Palace-access tiers.
+  # Range 0–500. Shop checks unlock across the Palace-access tiers up to the goal.
   shop_item_count:
     20: 50
     random: 0
@@ -120,8 +120,8 @@ Persona 5 Royal (luigiarc):
 
   # Send a DeathLink when the party is wiped.
   death_link:
-    "false": 0
-    "true": 50
+    "false": 50
+    "true": 0
 
   # Percentage of each active party member's maximum HP removed by a received DeathLink.
   # Damage cannot reduce a living member below 1 HP
@@ -137,7 +137,6 @@ Persona 5 Royal (luigiarc):
   ###########################
 
   # Counts allow duplicates and must fit available reward slots.
-  # Defaults fill 163 inventory slots. (other 68 include progression items, party recruits, party-level rewards to add up to default 231 total locations)
 
   # 195 items. Example: Rebel Knife. Set to 0 to disable.
   randomize_melee_weapons:
@@ -173,7 +172,8 @@ Persona 5 Royal (luigiarc):
 
   # 551 items. Example: Soma. Set to 0 to disable.
   randomize_consumables:
-    48: 50
+    automatic: 50
+    10: 0
     random: 0
     random-low: 0
     random-high: 0
