@@ -163,7 +163,7 @@ class StartingInventoryFromPool(_InventoryListInput, StartInventoryPool):
 
 class CategoryItemCount(Range):
     """Category reward count. Set to 0 to disable.
-    Exact counts sample with replacement and exclude bundles containing this category.
+    Only one copy of each weapon or armor item per character who can equip it.
     """
     range_start = 0
     range_end = 500
@@ -193,7 +193,8 @@ class CategoryItemCount(Range):
 class RandomizeMeleeWeapons(CategoryItemCount):
     """Individual melee weapon rewards: set to 0 to disable (range 0–500).
     195 individual items. Example: Rebel Knife.
-    Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
+    One weapon in the pool possible per character who can equip them.
+
     """
     display_name = "Melee Weapon Pool Count"
     default = 20
@@ -202,7 +203,7 @@ class RandomizeMeleeWeapons(CategoryItemCount):
 class RandomizeGuns(CategoryItemCount):
     """Individual gun rewards: set to 0 to disable (range 0–500).
     106 individual items. Example: Tkachev.
-    Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
+    One weapon in the pool possible per character who can equip them.
     """
     display_name = "Gun Pool Count"
     default = 15
@@ -211,7 +212,7 @@ class RandomizeGuns(CategoryItemCount):
 class RandomizeArmor(CategoryItemCount):
     """Individual armor rewards: set to 0 to disable (range 0–500).
     200 individual items. Example: Dark Undershirt.
-    Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
+    One copy per character who can equip it
     """
     display_name = "Armor Pool Count"
     default = 25

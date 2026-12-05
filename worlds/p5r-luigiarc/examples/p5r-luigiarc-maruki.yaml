@@ -136,8 +136,6 @@ Persona 5 Royal (luigiarc):
   # Item & Location Options #
   ###########################
 
-  # Counts allow duplicates and must fit available reward slots.
-
   # 195 items. Example: Rebel Knife. Set to 0 to disable.
   randomize_melee_weapons:
     23: 50

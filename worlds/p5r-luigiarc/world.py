@@ -1,3 +1,4 @@
+from collections import Counter
 from collections.abc import Mapping
 import hashlib
 from typing import Any
@@ -55,6 +56,16 @@ INVENTORY_REWARDS = {
 NATIVE_ITEM_CATEGORIES = {
     item["contents"][0]["item_id"]: item["category"]
     for item in TV_BUNDLE_DOCUMENT["native_items"]
+}
+EQUIPMENT_ITEM_LIMITS = {
+    item["contents"][0]["item_id"]: item["stats"]["equippable_users"].bit_count()
+    for item in TV_BUNDLE_DOCUMENT["native_items"]
+    if item["category"] in {"melee_weapon", "ranged_weapon", "armor"}
+}
+EQUIPMENT_REWARD_CONTENTS = {
+    name: Counter({content["item_id"]: content["count"] for content in item["contents"]
+                   if content["item_id"] in EQUIPMENT_ITEM_LIMITS})
+    for name, item in INVENTORY_REWARDS.items()
 }
 # 0x5052_1001 is reserved for the now unused connectivity token
 TEST_FILLER_NAME = "5,000 Yen"
@@ -383,15 +394,40 @@ class Persona5RoyalWorld(World):
                 "Lower category counts or add checks (shops, Mementos chests, Compendium Sanity)."
             )
         rewards = []
+        equipment_counts = Counter()
         for category, count in requested.items():
             candidates = tuple(item["name"] for item in TV_BUNDLE_DOCUMENT["native_items"]
                                if item["category"] == category and item["name"] in RANDOMIZED_NATIVE_ITEMS)
             useful = tuple(name for name in candidates if INVENTORY_REWARDS[name]["classification"] == "useful")
             candidates = useful or candidates
-            rewards.extend(self.random.choices(candidates, k=count))
+            # prevent duplicates for weapons and armor, since only one copy per character can be equipped
+            if category in {"melee_weapon", "ranged_weapon", "armor"}:
+                candidates = tuple(name for name in candidates
+                                   for _ in range(EQUIPMENT_ITEM_LIMITS[
+                                       INVENTORY_REWARDS[name]["contents"][0]["item_id"]]))
+                if count > len(candidates):
+                    raise OptionError(
+                        f"{self.player_name}: {ITEM_CATEGORY_OPTIONS[category]} requests {count} equipment items, "
+                        f"but only {len(candidates)} copies can be equipped. Lower the count "
+                        "or use automatic to fill remaining slots with other rewards."
+                    )
+                selected = self.random.sample(candidates, k=count)
+            else:
+                selected = self.random.choices(candidates, k=count)
+            rewards.extend(selected)
+            for name in selected:
+                equipment_counts.update(EQUIPMENT_REWARD_CONTENTS[name])
         exact_count = len(rewards)
-        rewards.extend(self.random.choices(self.reward_item_names(automatic_only=True),
-                                          k=reward_count - exact_count))
+        candidates = self.reward_item_names(automatic_only=True)
+        for _ in range(reward_count - exact_count):
+            name = self.random.choices(candidates or (TEST_FILLER_NAME,), k=1)[0]
+            rewards.append(name)
+            contents = EQUIPMENT_REWARD_CONTENTS.get(name)
+            if contents:
+                equipment_counts.update(contents)
+                candidates = tuple(candidate for candidate in candidates
+                                   if all(equipment_counts[item_id] + count <= EQUIPMENT_ITEM_LIMITS[item_id]
+                                          for item_id, count in EQUIPMENT_REWARD_CONTENTS[candidate].items()))
         # Only automatic slots may be replaced with filler: explicit quotas stay intact.
         excluded_count = sum(location.name in self.options.exclude_locations.value
                              for location in self.multiworld.get_locations(self.player))
