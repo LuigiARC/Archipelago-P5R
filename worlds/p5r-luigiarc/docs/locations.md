@@ -355,166 +355,886 @@ The default world creates 265 checks: 134 Palace/finale chests, 16 Palace/card c
 | Mementos - Qimranut Chest #18 | 1347552273 | 0x50520411 | Mementos chest | Qimranut; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
 | Mementos - Qimranut Chest #19 | 1347552274 | 0x50520412 | Mementos chest | Qimranut; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
 | Mementos - Qimranut Chest #20 | 1347552275 | 0x50520413 | Mementos chest | Qimranut; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
-| Mementos - Aiyatsbus Chest #1 | 1347552276 | 0x50520414 | Mementos chest | Aiyatsbus; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
-| Mementos - Aiyatsbus Chest #2 | 1347552277 | 0x50520415 | Mementos chest | Aiyatsbus; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
-| Mementos - Aiyatsbus Chest #3 | 1347552278 | 0x50520416 | Mementos chest | Aiyatsbus; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
-| Mementos - Aiyatsbus Chest #4 | 1347552279 | 0x50520417 | Mementos chest | Aiyatsbus; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
-| Mementos - Aiyatsbus Chest #5 | 1347552280 | 0x50520418 | Mementos chest | Aiyatsbus; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
-| Mementos - Aiyatsbus Chest #6 | 1347552281 | 0x50520419 | Mementos chest | Aiyatsbus; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
-| Mementos - Aiyatsbus Chest #7 | 1347552282 | 0x5052041A | Mementos chest | Aiyatsbus; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
-| Mementos - Aiyatsbus Chest #8 | 1347552283 | 0x5052041B | Mementos chest | Aiyatsbus; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
-| Mementos - Aiyatsbus Chest #9 | 1347552284 | 0x5052041C | Mementos chest | Aiyatsbus; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
-| Mementos - Aiyatsbus Chest #10 | 1347552285 | 0x5052041D | Mementos chest | Aiyatsbus; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
-| Mementos - Aiyatsbus Chest #11 | 1347552286 | 0x5052041E | Mementos chest | Aiyatsbus; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
-| Mementos - Aiyatsbus Chest #12 | 1347552287 | 0x5052041F | Mementos chest | Aiyatsbus; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
-| Mementos - Aiyatsbus Chest #13 | 1347552288 | 0x50520420 | Mementos chest | Aiyatsbus; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
-| Mementos - Aiyatsbus Chest #14 | 1347552289 | 0x50520421 | Mementos chest | Aiyatsbus; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
-| Mementos - Aiyatsbus Chest #15 | 1347552290 | 0x50520422 | Mementos chest | Aiyatsbus; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
-| Mementos - Aiyatsbus Chest #16 | 1347552291 | 0x50520423 | Mementos chest | Aiyatsbus; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
-| Mementos - Aiyatsbus Chest #17 | 1347552292 | 0x50520424 | Mementos chest | Aiyatsbus; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
-| Mementos - Aiyatsbus Chest #18 | 1347552293 | 0x50520425 | Mementos chest | Aiyatsbus; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
-| Mementos - Aiyatsbus Chest #19 | 1347552294 | 0x50520426 | Mementos chest | Aiyatsbus; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
-| Mementos - Aiyatsbus Chest #20 | 1347552295 | 0x50520427 | Mementos chest | Aiyatsbus; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
-| Mementos - Chemdah Chest #1 | 1347552296 | 0x50520428 | Mementos chest | Chemdah; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
-| Mementos - Chemdah Chest #2 | 1347552297 | 0x50520429 | Mementos chest | Chemdah; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
-| Mementos - Chemdah Chest #3 | 1347552298 | 0x5052042A | Mementos chest | Chemdah; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
-| Mementos - Chemdah Chest #4 | 1347552299 | 0x5052042B | Mementos chest | Chemdah; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
-| Mementos - Chemdah Chest #5 | 1347552300 | 0x5052042C | Mementos chest | Chemdah; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
-| Mementos - Chemdah Chest #6 | 1347552301 | 0x5052042D | Mementos chest | Chemdah; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
-| Mementos - Chemdah Chest #7 | 1347552302 | 0x5052042E | Mementos chest | Chemdah; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
-| Mementos - Chemdah Chest #8 | 1347552303 | 0x5052042F | Mementos chest | Chemdah; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
-| Mementos - Chemdah Chest #9 | 1347552304 | 0x50520430 | Mementos chest | Chemdah; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
-| Mementos - Chemdah Chest #10 | 1347552305 | 0x50520431 | Mementos chest | Chemdah; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
-| Mementos - Chemdah Chest #11 | 1347552306 | 0x50520432 | Mementos chest | Chemdah; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
-| Mementos - Chemdah Chest #12 | 1347552307 | 0x50520433 | Mementos chest | Chemdah; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
-| Mementos - Chemdah Chest #13 | 1347552308 | 0x50520434 | Mementos chest | Chemdah; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
-| Mementos - Chemdah Chest #14 | 1347552309 | 0x50520435 | Mementos chest | Chemdah; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
-| Mementos - Chemdah Chest #15 | 1347552310 | 0x50520436 | Mementos chest | Chemdah; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
-| Mementos - Chemdah Chest #16 | 1347552311 | 0x50520437 | Mementos chest | Chemdah; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
-| Mementos - Chemdah Chest #17 | 1347552312 | 0x50520438 | Mementos chest | Chemdah; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
-| Mementos - Chemdah Chest #18 | 1347552313 | 0x50520439 | Mementos chest | Chemdah; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
-| Mementos - Chemdah Chest #19 | 1347552314 | 0x5052043A | Mementos chest | Chemdah; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
-| Mementos - Chemdah Chest #20 | 1347552315 | 0x5052043B | Mementos chest | Chemdah; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
-| Mementos - Kaitul Chest #1 | 1347552316 | 0x5052043C | Mementos chest | Kaitul; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
-| Mementos - Kaitul Chest #2 | 1347552317 | 0x5052043D | Mementos chest | Kaitul; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
-| Mementos - Kaitul Chest #3 | 1347552318 | 0x5052043E | Mementos chest | Kaitul; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
-| Mementos - Kaitul Chest #4 | 1347552319 | 0x5052043F | Mementos chest | Kaitul; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
-| Mementos - Kaitul Chest #5 | 1347552320 | 0x50520440 | Mementos chest | Kaitul; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
-| Mementos - Kaitul Chest #6 | 1347552321 | 0x50520441 | Mementos chest | Kaitul; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
-| Mementos - Kaitul Chest #7 | 1347552322 | 0x50520442 | Mementos chest | Kaitul; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
-| Mementos - Kaitul Chest #8 | 1347552323 | 0x50520443 | Mementos chest | Kaitul; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
-| Mementos - Kaitul Chest #9 | 1347552324 | 0x50520444 | Mementos chest | Kaitul; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
-| Mementos - Kaitul Chest #10 | 1347552325 | 0x50520445 | Mementos chest | Kaitul; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
-| Mementos - Kaitul Chest #11 | 1347552326 | 0x50520446 | Mementos chest | Kaitul; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
-| Mementos - Kaitul Chest #12 | 1347552327 | 0x50520447 | Mementos chest | Kaitul; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
-| Mementos - Kaitul Chest #13 | 1347552328 | 0x50520448 | Mementos chest | Kaitul; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
-| Mementos - Kaitul Chest #14 | 1347552329 | 0x50520449 | Mementos chest | Kaitul; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
-| Mementos - Kaitul Chest #15 | 1347552330 | 0x5052044A | Mementos chest | Kaitul; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
-| Mementos - Kaitul Chest #16 | 1347552331 | 0x5052044B | Mementos chest | Kaitul; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
-| Mementos - Kaitul Chest #17 | 1347552332 | 0x5052044C | Mementos chest | Kaitul; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
-| Mementos - Kaitul Chest #18 | 1347552333 | 0x5052044D | Mementos chest | Kaitul; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
-| Mementos - Kaitul Chest #19 | 1347552334 | 0x5052044E | Mementos chest | Kaitul; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
-| Mementos - Kaitul Chest #20 | 1347552335 | 0x5052044F | Mementos chest | Kaitul; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
-| Mementos - Akzeriyyuth Chest #1 | 1347552336 | 0x50520450 | Mementos chest | Akzeriyyuth; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
-| Mementos - Akzeriyyuth Chest #2 | 1347552337 | 0x50520451 | Mementos chest | Akzeriyyuth; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
-| Mementos - Akzeriyyuth Chest #3 | 1347552338 | 0x50520452 | Mementos chest | Akzeriyyuth; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
-| Mementos - Akzeriyyuth Chest #4 | 1347552339 | 0x50520453 | Mementos chest | Akzeriyyuth; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
-| Mementos - Akzeriyyuth Chest #5 | 1347552340 | 0x50520454 | Mementos chest | Akzeriyyuth; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
-| Mementos - Akzeriyyuth Chest #6 | 1347552341 | 0x50520455 | Mementos chest | Akzeriyyuth; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
-| Mementos - Akzeriyyuth Chest #7 | 1347552342 | 0x50520456 | Mementos chest | Akzeriyyuth; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
-| Mementos - Akzeriyyuth Chest #8 | 1347552343 | 0x50520457 | Mementos chest | Akzeriyyuth; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
-| Mementos - Akzeriyyuth Chest #9 | 1347552344 | 0x50520458 | Mementos chest | Akzeriyyuth; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
-| Mementos - Akzeriyyuth Chest #10 | 1347552345 | 0x50520459 | Mementos chest | Akzeriyyuth; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
-| Mementos - Akzeriyyuth Chest #11 | 1347552346 | 0x5052045A | Mementos chest | Akzeriyyuth; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
-| Mementos - Akzeriyyuth Chest #12 | 1347552347 | 0x5052045B | Mementos chest | Akzeriyyuth; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
-| Mementos - Akzeriyyuth Chest #13 | 1347552348 | 0x5052045C | Mementos chest | Akzeriyyuth; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
-| Mementos - Akzeriyyuth Chest #14 | 1347552349 | 0x5052045D | Mementos chest | Akzeriyyuth; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
-| Mementos - Akzeriyyuth Chest #15 | 1347552350 | 0x5052045E | Mementos chest | Akzeriyyuth; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
-| Mementos - Akzeriyyuth Chest #16 | 1347552351 | 0x5052045F | Mementos chest | Akzeriyyuth; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
-| Mementos - Akzeriyyuth Chest #17 | 1347552352 | 0x50520460 | Mementos chest | Akzeriyyuth; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
-| Mementos - Akzeriyyuth Chest #18 | 1347552353 | 0x50520461 | Mementos chest | Akzeriyyuth; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
-| Mementos - Akzeriyyuth Chest #19 | 1347552354 | 0x50520462 | Mementos chest | Akzeriyyuth; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
-| Mementos - Akzeriyyuth Chest #20 | 1347552355 | 0x50520463 | Mementos chest | Akzeriyyuth; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
-| Mementos - Adyeshach Chest #1 | 1347552356 | 0x50520464 | Mementos chest | Adyeshach; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
-| Mementos - Adyeshach Chest #2 | 1347552357 | 0x50520465 | Mementos chest | Adyeshach; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
-| Mementos - Adyeshach Chest #3 | 1347552358 | 0x50520466 | Mementos chest | Adyeshach; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
-| Mementos - Adyeshach Chest #4 | 1347552359 | 0x50520467 | Mementos chest | Adyeshach; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
-| Mementos - Adyeshach Chest #5 | 1347552360 | 0x50520468 | Mementos chest | Adyeshach; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
-| Mementos - Adyeshach Chest #6 | 1347552361 | 0x50520469 | Mementos chest | Adyeshach; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
-| Mementos - Adyeshach Chest #7 | 1347552362 | 0x5052046A | Mementos chest | Adyeshach; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
-| Mementos - Adyeshach Chest #8 | 1347552363 | 0x5052046B | Mementos chest | Adyeshach; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
-| Mementos - Adyeshach Chest #9 | 1347552364 | 0x5052046C | Mementos chest | Adyeshach; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
-| Mementos - Adyeshach Chest #10 | 1347552365 | 0x5052046D | Mementos chest | Adyeshach; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
-| Mementos - Adyeshach Chest #11 | 1347552366 | 0x5052046E | Mementos chest | Adyeshach; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
-| Mementos - Adyeshach Chest #12 | 1347552367 | 0x5052046F | Mementos chest | Adyeshach; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
-| Mementos - Adyeshach Chest #13 | 1347552368 | 0x50520470 | Mementos chest | Adyeshach; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
-| Mementos - Adyeshach Chest #14 | 1347552369 | 0x50520471 | Mementos chest | Adyeshach; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
-| Mementos - Adyeshach Chest #15 | 1347552370 | 0x50520472 | Mementos chest | Adyeshach; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
-| Mementos - Adyeshach Chest #16 | 1347552371 | 0x50520473 | Mementos chest | Adyeshach; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
-| Mementos - Adyeshach Chest #17 | 1347552372 | 0x50520474 | Mementos chest | Adyeshach; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
-| Mementos - Adyeshach Chest #18 | 1347552373 | 0x50520475 | Mementos chest | Adyeshach; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
-| Mementos - Adyeshach Chest #19 | 1347552374 | 0x50520476 | Mementos chest | Adyeshach; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
-| Mementos - Adyeshach Chest #20 | 1347552375 | 0x50520477 | Mementos chest | Adyeshach; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
-| Mementos - Sheriruth Chest #1 | 1347552376 | 0x50520478 | Mementos chest | Sheriruth; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
-| Mementos - Sheriruth Chest #2 | 1347552377 | 0x50520479 | Mementos chest | Sheriruth; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
-| Mementos - Sheriruth Chest #3 | 1347552378 | 0x5052047A | Mementos chest | Sheriruth; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
-| Mementos - Sheriruth Chest #4 | 1347552379 | 0x5052047B | Mementos chest | Sheriruth; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
-| Mementos - Sheriruth Chest #5 | 1347552380 | 0x5052047C | Mementos chest | Sheriruth; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
-| Mementos - Sheriruth Chest #6 | 1347552381 | 0x5052047D | Mementos chest | Sheriruth; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
-| Mementos - Sheriruth Chest #7 | 1347552382 | 0x5052047E | Mementos chest | Sheriruth; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
-| Mementos - Sheriruth Chest #8 | 1347552383 | 0x5052047F | Mementos chest | Sheriruth; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
-| Mementos - Sheriruth Chest #9 | 1347552384 | 0x50520480 | Mementos chest | Sheriruth; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
-| Mementos - Sheriruth Chest #10 | 1347552385 | 0x50520481 | Mementos chest | Sheriruth; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
-| Mementos - Sheriruth Chest #11 | 1347552386 | 0x50520482 | Mementos chest | Sheriruth; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
-| Mementos - Sheriruth Chest #12 | 1347552387 | 0x50520483 | Mementos chest | Sheriruth; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
-| Mementos - Sheriruth Chest #13 | 1347552388 | 0x50520484 | Mementos chest | Sheriruth; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
-| Mementos - Sheriruth Chest #14 | 1347552389 | 0x50520485 | Mementos chest | Sheriruth; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
-| Mementos - Sheriruth Chest #15 | 1347552390 | 0x50520486 | Mementos chest | Sheriruth; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
-| Mementos - Sheriruth Chest #16 | 1347552391 | 0x50520487 | Mementos chest | Sheriruth; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
-| Mementos - Sheriruth Chest #17 | 1347552392 | 0x50520488 | Mementos chest | Sheriruth; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
-| Mementos - Sheriruth Chest #18 | 1347552393 | 0x50520489 | Mementos chest | Sheriruth; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
-| Mementos - Sheriruth Chest #19 | 1347552394 | 0x5052048A | Mementos chest | Sheriruth; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
-| Mementos - Sheriruth Chest #20 | 1347552395 | 0x5052048B | Mementos chest | Sheriruth; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
-| Mementos - Iweleth Chest #1 | 1347552396 | 0x5052048C | Mementos chest | Iweleth; regenerating chest check #1 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #2 | 1347552397 | 0x5052048D | Mementos chest | Iweleth; regenerating chest check #2 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #3 | 1347552398 | 0x5052048E | Mementos chest | Iweleth; regenerating chest check #3 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #4 | 1347552399 | 0x5052048F | Mementos chest | Iweleth; regenerating chest check #4 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #5 | 1347552400 | 0x50520490 | Mementos chest | Iweleth; regenerating chest check #5 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #6 | 1347552401 | 0x50520491 | Mementos chest | Iweleth; regenerating chest check #6 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #7 | 1347552402 | 0x50520492 | Mementos chest | Iweleth; regenerating chest check #7 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #8 | 1347552403 | 0x50520493 | Mementos chest | Iweleth; regenerating chest check #8 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #9 | 1347552404 | 0x50520494 | Mementos chest | Iweleth; regenerating chest check #9 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #10 | 1347552405 | 0x50520495 | Mementos chest | Iweleth; regenerating chest check #10 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #11 | 1347552406 | 0x50520496 | Mementos chest | Iweleth; regenerating chest check #11 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #12 | 1347552407 | 0x50520497 | Mementos chest | Iweleth; regenerating chest check #12 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #13 | 1347552408 | 0x50520498 | Mementos chest | Iweleth; regenerating chest check #13 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #14 | 1347552409 | 0x50520499 | Mementos chest | Iweleth; regenerating chest check #14 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #15 | 1347552410 | 0x5052049A | Mementos chest | Iweleth; regenerating chest check #15 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #16 | 1347552411 | 0x5052049B | Mementos chest | Iweleth; regenerating chest check #16 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #17 | 1347552412 | 0x5052049C | Mementos chest | Iweleth; regenerating chest check #17 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #18 | 1347552413 | 0x5052049D | Mementos chest | Iweleth; regenerating chest check #18 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #19 | 1347552414 | 0x5052049E | Mementos chest | Iweleth; regenerating chest check #19 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #20 | 1347552415 | 0x5052049F | Mementos chest | Iweleth; regenerating chest check #20 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Da'at Chest #1 | 1347552416 | 0x505204A0 | Mementos chest | Da'at; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | No |
-| Mementos - Da'at Chest #2 | 1347552417 | 0x505204A1 | Mementos chest | Da'at; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | No |
-| Mementos - Da'at Chest #3 | 1347552418 | 0x505204A2 | Mementos chest | Da'at; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | No |
-| Mementos - Da'at Chest #4 | 1347552419 | 0x505204A3 | Mementos chest | Da'at; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | No |
-| Mementos - Da'at Chest #5 | 1347552420 | 0x505204A4 | Mementos chest | Da'at; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | No |
-| Mementos - Da'at Chest #6 | 1347552421 | 0x505204A5 | Mementos chest | Da'at; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
-| Mementos - Da'at Chest #7 | 1347552422 | 0x505204A6 | Mementos chest | Da'at; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
-| Mementos - Da'at Chest #8 | 1347552423 | 0x505204A7 | Mementos chest | Da'at; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
-| Mementos - Da'at Chest #9 | 1347552424 | 0x505204A8 | Mementos chest | Da'at; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
-| Mementos - Da'at Chest #10 | 1347552425 | 0x505204A9 | Mementos chest | Da'at; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
-| Mementos - Da'at Chest #11 | 1347552426 | 0x505204AA | Mementos chest | Da'at; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
-| Mementos - Da'at Chest #12 | 1347552427 | 0x505204AB | Mementos chest | Da'at; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
-| Mementos - Da'at Chest #13 | 1347552428 | 0x505204AC | Mementos chest | Da'at; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
-| Mementos - Da'at Chest #14 | 1347552429 | 0x505204AD | Mementos chest | Da'at; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
-| Mementos - Da'at Chest #15 | 1347552430 | 0x505204AE | Mementos chest | Da'at; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
-| Mementos - Da'at Chest #16 | 1347552431 | 0x505204AF | Mementos chest | Da'at; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
-| Mementos - Da'at Chest #17 | 1347552432 | 0x505204B0 | Mementos chest | Da'at; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
-| Mementos - Da'at Chest #18 | 1347552433 | 0x505204B1 | Mementos chest | Da'at; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
-| Mementos - Da'at Chest #19 | 1347552434 | 0x505204B2 | Mementos chest | Da'at; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
-| Mementos - Da'at Chest #20 | 1347552435 | 0x505204B3 | Mementos chest | Da'at; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Qimranut Chest #21 | 1347552276 | 0x50520414 | Mementos chest | Qimranut; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Qimranut Chest #22 | 1347552277 | 0x50520415 | Mementos chest | Qimranut; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Qimranut Chest #23 | 1347552278 | 0x50520416 | Mementos chest | Qimranut; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Qimranut Chest #24 | 1347552279 | 0x50520417 | Mementos chest | Qimranut; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Qimranut Chest #25 | 1347552280 | 0x50520418 | Mementos chest | Qimranut; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Qimranut Chest #26 | 1347552281 | 0x50520419 | Mementos chest | Qimranut; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Qimranut Chest #27 | 1347552282 | 0x5052041A | Mementos chest | Qimranut; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Qimranut Chest #28 | 1347552283 | 0x5052041B | Mementos chest | Qimranut; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Qimranut Chest #29 | 1347552284 | 0x5052041C | Mementos chest | Qimranut; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Qimranut Chest #30 | 1347552285 | 0x5052041D | Mementos chest | Qimranut; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Qimranut Chest #31 | 1347552286 | 0x5052041E | Mementos chest | Qimranut; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Qimranut Chest #32 | 1347552287 | 0x5052041F | Mementos chest | Qimranut; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Qimranut Chest #33 | 1347552288 | 0x50520420 | Mementos chest | Qimranut; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Qimranut Chest #34 | 1347552289 | 0x50520421 | Mementos chest | Qimranut; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Qimranut Chest #35 | 1347552290 | 0x50520422 | Mementos chest | Qimranut; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Qimranut Chest #36 | 1347552291 | 0x50520423 | Mementos chest | Qimranut; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Qimranut Chest #37 | 1347552292 | 0x50520424 | Mementos chest | Qimranut; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Qimranut Chest #38 | 1347552293 | 0x50520425 | Mementos chest | Qimranut; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Qimranut Chest #39 | 1347552294 | 0x50520426 | Mementos chest | Qimranut; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Qimranut Chest #40 | 1347552295 | 0x50520427 | Mementos chest | Qimranut; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Qimranut Chest #41 | 1347552296 | 0x50520428 | Mementos chest | Qimranut; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Qimranut Chest #42 | 1347552297 | 0x50520429 | Mementos chest | Qimranut; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Qimranut Chest #43 | 1347552298 | 0x5052042A | Mementos chest | Qimranut; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Qimranut Chest #44 | 1347552299 | 0x5052042B | Mementos chest | Qimranut; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Qimranut Chest #45 | 1347552300 | 0x5052042C | Mementos chest | Qimranut; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Qimranut Chest #46 | 1347552301 | 0x5052042D | Mementos chest | Qimranut; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Qimranut Chest #47 | 1347552302 | 0x5052042E | Mementos chest | Qimranut; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Qimranut Chest #48 | 1347552303 | 0x5052042F | Mementos chest | Qimranut; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Qimranut Chest #49 | 1347552304 | 0x50520430 | Mementos chest | Qimranut; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Qimranut Chest #50 | 1347552305 | 0x50520431 | Mementos chest | Qimranut; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Qimranut Chest #51 | 1347552306 | 0x50520432 | Mementos chest | Qimranut; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Qimranut Chest #52 | 1347552307 | 0x50520433 | Mementos chest | Qimranut; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Qimranut Chest #53 | 1347552308 | 0x50520434 | Mementos chest | Qimranut; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Qimranut Chest #54 | 1347552309 | 0x50520435 | Mementos chest | Qimranut; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Qimranut Chest #55 | 1347552310 | 0x50520436 | Mementos chest | Qimranut; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Qimranut Chest #56 | 1347552311 | 0x50520437 | Mementos chest | Qimranut; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Qimranut Chest #57 | 1347552312 | 0x50520438 | Mementos chest | Qimranut; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Qimranut Chest #58 | 1347552313 | 0x50520439 | Mementos chest | Qimranut; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Qimranut Chest #59 | 1347552314 | 0x5052043A | Mementos chest | Qimranut; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Qimranut Chest #60 | 1347552315 | 0x5052043B | Mementos chest | Qimranut; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Qimranut Chest #61 | 1347552316 | 0x5052043C | Mementos chest | Qimranut; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Qimranut Chest #62 | 1347552317 | 0x5052043D | Mementos chest | Qimranut; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Qimranut Chest #63 | 1347552318 | 0x5052043E | Mementos chest | Qimranut; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Qimranut Chest #64 | 1347552319 | 0x5052043F | Mementos chest | Qimranut; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Qimranut Chest #65 | 1347552320 | 0x50520440 | Mementos chest | Qimranut; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Qimranut Chest #66 | 1347552321 | 0x50520441 | Mementos chest | Qimranut; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Qimranut Chest #67 | 1347552322 | 0x50520442 | Mementos chest | Qimranut; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Qimranut Chest #68 | 1347552323 | 0x50520443 | Mementos chest | Qimranut; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Qimranut Chest #69 | 1347552324 | 0x50520444 | Mementos chest | Qimranut; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Qimranut Chest #70 | 1347552325 | 0x50520445 | Mementos chest | Qimranut; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Qimranut Chest #71 | 1347552326 | 0x50520446 | Mementos chest | Qimranut; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Qimranut Chest #72 | 1347552327 | 0x50520447 | Mementos chest | Qimranut; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Qimranut Chest #73 | 1347552328 | 0x50520448 | Mementos chest | Qimranut; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Qimranut Chest #74 | 1347552329 | 0x50520449 | Mementos chest | Qimranut; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Qimranut Chest #75 | 1347552330 | 0x5052044A | Mementos chest | Qimranut; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Qimranut Chest #76 | 1347552331 | 0x5052044B | Mementos chest | Qimranut; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Qimranut Chest #77 | 1347552332 | 0x5052044C | Mementos chest | Qimranut; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Qimranut Chest #78 | 1347552333 | 0x5052044D | Mementos chest | Qimranut; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Qimranut Chest #79 | 1347552334 | 0x5052044E | Mementos chest | Qimranut; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Qimranut Chest #80 | 1347552335 | 0x5052044F | Mementos chest | Qimranut; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Qimranut Chest #81 | 1347552336 | 0x50520450 | Mementos chest | Qimranut; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Qimranut Chest #82 | 1347552337 | 0x50520451 | Mementos chest | Qimranut; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Qimranut Chest #83 | 1347552338 | 0x50520452 | Mementos chest | Qimranut; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Qimranut Chest #84 | 1347552339 | 0x50520453 | Mementos chest | Qimranut; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Qimranut Chest #85 | 1347552340 | 0x50520454 | Mementos chest | Qimranut; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Qimranut Chest #86 | 1347552341 | 0x50520455 | Mementos chest | Qimranut; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Qimranut Chest #87 | 1347552342 | 0x50520456 | Mementos chest | Qimranut; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Qimranut Chest #88 | 1347552343 | 0x50520457 | Mementos chest | Qimranut; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Qimranut Chest #89 | 1347552344 | 0x50520458 | Mementos chest | Qimranut; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Qimranut Chest #90 | 1347552345 | 0x50520459 | Mementos chest | Qimranut; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Qimranut Chest #91 | 1347552346 | 0x5052045A | Mementos chest | Qimranut; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Qimranut Chest #92 | 1347552347 | 0x5052045B | Mementos chest | Qimranut; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Qimranut Chest #93 | 1347552348 | 0x5052045C | Mementos chest | Qimranut; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Qimranut Chest #94 | 1347552349 | 0x5052045D | Mementos chest | Qimranut; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Qimranut Chest #95 | 1347552350 | 0x5052045E | Mementos chest | Qimranut; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Qimranut Chest #96 | 1347552351 | 0x5052045F | Mementos chest | Qimranut; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Qimranut Chest #97 | 1347552352 | 0x50520460 | Mementos chest | Qimranut; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Qimranut Chest #98 | 1347552353 | 0x50520461 | Mementos chest | Qimranut; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Qimranut Chest #99 | 1347552354 | 0x50520462 | Mementos chest | Qimranut; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Qimranut Chest #100 | 1347552355 | 0x50520463 | Mementos chest | Qimranut; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
+| Mementos - Aiyatsbus Chest #1 | 1347552356 | 0x50520464 | Mementos chest | Aiyatsbus; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
+| Mementos - Aiyatsbus Chest #2 | 1347552357 | 0x50520465 | Mementos chest | Aiyatsbus; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
+| Mementos - Aiyatsbus Chest #3 | 1347552358 | 0x50520466 | Mementos chest | Aiyatsbus; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
+| Mementos - Aiyatsbus Chest #4 | 1347552359 | 0x50520467 | Mementos chest | Aiyatsbus; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
+| Mementos - Aiyatsbus Chest #5 | 1347552360 | 0x50520468 | Mementos chest | Aiyatsbus; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
+| Mementos - Aiyatsbus Chest #6 | 1347552361 | 0x50520469 | Mementos chest | Aiyatsbus; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
+| Mementos - Aiyatsbus Chest #7 | 1347552362 | 0x5052046A | Mementos chest | Aiyatsbus; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
+| Mementos - Aiyatsbus Chest #8 | 1347552363 | 0x5052046B | Mementos chest | Aiyatsbus; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
+| Mementos - Aiyatsbus Chest #9 | 1347552364 | 0x5052046C | Mementos chest | Aiyatsbus; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
+| Mementos - Aiyatsbus Chest #10 | 1347552365 | 0x5052046D | Mementos chest | Aiyatsbus; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
+| Mementos - Aiyatsbus Chest #11 | 1347552366 | 0x5052046E | Mementos chest | Aiyatsbus; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
+| Mementos - Aiyatsbus Chest #12 | 1347552367 | 0x5052046F | Mementos chest | Aiyatsbus; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
+| Mementos - Aiyatsbus Chest #13 | 1347552368 | 0x50520470 | Mementos chest | Aiyatsbus; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
+| Mementos - Aiyatsbus Chest #14 | 1347552369 | 0x50520471 | Mementos chest | Aiyatsbus; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
+| Mementos - Aiyatsbus Chest #15 | 1347552370 | 0x50520472 | Mementos chest | Aiyatsbus; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
+| Mementos - Aiyatsbus Chest #16 | 1347552371 | 0x50520473 | Mementos chest | Aiyatsbus; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
+| Mementos - Aiyatsbus Chest #17 | 1347552372 | 0x50520474 | Mementos chest | Aiyatsbus; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
+| Mementos - Aiyatsbus Chest #18 | 1347552373 | 0x50520475 | Mementos chest | Aiyatsbus; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
+| Mementos - Aiyatsbus Chest #19 | 1347552374 | 0x50520476 | Mementos chest | Aiyatsbus; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
+| Mementos - Aiyatsbus Chest #20 | 1347552375 | 0x50520477 | Mementos chest | Aiyatsbus; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Aiyatsbus Chest #21 | 1347552376 | 0x50520478 | Mementos chest | Aiyatsbus; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Aiyatsbus Chest #22 | 1347552377 | 0x50520479 | Mementos chest | Aiyatsbus; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Aiyatsbus Chest #23 | 1347552378 | 0x5052047A | Mementos chest | Aiyatsbus; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Aiyatsbus Chest #24 | 1347552379 | 0x5052047B | Mementos chest | Aiyatsbus; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Aiyatsbus Chest #25 | 1347552380 | 0x5052047C | Mementos chest | Aiyatsbus; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Aiyatsbus Chest #26 | 1347552381 | 0x5052047D | Mementos chest | Aiyatsbus; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Aiyatsbus Chest #27 | 1347552382 | 0x5052047E | Mementos chest | Aiyatsbus; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Aiyatsbus Chest #28 | 1347552383 | 0x5052047F | Mementos chest | Aiyatsbus; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Aiyatsbus Chest #29 | 1347552384 | 0x50520480 | Mementos chest | Aiyatsbus; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Aiyatsbus Chest #30 | 1347552385 | 0x50520481 | Mementos chest | Aiyatsbus; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Aiyatsbus Chest #31 | 1347552386 | 0x50520482 | Mementos chest | Aiyatsbus; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Aiyatsbus Chest #32 | 1347552387 | 0x50520483 | Mementos chest | Aiyatsbus; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Aiyatsbus Chest #33 | 1347552388 | 0x50520484 | Mementos chest | Aiyatsbus; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Aiyatsbus Chest #34 | 1347552389 | 0x50520485 | Mementos chest | Aiyatsbus; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Aiyatsbus Chest #35 | 1347552390 | 0x50520486 | Mementos chest | Aiyatsbus; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Aiyatsbus Chest #36 | 1347552391 | 0x50520487 | Mementos chest | Aiyatsbus; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Aiyatsbus Chest #37 | 1347552392 | 0x50520488 | Mementos chest | Aiyatsbus; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Aiyatsbus Chest #38 | 1347552393 | 0x50520489 | Mementos chest | Aiyatsbus; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Aiyatsbus Chest #39 | 1347552394 | 0x5052048A | Mementos chest | Aiyatsbus; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Aiyatsbus Chest #40 | 1347552395 | 0x5052048B | Mementos chest | Aiyatsbus; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Aiyatsbus Chest #41 | 1347552396 | 0x5052048C | Mementos chest | Aiyatsbus; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Aiyatsbus Chest #42 | 1347552397 | 0x5052048D | Mementos chest | Aiyatsbus; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Aiyatsbus Chest #43 | 1347552398 | 0x5052048E | Mementos chest | Aiyatsbus; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Aiyatsbus Chest #44 | 1347552399 | 0x5052048F | Mementos chest | Aiyatsbus; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Aiyatsbus Chest #45 | 1347552400 | 0x50520490 | Mementos chest | Aiyatsbus; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Aiyatsbus Chest #46 | 1347552401 | 0x50520491 | Mementos chest | Aiyatsbus; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Aiyatsbus Chest #47 | 1347552402 | 0x50520492 | Mementos chest | Aiyatsbus; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Aiyatsbus Chest #48 | 1347552403 | 0x50520493 | Mementos chest | Aiyatsbus; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Aiyatsbus Chest #49 | 1347552404 | 0x50520494 | Mementos chest | Aiyatsbus; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Aiyatsbus Chest #50 | 1347552405 | 0x50520495 | Mementos chest | Aiyatsbus; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Aiyatsbus Chest #51 | 1347552406 | 0x50520496 | Mementos chest | Aiyatsbus; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Aiyatsbus Chest #52 | 1347552407 | 0x50520497 | Mementos chest | Aiyatsbus; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Aiyatsbus Chest #53 | 1347552408 | 0x50520498 | Mementos chest | Aiyatsbus; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Aiyatsbus Chest #54 | 1347552409 | 0x50520499 | Mementos chest | Aiyatsbus; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Aiyatsbus Chest #55 | 1347552410 | 0x5052049A | Mementos chest | Aiyatsbus; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Aiyatsbus Chest #56 | 1347552411 | 0x5052049B | Mementos chest | Aiyatsbus; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Aiyatsbus Chest #57 | 1347552412 | 0x5052049C | Mementos chest | Aiyatsbus; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Aiyatsbus Chest #58 | 1347552413 | 0x5052049D | Mementos chest | Aiyatsbus; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Aiyatsbus Chest #59 | 1347552414 | 0x5052049E | Mementos chest | Aiyatsbus; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Aiyatsbus Chest #60 | 1347552415 | 0x5052049F | Mementos chest | Aiyatsbus; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Aiyatsbus Chest #61 | 1347552416 | 0x505204A0 | Mementos chest | Aiyatsbus; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Aiyatsbus Chest #62 | 1347552417 | 0x505204A1 | Mementos chest | Aiyatsbus; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Aiyatsbus Chest #63 | 1347552418 | 0x505204A2 | Mementos chest | Aiyatsbus; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Aiyatsbus Chest #64 | 1347552419 | 0x505204A3 | Mementos chest | Aiyatsbus; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Aiyatsbus Chest #65 | 1347552420 | 0x505204A4 | Mementos chest | Aiyatsbus; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Aiyatsbus Chest #66 | 1347552421 | 0x505204A5 | Mementos chest | Aiyatsbus; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Aiyatsbus Chest #67 | 1347552422 | 0x505204A6 | Mementos chest | Aiyatsbus; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Aiyatsbus Chest #68 | 1347552423 | 0x505204A7 | Mementos chest | Aiyatsbus; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Aiyatsbus Chest #69 | 1347552424 | 0x505204A8 | Mementos chest | Aiyatsbus; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Aiyatsbus Chest #70 | 1347552425 | 0x505204A9 | Mementos chest | Aiyatsbus; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Aiyatsbus Chest #71 | 1347552426 | 0x505204AA | Mementos chest | Aiyatsbus; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Aiyatsbus Chest #72 | 1347552427 | 0x505204AB | Mementos chest | Aiyatsbus; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Aiyatsbus Chest #73 | 1347552428 | 0x505204AC | Mementos chest | Aiyatsbus; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Aiyatsbus Chest #74 | 1347552429 | 0x505204AD | Mementos chest | Aiyatsbus; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Aiyatsbus Chest #75 | 1347552430 | 0x505204AE | Mementos chest | Aiyatsbus; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Aiyatsbus Chest #76 | 1347552431 | 0x505204AF | Mementos chest | Aiyatsbus; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Aiyatsbus Chest #77 | 1347552432 | 0x505204B0 | Mementos chest | Aiyatsbus; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Aiyatsbus Chest #78 | 1347552433 | 0x505204B1 | Mementos chest | Aiyatsbus; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Aiyatsbus Chest #79 | 1347552434 | 0x505204B2 | Mementos chest | Aiyatsbus; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Aiyatsbus Chest #80 | 1347552435 | 0x505204B3 | Mementos chest | Aiyatsbus; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Aiyatsbus Chest #81 | 1347552436 | 0x505204B4 | Mementos chest | Aiyatsbus; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Aiyatsbus Chest #82 | 1347552437 | 0x505204B5 | Mementos chest | Aiyatsbus; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Aiyatsbus Chest #83 | 1347552438 | 0x505204B6 | Mementos chest | Aiyatsbus; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Aiyatsbus Chest #84 | 1347552439 | 0x505204B7 | Mementos chest | Aiyatsbus; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Aiyatsbus Chest #85 | 1347552440 | 0x505204B8 | Mementos chest | Aiyatsbus; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Aiyatsbus Chest #86 | 1347552441 | 0x505204B9 | Mementos chest | Aiyatsbus; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Aiyatsbus Chest #87 | 1347552442 | 0x505204BA | Mementos chest | Aiyatsbus; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Aiyatsbus Chest #88 | 1347552443 | 0x505204BB | Mementos chest | Aiyatsbus; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Aiyatsbus Chest #89 | 1347552444 | 0x505204BC | Mementos chest | Aiyatsbus; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Aiyatsbus Chest #90 | 1347552445 | 0x505204BD | Mementos chest | Aiyatsbus; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Aiyatsbus Chest #91 | 1347552446 | 0x505204BE | Mementos chest | Aiyatsbus; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Aiyatsbus Chest #92 | 1347552447 | 0x505204BF | Mementos chest | Aiyatsbus; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Aiyatsbus Chest #93 | 1347552448 | 0x505204C0 | Mementos chest | Aiyatsbus; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Aiyatsbus Chest #94 | 1347552449 | 0x505204C1 | Mementos chest | Aiyatsbus; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Aiyatsbus Chest #95 | 1347552450 | 0x505204C2 | Mementos chest | Aiyatsbus; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Aiyatsbus Chest #96 | 1347552451 | 0x505204C3 | Mementos chest | Aiyatsbus; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Aiyatsbus Chest #97 | 1347552452 | 0x505204C4 | Mementos chest | Aiyatsbus; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Aiyatsbus Chest #98 | 1347552453 | 0x505204C5 | Mementos chest | Aiyatsbus; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Aiyatsbus Chest #99 | 1347552454 | 0x505204C6 | Mementos chest | Aiyatsbus; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Aiyatsbus Chest #100 | 1347552455 | 0x505204C7 | Mementos chest | Aiyatsbus; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
+| Mementos - Chemdah Chest #1 | 1347552456 | 0x505204C8 | Mementos chest | Chemdah; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
+| Mementos - Chemdah Chest #2 | 1347552457 | 0x505204C9 | Mementos chest | Chemdah; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
+| Mementos - Chemdah Chest #3 | 1347552458 | 0x505204CA | Mementos chest | Chemdah; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
+| Mementos - Chemdah Chest #4 | 1347552459 | 0x505204CB | Mementos chest | Chemdah; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
+| Mementos - Chemdah Chest #5 | 1347552460 | 0x505204CC | Mementos chest | Chemdah; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
+| Mementos - Chemdah Chest #6 | 1347552461 | 0x505204CD | Mementos chest | Chemdah; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
+| Mementos - Chemdah Chest #7 | 1347552462 | 0x505204CE | Mementos chest | Chemdah; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
+| Mementos - Chemdah Chest #8 | 1347552463 | 0x505204CF | Mementos chest | Chemdah; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
+| Mementos - Chemdah Chest #9 | 1347552464 | 0x505204D0 | Mementos chest | Chemdah; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
+| Mementos - Chemdah Chest #10 | 1347552465 | 0x505204D1 | Mementos chest | Chemdah; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
+| Mementos - Chemdah Chest #11 | 1347552466 | 0x505204D2 | Mementos chest | Chemdah; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
+| Mementos - Chemdah Chest #12 | 1347552467 | 0x505204D3 | Mementos chest | Chemdah; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
+| Mementos - Chemdah Chest #13 | 1347552468 | 0x505204D4 | Mementos chest | Chemdah; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
+| Mementos - Chemdah Chest #14 | 1347552469 | 0x505204D5 | Mementos chest | Chemdah; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
+| Mementos - Chemdah Chest #15 | 1347552470 | 0x505204D6 | Mementos chest | Chemdah; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
+| Mementos - Chemdah Chest #16 | 1347552471 | 0x505204D7 | Mementos chest | Chemdah; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
+| Mementos - Chemdah Chest #17 | 1347552472 | 0x505204D8 | Mementos chest | Chemdah; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
+| Mementos - Chemdah Chest #18 | 1347552473 | 0x505204D9 | Mementos chest | Chemdah; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
+| Mementos - Chemdah Chest #19 | 1347552474 | 0x505204DA | Mementos chest | Chemdah; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
+| Mementos - Chemdah Chest #20 | 1347552475 | 0x505204DB | Mementos chest | Chemdah; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Chemdah Chest #21 | 1347552476 | 0x505204DC | Mementos chest | Chemdah; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Chemdah Chest #22 | 1347552477 | 0x505204DD | Mementos chest | Chemdah; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Chemdah Chest #23 | 1347552478 | 0x505204DE | Mementos chest | Chemdah; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Chemdah Chest #24 | 1347552479 | 0x505204DF | Mementos chest | Chemdah; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Chemdah Chest #25 | 1347552480 | 0x505204E0 | Mementos chest | Chemdah; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Chemdah Chest #26 | 1347552481 | 0x505204E1 | Mementos chest | Chemdah; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Chemdah Chest #27 | 1347552482 | 0x505204E2 | Mementos chest | Chemdah; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Chemdah Chest #28 | 1347552483 | 0x505204E3 | Mementos chest | Chemdah; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Chemdah Chest #29 | 1347552484 | 0x505204E4 | Mementos chest | Chemdah; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Chemdah Chest #30 | 1347552485 | 0x505204E5 | Mementos chest | Chemdah; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Chemdah Chest #31 | 1347552486 | 0x505204E6 | Mementos chest | Chemdah; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Chemdah Chest #32 | 1347552487 | 0x505204E7 | Mementos chest | Chemdah; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Chemdah Chest #33 | 1347552488 | 0x505204E8 | Mementos chest | Chemdah; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Chemdah Chest #34 | 1347552489 | 0x505204E9 | Mementos chest | Chemdah; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Chemdah Chest #35 | 1347552490 | 0x505204EA | Mementos chest | Chemdah; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Chemdah Chest #36 | 1347552491 | 0x505204EB | Mementos chest | Chemdah; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Chemdah Chest #37 | 1347552492 | 0x505204EC | Mementos chest | Chemdah; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Chemdah Chest #38 | 1347552493 | 0x505204ED | Mementos chest | Chemdah; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Chemdah Chest #39 | 1347552494 | 0x505204EE | Mementos chest | Chemdah; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Chemdah Chest #40 | 1347552495 | 0x505204EF | Mementos chest | Chemdah; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Chemdah Chest #41 | 1347552496 | 0x505204F0 | Mementos chest | Chemdah; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Chemdah Chest #42 | 1347552497 | 0x505204F1 | Mementos chest | Chemdah; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Chemdah Chest #43 | 1347552498 | 0x505204F2 | Mementos chest | Chemdah; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Chemdah Chest #44 | 1347552499 | 0x505204F3 | Mementos chest | Chemdah; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Chemdah Chest #45 | 1347552500 | 0x505204F4 | Mementos chest | Chemdah; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Chemdah Chest #46 | 1347552501 | 0x505204F5 | Mementos chest | Chemdah; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Chemdah Chest #47 | 1347552502 | 0x505204F6 | Mementos chest | Chemdah; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Chemdah Chest #48 | 1347552503 | 0x505204F7 | Mementos chest | Chemdah; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Chemdah Chest #49 | 1347552504 | 0x505204F8 | Mementos chest | Chemdah; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Chemdah Chest #50 | 1347552505 | 0x505204F9 | Mementos chest | Chemdah; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Chemdah Chest #51 | 1347552506 | 0x505204FA | Mementos chest | Chemdah; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Chemdah Chest #52 | 1347552507 | 0x505204FB | Mementos chest | Chemdah; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Chemdah Chest #53 | 1347552508 | 0x505204FC | Mementos chest | Chemdah; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Chemdah Chest #54 | 1347552509 | 0x505204FD | Mementos chest | Chemdah; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Chemdah Chest #55 | 1347552510 | 0x505204FE | Mementos chest | Chemdah; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Chemdah Chest #56 | 1347552511 | 0x505204FF | Mementos chest | Chemdah; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Chemdah Chest #57 | 1347552512 | 0x50520500 | Mementos chest | Chemdah; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Chemdah Chest #58 | 1347552513 | 0x50520501 | Mementos chest | Chemdah; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Chemdah Chest #59 | 1347552514 | 0x50520502 | Mementos chest | Chemdah; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Chemdah Chest #60 | 1347552515 | 0x50520503 | Mementos chest | Chemdah; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Chemdah Chest #61 | 1347552516 | 0x50520504 | Mementos chest | Chemdah; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Chemdah Chest #62 | 1347552517 | 0x50520505 | Mementos chest | Chemdah; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Chemdah Chest #63 | 1347552518 | 0x50520506 | Mementos chest | Chemdah; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Chemdah Chest #64 | 1347552519 | 0x50520507 | Mementos chest | Chemdah; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Chemdah Chest #65 | 1347552520 | 0x50520508 | Mementos chest | Chemdah; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Chemdah Chest #66 | 1347552521 | 0x50520509 | Mementos chest | Chemdah; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Chemdah Chest #67 | 1347552522 | 0x5052050A | Mementos chest | Chemdah; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Chemdah Chest #68 | 1347552523 | 0x5052050B | Mementos chest | Chemdah; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Chemdah Chest #69 | 1347552524 | 0x5052050C | Mementos chest | Chemdah; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Chemdah Chest #70 | 1347552525 | 0x5052050D | Mementos chest | Chemdah; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Chemdah Chest #71 | 1347552526 | 0x5052050E | Mementos chest | Chemdah; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Chemdah Chest #72 | 1347552527 | 0x5052050F | Mementos chest | Chemdah; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Chemdah Chest #73 | 1347552528 | 0x50520510 | Mementos chest | Chemdah; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Chemdah Chest #74 | 1347552529 | 0x50520511 | Mementos chest | Chemdah; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Chemdah Chest #75 | 1347552530 | 0x50520512 | Mementos chest | Chemdah; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Chemdah Chest #76 | 1347552531 | 0x50520513 | Mementos chest | Chemdah; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Chemdah Chest #77 | 1347552532 | 0x50520514 | Mementos chest | Chemdah; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Chemdah Chest #78 | 1347552533 | 0x50520515 | Mementos chest | Chemdah; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Chemdah Chest #79 | 1347552534 | 0x50520516 | Mementos chest | Chemdah; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Chemdah Chest #80 | 1347552535 | 0x50520517 | Mementos chest | Chemdah; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Chemdah Chest #81 | 1347552536 | 0x50520518 | Mementos chest | Chemdah; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Chemdah Chest #82 | 1347552537 | 0x50520519 | Mementos chest | Chemdah; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Chemdah Chest #83 | 1347552538 | 0x5052051A | Mementos chest | Chemdah; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Chemdah Chest #84 | 1347552539 | 0x5052051B | Mementos chest | Chemdah; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Chemdah Chest #85 | 1347552540 | 0x5052051C | Mementos chest | Chemdah; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Chemdah Chest #86 | 1347552541 | 0x5052051D | Mementos chest | Chemdah; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Chemdah Chest #87 | 1347552542 | 0x5052051E | Mementos chest | Chemdah; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Chemdah Chest #88 | 1347552543 | 0x5052051F | Mementos chest | Chemdah; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Chemdah Chest #89 | 1347552544 | 0x50520520 | Mementos chest | Chemdah; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Chemdah Chest #90 | 1347552545 | 0x50520521 | Mementos chest | Chemdah; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Chemdah Chest #91 | 1347552546 | 0x50520522 | Mementos chest | Chemdah; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Chemdah Chest #92 | 1347552547 | 0x50520523 | Mementos chest | Chemdah; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Chemdah Chest #93 | 1347552548 | 0x50520524 | Mementos chest | Chemdah; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Chemdah Chest #94 | 1347552549 | 0x50520525 | Mementos chest | Chemdah; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Chemdah Chest #95 | 1347552550 | 0x50520526 | Mementos chest | Chemdah; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Chemdah Chest #96 | 1347552551 | 0x50520527 | Mementos chest | Chemdah; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Chemdah Chest #97 | 1347552552 | 0x50520528 | Mementos chest | Chemdah; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Chemdah Chest #98 | 1347552553 | 0x50520529 | Mementos chest | Chemdah; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Chemdah Chest #99 | 1347552554 | 0x5052052A | Mementos chest | Chemdah; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Chemdah Chest #100 | 1347552555 | 0x5052052B | Mementos chest | Chemdah; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
+| Mementos - Kaitul Chest #1 | 1347552556 | 0x5052052C | Mementos chest | Kaitul; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
+| Mementos - Kaitul Chest #2 | 1347552557 | 0x5052052D | Mementos chest | Kaitul; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
+| Mementos - Kaitul Chest #3 | 1347552558 | 0x5052052E | Mementos chest | Kaitul; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
+| Mementos - Kaitul Chest #4 | 1347552559 | 0x5052052F | Mementos chest | Kaitul; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
+| Mementos - Kaitul Chest #5 | 1347552560 | 0x50520530 | Mementos chest | Kaitul; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
+| Mementos - Kaitul Chest #6 | 1347552561 | 0x50520531 | Mementos chest | Kaitul; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
+| Mementos - Kaitul Chest #7 | 1347552562 | 0x50520532 | Mementos chest | Kaitul; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
+| Mementos - Kaitul Chest #8 | 1347552563 | 0x50520533 | Mementos chest | Kaitul; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
+| Mementos - Kaitul Chest #9 | 1347552564 | 0x50520534 | Mementos chest | Kaitul; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
+| Mementos - Kaitul Chest #10 | 1347552565 | 0x50520535 | Mementos chest | Kaitul; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
+| Mementos - Kaitul Chest #11 | 1347552566 | 0x50520536 | Mementos chest | Kaitul; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
+| Mementos - Kaitul Chest #12 | 1347552567 | 0x50520537 | Mementos chest | Kaitul; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
+| Mementos - Kaitul Chest #13 | 1347552568 | 0x50520538 | Mementos chest | Kaitul; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
+| Mementos - Kaitul Chest #14 | 1347552569 | 0x50520539 | Mementos chest | Kaitul; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
+| Mementos - Kaitul Chest #15 | 1347552570 | 0x5052053A | Mementos chest | Kaitul; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
+| Mementos - Kaitul Chest #16 | 1347552571 | 0x5052053B | Mementos chest | Kaitul; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
+| Mementos - Kaitul Chest #17 | 1347552572 | 0x5052053C | Mementos chest | Kaitul; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
+| Mementos - Kaitul Chest #18 | 1347552573 | 0x5052053D | Mementos chest | Kaitul; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
+| Mementos - Kaitul Chest #19 | 1347552574 | 0x5052053E | Mementos chest | Kaitul; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
+| Mementos - Kaitul Chest #20 | 1347552575 | 0x5052053F | Mementos chest | Kaitul; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Kaitul Chest #21 | 1347552576 | 0x50520540 | Mementos chest | Kaitul; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Kaitul Chest #22 | 1347552577 | 0x50520541 | Mementos chest | Kaitul; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Kaitul Chest #23 | 1347552578 | 0x50520542 | Mementos chest | Kaitul; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Kaitul Chest #24 | 1347552579 | 0x50520543 | Mementos chest | Kaitul; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Kaitul Chest #25 | 1347552580 | 0x50520544 | Mementos chest | Kaitul; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Kaitul Chest #26 | 1347552581 | 0x50520545 | Mementos chest | Kaitul; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Kaitul Chest #27 | 1347552582 | 0x50520546 | Mementos chest | Kaitul; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Kaitul Chest #28 | 1347552583 | 0x50520547 | Mementos chest | Kaitul; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Kaitul Chest #29 | 1347552584 | 0x50520548 | Mementos chest | Kaitul; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Kaitul Chest #30 | 1347552585 | 0x50520549 | Mementos chest | Kaitul; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Kaitul Chest #31 | 1347552586 | 0x5052054A | Mementos chest | Kaitul; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Kaitul Chest #32 | 1347552587 | 0x5052054B | Mementos chest | Kaitul; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Kaitul Chest #33 | 1347552588 | 0x5052054C | Mementos chest | Kaitul; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Kaitul Chest #34 | 1347552589 | 0x5052054D | Mementos chest | Kaitul; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Kaitul Chest #35 | 1347552590 | 0x5052054E | Mementos chest | Kaitul; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Kaitul Chest #36 | 1347552591 | 0x5052054F | Mementos chest | Kaitul; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Kaitul Chest #37 | 1347552592 | 0x50520550 | Mementos chest | Kaitul; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Kaitul Chest #38 | 1347552593 | 0x50520551 | Mementos chest | Kaitul; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Kaitul Chest #39 | 1347552594 | 0x50520552 | Mementos chest | Kaitul; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Kaitul Chest #40 | 1347552595 | 0x50520553 | Mementos chest | Kaitul; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Kaitul Chest #41 | 1347552596 | 0x50520554 | Mementos chest | Kaitul; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Kaitul Chest #42 | 1347552597 | 0x50520555 | Mementos chest | Kaitul; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Kaitul Chest #43 | 1347552598 | 0x50520556 | Mementos chest | Kaitul; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Kaitul Chest #44 | 1347552599 | 0x50520557 | Mementos chest | Kaitul; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Kaitul Chest #45 | 1347552600 | 0x50520558 | Mementos chest | Kaitul; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Kaitul Chest #46 | 1347552601 | 0x50520559 | Mementos chest | Kaitul; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Kaitul Chest #47 | 1347552602 | 0x5052055A | Mementos chest | Kaitul; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Kaitul Chest #48 | 1347552603 | 0x5052055B | Mementos chest | Kaitul; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Kaitul Chest #49 | 1347552604 | 0x5052055C | Mementos chest | Kaitul; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Kaitul Chest #50 | 1347552605 | 0x5052055D | Mementos chest | Kaitul; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Kaitul Chest #51 | 1347552606 | 0x5052055E | Mementos chest | Kaitul; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Kaitul Chest #52 | 1347552607 | 0x5052055F | Mementos chest | Kaitul; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Kaitul Chest #53 | 1347552608 | 0x50520560 | Mementos chest | Kaitul; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Kaitul Chest #54 | 1347552609 | 0x50520561 | Mementos chest | Kaitul; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Kaitul Chest #55 | 1347552610 | 0x50520562 | Mementos chest | Kaitul; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Kaitul Chest #56 | 1347552611 | 0x50520563 | Mementos chest | Kaitul; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Kaitul Chest #57 | 1347552612 | 0x50520564 | Mementos chest | Kaitul; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Kaitul Chest #58 | 1347552613 | 0x50520565 | Mementos chest | Kaitul; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Kaitul Chest #59 | 1347552614 | 0x50520566 | Mementos chest | Kaitul; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Kaitul Chest #60 | 1347552615 | 0x50520567 | Mementos chest | Kaitul; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Kaitul Chest #61 | 1347552616 | 0x50520568 | Mementos chest | Kaitul; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Kaitul Chest #62 | 1347552617 | 0x50520569 | Mementos chest | Kaitul; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Kaitul Chest #63 | 1347552618 | 0x5052056A | Mementos chest | Kaitul; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Kaitul Chest #64 | 1347552619 | 0x5052056B | Mementos chest | Kaitul; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Kaitul Chest #65 | 1347552620 | 0x5052056C | Mementos chest | Kaitul; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Kaitul Chest #66 | 1347552621 | 0x5052056D | Mementos chest | Kaitul; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Kaitul Chest #67 | 1347552622 | 0x5052056E | Mementos chest | Kaitul; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Kaitul Chest #68 | 1347552623 | 0x5052056F | Mementos chest | Kaitul; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Kaitul Chest #69 | 1347552624 | 0x50520570 | Mementos chest | Kaitul; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Kaitul Chest #70 | 1347552625 | 0x50520571 | Mementos chest | Kaitul; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Kaitul Chest #71 | 1347552626 | 0x50520572 | Mementos chest | Kaitul; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Kaitul Chest #72 | 1347552627 | 0x50520573 | Mementos chest | Kaitul; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Kaitul Chest #73 | 1347552628 | 0x50520574 | Mementos chest | Kaitul; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Kaitul Chest #74 | 1347552629 | 0x50520575 | Mementos chest | Kaitul; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Kaitul Chest #75 | 1347552630 | 0x50520576 | Mementos chest | Kaitul; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Kaitul Chest #76 | 1347552631 | 0x50520577 | Mementos chest | Kaitul; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Kaitul Chest #77 | 1347552632 | 0x50520578 | Mementos chest | Kaitul; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Kaitul Chest #78 | 1347552633 | 0x50520579 | Mementos chest | Kaitul; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Kaitul Chest #79 | 1347552634 | 0x5052057A | Mementos chest | Kaitul; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Kaitul Chest #80 | 1347552635 | 0x5052057B | Mementos chest | Kaitul; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Kaitul Chest #81 | 1347552636 | 0x5052057C | Mementos chest | Kaitul; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Kaitul Chest #82 | 1347552637 | 0x5052057D | Mementos chest | Kaitul; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Kaitul Chest #83 | 1347552638 | 0x5052057E | Mementos chest | Kaitul; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Kaitul Chest #84 | 1347552639 | 0x5052057F | Mementos chest | Kaitul; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Kaitul Chest #85 | 1347552640 | 0x50520580 | Mementos chest | Kaitul; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Kaitul Chest #86 | 1347552641 | 0x50520581 | Mementos chest | Kaitul; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Kaitul Chest #87 | 1347552642 | 0x50520582 | Mementos chest | Kaitul; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Kaitul Chest #88 | 1347552643 | 0x50520583 | Mementos chest | Kaitul; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Kaitul Chest #89 | 1347552644 | 0x50520584 | Mementos chest | Kaitul; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Kaitul Chest #90 | 1347552645 | 0x50520585 | Mementos chest | Kaitul; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Kaitul Chest #91 | 1347552646 | 0x50520586 | Mementos chest | Kaitul; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Kaitul Chest #92 | 1347552647 | 0x50520587 | Mementos chest | Kaitul; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Kaitul Chest #93 | 1347552648 | 0x50520588 | Mementos chest | Kaitul; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Kaitul Chest #94 | 1347552649 | 0x50520589 | Mementos chest | Kaitul; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Kaitul Chest #95 | 1347552650 | 0x5052058A | Mementos chest | Kaitul; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Kaitul Chest #96 | 1347552651 | 0x5052058B | Mementos chest | Kaitul; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Kaitul Chest #97 | 1347552652 | 0x5052058C | Mementos chest | Kaitul; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Kaitul Chest #98 | 1347552653 | 0x5052058D | Mementos chest | Kaitul; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Kaitul Chest #99 | 1347552654 | 0x5052058E | Mementos chest | Kaitul; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Kaitul Chest #100 | 1347552655 | 0x5052058F | Mementos chest | Kaitul; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
+| Mementos - Akzeriyyuth Chest #1 | 1347552656 | 0x50520590 | Mementos chest | Akzeriyyuth; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
+| Mementos - Akzeriyyuth Chest #2 | 1347552657 | 0x50520591 | Mementos chest | Akzeriyyuth; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
+| Mementos - Akzeriyyuth Chest #3 | 1347552658 | 0x50520592 | Mementos chest | Akzeriyyuth; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
+| Mementos - Akzeriyyuth Chest #4 | 1347552659 | 0x50520593 | Mementos chest | Akzeriyyuth; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
+| Mementos - Akzeriyyuth Chest #5 | 1347552660 | 0x50520594 | Mementos chest | Akzeriyyuth; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
+| Mementos - Akzeriyyuth Chest #6 | 1347552661 | 0x50520595 | Mementos chest | Akzeriyyuth; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
+| Mementos - Akzeriyyuth Chest #7 | 1347552662 | 0x50520596 | Mementos chest | Akzeriyyuth; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
+| Mementos - Akzeriyyuth Chest #8 | 1347552663 | 0x50520597 | Mementos chest | Akzeriyyuth; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
+| Mementos - Akzeriyyuth Chest #9 | 1347552664 | 0x50520598 | Mementos chest | Akzeriyyuth; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
+| Mementos - Akzeriyyuth Chest #10 | 1347552665 | 0x50520599 | Mementos chest | Akzeriyyuth; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
+| Mementos - Akzeriyyuth Chest #11 | 1347552666 | 0x5052059A | Mementos chest | Akzeriyyuth; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
+| Mementos - Akzeriyyuth Chest #12 | 1347552667 | 0x5052059B | Mementos chest | Akzeriyyuth; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
+| Mementos - Akzeriyyuth Chest #13 | 1347552668 | 0x5052059C | Mementos chest | Akzeriyyuth; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
+| Mementos - Akzeriyyuth Chest #14 | 1347552669 | 0x5052059D | Mementos chest | Akzeriyyuth; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
+| Mementos - Akzeriyyuth Chest #15 | 1347552670 | 0x5052059E | Mementos chest | Akzeriyyuth; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
+| Mementos - Akzeriyyuth Chest #16 | 1347552671 | 0x5052059F | Mementos chest | Akzeriyyuth; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
+| Mementos - Akzeriyyuth Chest #17 | 1347552672 | 0x505205A0 | Mementos chest | Akzeriyyuth; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
+| Mementos - Akzeriyyuth Chest #18 | 1347552673 | 0x505205A1 | Mementos chest | Akzeriyyuth; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
+| Mementos - Akzeriyyuth Chest #19 | 1347552674 | 0x505205A2 | Mementos chest | Akzeriyyuth; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
+| Mementos - Akzeriyyuth Chest #20 | 1347552675 | 0x505205A3 | Mementos chest | Akzeriyyuth; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Akzeriyyuth Chest #21 | 1347552676 | 0x505205A4 | Mementos chest | Akzeriyyuth; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Akzeriyyuth Chest #22 | 1347552677 | 0x505205A5 | Mementos chest | Akzeriyyuth; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Akzeriyyuth Chest #23 | 1347552678 | 0x505205A6 | Mementos chest | Akzeriyyuth; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Akzeriyyuth Chest #24 | 1347552679 | 0x505205A7 | Mementos chest | Akzeriyyuth; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Akzeriyyuth Chest #25 | 1347552680 | 0x505205A8 | Mementos chest | Akzeriyyuth; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Akzeriyyuth Chest #26 | 1347552681 | 0x505205A9 | Mementos chest | Akzeriyyuth; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Akzeriyyuth Chest #27 | 1347552682 | 0x505205AA | Mementos chest | Akzeriyyuth; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Akzeriyyuth Chest #28 | 1347552683 | 0x505205AB | Mementos chest | Akzeriyyuth; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Akzeriyyuth Chest #29 | 1347552684 | 0x505205AC | Mementos chest | Akzeriyyuth; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Akzeriyyuth Chest #30 | 1347552685 | 0x505205AD | Mementos chest | Akzeriyyuth; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Akzeriyyuth Chest #31 | 1347552686 | 0x505205AE | Mementos chest | Akzeriyyuth; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Akzeriyyuth Chest #32 | 1347552687 | 0x505205AF | Mementos chest | Akzeriyyuth; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Akzeriyyuth Chest #33 | 1347552688 | 0x505205B0 | Mementos chest | Akzeriyyuth; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Akzeriyyuth Chest #34 | 1347552689 | 0x505205B1 | Mementos chest | Akzeriyyuth; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Akzeriyyuth Chest #35 | 1347552690 | 0x505205B2 | Mementos chest | Akzeriyyuth; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Akzeriyyuth Chest #36 | 1347552691 | 0x505205B3 | Mementos chest | Akzeriyyuth; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Akzeriyyuth Chest #37 | 1347552692 | 0x505205B4 | Mementos chest | Akzeriyyuth; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Akzeriyyuth Chest #38 | 1347552693 | 0x505205B5 | Mementos chest | Akzeriyyuth; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Akzeriyyuth Chest #39 | 1347552694 | 0x505205B6 | Mementos chest | Akzeriyyuth; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Akzeriyyuth Chest #40 | 1347552695 | 0x505205B7 | Mementos chest | Akzeriyyuth; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Akzeriyyuth Chest #41 | 1347552696 | 0x505205B8 | Mementos chest | Akzeriyyuth; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Akzeriyyuth Chest #42 | 1347552697 | 0x505205B9 | Mementos chest | Akzeriyyuth; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Akzeriyyuth Chest #43 | 1347552698 | 0x505205BA | Mementos chest | Akzeriyyuth; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Akzeriyyuth Chest #44 | 1347552699 | 0x505205BB | Mementos chest | Akzeriyyuth; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Akzeriyyuth Chest #45 | 1347552700 | 0x505205BC | Mementos chest | Akzeriyyuth; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Akzeriyyuth Chest #46 | 1347552701 | 0x505205BD | Mementos chest | Akzeriyyuth; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Akzeriyyuth Chest #47 | 1347552702 | 0x505205BE | Mementos chest | Akzeriyyuth; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Akzeriyyuth Chest #48 | 1347552703 | 0x505205BF | Mementos chest | Akzeriyyuth; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Akzeriyyuth Chest #49 | 1347552704 | 0x505205C0 | Mementos chest | Akzeriyyuth; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Akzeriyyuth Chest #50 | 1347552705 | 0x505205C1 | Mementos chest | Akzeriyyuth; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Akzeriyyuth Chest #51 | 1347552706 | 0x505205C2 | Mementos chest | Akzeriyyuth; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Akzeriyyuth Chest #52 | 1347552707 | 0x505205C3 | Mementos chest | Akzeriyyuth; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Akzeriyyuth Chest #53 | 1347552708 | 0x505205C4 | Mementos chest | Akzeriyyuth; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Akzeriyyuth Chest #54 | 1347552709 | 0x505205C5 | Mementos chest | Akzeriyyuth; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Akzeriyyuth Chest #55 | 1347552710 | 0x505205C6 | Mementos chest | Akzeriyyuth; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Akzeriyyuth Chest #56 | 1347552711 | 0x505205C7 | Mementos chest | Akzeriyyuth; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Akzeriyyuth Chest #57 | 1347552712 | 0x505205C8 | Mementos chest | Akzeriyyuth; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Akzeriyyuth Chest #58 | 1347552713 | 0x505205C9 | Mementos chest | Akzeriyyuth; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Akzeriyyuth Chest #59 | 1347552714 | 0x505205CA | Mementos chest | Akzeriyyuth; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Akzeriyyuth Chest #60 | 1347552715 | 0x505205CB | Mementos chest | Akzeriyyuth; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Akzeriyyuth Chest #61 | 1347552716 | 0x505205CC | Mementos chest | Akzeriyyuth; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Akzeriyyuth Chest #62 | 1347552717 | 0x505205CD | Mementos chest | Akzeriyyuth; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Akzeriyyuth Chest #63 | 1347552718 | 0x505205CE | Mementos chest | Akzeriyyuth; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Akzeriyyuth Chest #64 | 1347552719 | 0x505205CF | Mementos chest | Akzeriyyuth; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Akzeriyyuth Chest #65 | 1347552720 | 0x505205D0 | Mementos chest | Akzeriyyuth; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Akzeriyyuth Chest #66 | 1347552721 | 0x505205D1 | Mementos chest | Akzeriyyuth; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Akzeriyyuth Chest #67 | 1347552722 | 0x505205D2 | Mementos chest | Akzeriyyuth; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Akzeriyyuth Chest #68 | 1347552723 | 0x505205D3 | Mementos chest | Akzeriyyuth; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Akzeriyyuth Chest #69 | 1347552724 | 0x505205D4 | Mementos chest | Akzeriyyuth; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Akzeriyyuth Chest #70 | 1347552725 | 0x505205D5 | Mementos chest | Akzeriyyuth; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Akzeriyyuth Chest #71 | 1347552726 | 0x505205D6 | Mementos chest | Akzeriyyuth; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Akzeriyyuth Chest #72 | 1347552727 | 0x505205D7 | Mementos chest | Akzeriyyuth; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Akzeriyyuth Chest #73 | 1347552728 | 0x505205D8 | Mementos chest | Akzeriyyuth; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Akzeriyyuth Chest #74 | 1347552729 | 0x505205D9 | Mementos chest | Akzeriyyuth; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Akzeriyyuth Chest #75 | 1347552730 | 0x505205DA | Mementos chest | Akzeriyyuth; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Akzeriyyuth Chest #76 | 1347552731 | 0x505205DB | Mementos chest | Akzeriyyuth; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Akzeriyyuth Chest #77 | 1347552732 | 0x505205DC | Mementos chest | Akzeriyyuth; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Akzeriyyuth Chest #78 | 1347552733 | 0x505205DD | Mementos chest | Akzeriyyuth; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Akzeriyyuth Chest #79 | 1347552734 | 0x505205DE | Mementos chest | Akzeriyyuth; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Akzeriyyuth Chest #80 | 1347552735 | 0x505205DF | Mementos chest | Akzeriyyuth; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Akzeriyyuth Chest #81 | 1347552736 | 0x505205E0 | Mementos chest | Akzeriyyuth; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Akzeriyyuth Chest #82 | 1347552737 | 0x505205E1 | Mementos chest | Akzeriyyuth; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Akzeriyyuth Chest #83 | 1347552738 | 0x505205E2 | Mementos chest | Akzeriyyuth; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Akzeriyyuth Chest #84 | 1347552739 | 0x505205E3 | Mementos chest | Akzeriyyuth; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Akzeriyyuth Chest #85 | 1347552740 | 0x505205E4 | Mementos chest | Akzeriyyuth; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Akzeriyyuth Chest #86 | 1347552741 | 0x505205E5 | Mementos chest | Akzeriyyuth; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Akzeriyyuth Chest #87 | 1347552742 | 0x505205E6 | Mementos chest | Akzeriyyuth; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Akzeriyyuth Chest #88 | 1347552743 | 0x505205E7 | Mementos chest | Akzeriyyuth; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Akzeriyyuth Chest #89 | 1347552744 | 0x505205E8 | Mementos chest | Akzeriyyuth; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Akzeriyyuth Chest #90 | 1347552745 | 0x505205E9 | Mementos chest | Akzeriyyuth; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Akzeriyyuth Chest #91 | 1347552746 | 0x505205EA | Mementos chest | Akzeriyyuth; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Akzeriyyuth Chest #92 | 1347552747 | 0x505205EB | Mementos chest | Akzeriyyuth; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Akzeriyyuth Chest #93 | 1347552748 | 0x505205EC | Mementos chest | Akzeriyyuth; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Akzeriyyuth Chest #94 | 1347552749 | 0x505205ED | Mementos chest | Akzeriyyuth; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Akzeriyyuth Chest #95 | 1347552750 | 0x505205EE | Mementos chest | Akzeriyyuth; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Akzeriyyuth Chest #96 | 1347552751 | 0x505205EF | Mementos chest | Akzeriyyuth; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Akzeriyyuth Chest #97 | 1347552752 | 0x505205F0 | Mementos chest | Akzeriyyuth; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Akzeriyyuth Chest #98 | 1347552753 | 0x505205F1 | Mementos chest | Akzeriyyuth; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Akzeriyyuth Chest #99 | 1347552754 | 0x505205F2 | Mementos chest | Akzeriyyuth; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Akzeriyyuth Chest #100 | 1347552755 | 0x505205F3 | Mementos chest | Akzeriyyuth; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
+| Mementos - Adyeshach Chest #1 | 1347552756 | 0x505205F4 | Mementos chest | Adyeshach; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
+| Mementos - Adyeshach Chest #2 | 1347552757 | 0x505205F5 | Mementos chest | Adyeshach; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
+| Mementos - Adyeshach Chest #3 | 1347552758 | 0x505205F6 | Mementos chest | Adyeshach; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
+| Mementos - Adyeshach Chest #4 | 1347552759 | 0x505205F7 | Mementos chest | Adyeshach; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
+| Mementos - Adyeshach Chest #5 | 1347552760 | 0x505205F8 | Mementos chest | Adyeshach; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
+| Mementos - Adyeshach Chest #6 | 1347552761 | 0x505205F9 | Mementos chest | Adyeshach; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
+| Mementos - Adyeshach Chest #7 | 1347552762 | 0x505205FA | Mementos chest | Adyeshach; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
+| Mementos - Adyeshach Chest #8 | 1347552763 | 0x505205FB | Mementos chest | Adyeshach; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
+| Mementos - Adyeshach Chest #9 | 1347552764 | 0x505205FC | Mementos chest | Adyeshach; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
+| Mementos - Adyeshach Chest #10 | 1347552765 | 0x505205FD | Mementos chest | Adyeshach; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
+| Mementos - Adyeshach Chest #11 | 1347552766 | 0x505205FE | Mementos chest | Adyeshach; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
+| Mementos - Adyeshach Chest #12 | 1347552767 | 0x505205FF | Mementos chest | Adyeshach; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
+| Mementos - Adyeshach Chest #13 | 1347552768 | 0x50520600 | Mementos chest | Adyeshach; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
+| Mementos - Adyeshach Chest #14 | 1347552769 | 0x50520601 | Mementos chest | Adyeshach; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
+| Mementos - Adyeshach Chest #15 | 1347552770 | 0x50520602 | Mementos chest | Adyeshach; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
+| Mementos - Adyeshach Chest #16 | 1347552771 | 0x50520603 | Mementos chest | Adyeshach; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
+| Mementos - Adyeshach Chest #17 | 1347552772 | 0x50520604 | Mementos chest | Adyeshach; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
+| Mementos - Adyeshach Chest #18 | 1347552773 | 0x50520605 | Mementos chest | Adyeshach; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
+| Mementos - Adyeshach Chest #19 | 1347552774 | 0x50520606 | Mementos chest | Adyeshach; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
+| Mementos - Adyeshach Chest #20 | 1347552775 | 0x50520607 | Mementos chest | Adyeshach; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Adyeshach Chest #21 | 1347552776 | 0x50520608 | Mementos chest | Adyeshach; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Adyeshach Chest #22 | 1347552777 | 0x50520609 | Mementos chest | Adyeshach; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Adyeshach Chest #23 | 1347552778 | 0x5052060A | Mementos chest | Adyeshach; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Adyeshach Chest #24 | 1347552779 | 0x5052060B | Mementos chest | Adyeshach; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Adyeshach Chest #25 | 1347552780 | 0x5052060C | Mementos chest | Adyeshach; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Adyeshach Chest #26 | 1347552781 | 0x5052060D | Mementos chest | Adyeshach; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Adyeshach Chest #27 | 1347552782 | 0x5052060E | Mementos chest | Adyeshach; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Adyeshach Chest #28 | 1347552783 | 0x5052060F | Mementos chest | Adyeshach; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Adyeshach Chest #29 | 1347552784 | 0x50520610 | Mementos chest | Adyeshach; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Adyeshach Chest #30 | 1347552785 | 0x50520611 | Mementos chest | Adyeshach; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Adyeshach Chest #31 | 1347552786 | 0x50520612 | Mementos chest | Adyeshach; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Adyeshach Chest #32 | 1347552787 | 0x50520613 | Mementos chest | Adyeshach; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Adyeshach Chest #33 | 1347552788 | 0x50520614 | Mementos chest | Adyeshach; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Adyeshach Chest #34 | 1347552789 | 0x50520615 | Mementos chest | Adyeshach; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Adyeshach Chest #35 | 1347552790 | 0x50520616 | Mementos chest | Adyeshach; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Adyeshach Chest #36 | 1347552791 | 0x50520617 | Mementos chest | Adyeshach; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Adyeshach Chest #37 | 1347552792 | 0x50520618 | Mementos chest | Adyeshach; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Adyeshach Chest #38 | 1347552793 | 0x50520619 | Mementos chest | Adyeshach; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Adyeshach Chest #39 | 1347552794 | 0x5052061A | Mementos chest | Adyeshach; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Adyeshach Chest #40 | 1347552795 | 0x5052061B | Mementos chest | Adyeshach; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Adyeshach Chest #41 | 1347552796 | 0x5052061C | Mementos chest | Adyeshach; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Adyeshach Chest #42 | 1347552797 | 0x5052061D | Mementos chest | Adyeshach; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Adyeshach Chest #43 | 1347552798 | 0x5052061E | Mementos chest | Adyeshach; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Adyeshach Chest #44 | 1347552799 | 0x5052061F | Mementos chest | Adyeshach; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Adyeshach Chest #45 | 1347552800 | 0x50520620 | Mementos chest | Adyeshach; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Adyeshach Chest #46 | 1347552801 | 0x50520621 | Mementos chest | Adyeshach; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Adyeshach Chest #47 | 1347552802 | 0x50520622 | Mementos chest | Adyeshach; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Adyeshach Chest #48 | 1347552803 | 0x50520623 | Mementos chest | Adyeshach; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Adyeshach Chest #49 | 1347552804 | 0x50520624 | Mementos chest | Adyeshach; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Adyeshach Chest #50 | 1347552805 | 0x50520625 | Mementos chest | Adyeshach; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Adyeshach Chest #51 | 1347552806 | 0x50520626 | Mementos chest | Adyeshach; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Adyeshach Chest #52 | 1347552807 | 0x50520627 | Mementos chest | Adyeshach; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Adyeshach Chest #53 | 1347552808 | 0x50520628 | Mementos chest | Adyeshach; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Adyeshach Chest #54 | 1347552809 | 0x50520629 | Mementos chest | Adyeshach; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Adyeshach Chest #55 | 1347552810 | 0x5052062A | Mementos chest | Adyeshach; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Adyeshach Chest #56 | 1347552811 | 0x5052062B | Mementos chest | Adyeshach; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Adyeshach Chest #57 | 1347552812 | 0x5052062C | Mementos chest | Adyeshach; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Adyeshach Chest #58 | 1347552813 | 0x5052062D | Mementos chest | Adyeshach; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Adyeshach Chest #59 | 1347552814 | 0x5052062E | Mementos chest | Adyeshach; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Adyeshach Chest #60 | 1347552815 | 0x5052062F | Mementos chest | Adyeshach; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Adyeshach Chest #61 | 1347552816 | 0x50520630 | Mementos chest | Adyeshach; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Adyeshach Chest #62 | 1347552817 | 0x50520631 | Mementos chest | Adyeshach; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Adyeshach Chest #63 | 1347552818 | 0x50520632 | Mementos chest | Adyeshach; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Adyeshach Chest #64 | 1347552819 | 0x50520633 | Mementos chest | Adyeshach; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Adyeshach Chest #65 | 1347552820 | 0x50520634 | Mementos chest | Adyeshach; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Adyeshach Chest #66 | 1347552821 | 0x50520635 | Mementos chest | Adyeshach; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Adyeshach Chest #67 | 1347552822 | 0x50520636 | Mementos chest | Adyeshach; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Adyeshach Chest #68 | 1347552823 | 0x50520637 | Mementos chest | Adyeshach; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Adyeshach Chest #69 | 1347552824 | 0x50520638 | Mementos chest | Adyeshach; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Adyeshach Chest #70 | 1347552825 | 0x50520639 | Mementos chest | Adyeshach; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Adyeshach Chest #71 | 1347552826 | 0x5052063A | Mementos chest | Adyeshach; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Adyeshach Chest #72 | 1347552827 | 0x5052063B | Mementos chest | Adyeshach; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Adyeshach Chest #73 | 1347552828 | 0x5052063C | Mementos chest | Adyeshach; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Adyeshach Chest #74 | 1347552829 | 0x5052063D | Mementos chest | Adyeshach; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Adyeshach Chest #75 | 1347552830 | 0x5052063E | Mementos chest | Adyeshach; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Adyeshach Chest #76 | 1347552831 | 0x5052063F | Mementos chest | Adyeshach; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Adyeshach Chest #77 | 1347552832 | 0x50520640 | Mementos chest | Adyeshach; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Adyeshach Chest #78 | 1347552833 | 0x50520641 | Mementos chest | Adyeshach; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Adyeshach Chest #79 | 1347552834 | 0x50520642 | Mementos chest | Adyeshach; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Adyeshach Chest #80 | 1347552835 | 0x50520643 | Mementos chest | Adyeshach; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Adyeshach Chest #81 | 1347552836 | 0x50520644 | Mementos chest | Adyeshach; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Adyeshach Chest #82 | 1347552837 | 0x50520645 | Mementos chest | Adyeshach; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Adyeshach Chest #83 | 1347552838 | 0x50520646 | Mementos chest | Adyeshach; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Adyeshach Chest #84 | 1347552839 | 0x50520647 | Mementos chest | Adyeshach; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Adyeshach Chest #85 | 1347552840 | 0x50520648 | Mementos chest | Adyeshach; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Adyeshach Chest #86 | 1347552841 | 0x50520649 | Mementos chest | Adyeshach; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Adyeshach Chest #87 | 1347552842 | 0x5052064A | Mementos chest | Adyeshach; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Adyeshach Chest #88 | 1347552843 | 0x5052064B | Mementos chest | Adyeshach; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Adyeshach Chest #89 | 1347552844 | 0x5052064C | Mementos chest | Adyeshach; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Adyeshach Chest #90 | 1347552845 | 0x5052064D | Mementos chest | Adyeshach; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Adyeshach Chest #91 | 1347552846 | 0x5052064E | Mementos chest | Adyeshach; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Adyeshach Chest #92 | 1347552847 | 0x5052064F | Mementos chest | Adyeshach; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Adyeshach Chest #93 | 1347552848 | 0x50520650 | Mementos chest | Adyeshach; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Adyeshach Chest #94 | 1347552849 | 0x50520651 | Mementos chest | Adyeshach; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Adyeshach Chest #95 | 1347552850 | 0x50520652 | Mementos chest | Adyeshach; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Adyeshach Chest #96 | 1347552851 | 0x50520653 | Mementos chest | Adyeshach; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Adyeshach Chest #97 | 1347552852 | 0x50520654 | Mementos chest | Adyeshach; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Adyeshach Chest #98 | 1347552853 | 0x50520655 | Mementos chest | Adyeshach; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Adyeshach Chest #99 | 1347552854 | 0x50520656 | Mementos chest | Adyeshach; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Adyeshach Chest #100 | 1347552855 | 0x50520657 | Mementos chest | Adyeshach; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
+| Mementos - Sheriruth Chest #1 | 1347552856 | 0x50520658 | Mementos chest | Sheriruth; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | Yes |
+| Mementos - Sheriruth Chest #2 | 1347552857 | 0x50520659 | Mementos chest | Sheriruth; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | Yes |
+| Mementos - Sheriruth Chest #3 | 1347552858 | 0x5052065A | Mementos chest | Sheriruth; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | Yes |
+| Mementos - Sheriruth Chest #4 | 1347552859 | 0x5052065B | Mementos chest | Sheriruth; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | Yes |
+| Mementos - Sheriruth Chest #5 | 1347552860 | 0x5052065C | Mementos chest | Sheriruth; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | Yes |
+| Mementos - Sheriruth Chest #6 | 1347552861 | 0x5052065D | Mementos chest | Sheriruth; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
+| Mementos - Sheriruth Chest #7 | 1347552862 | 0x5052065E | Mementos chest | Sheriruth; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
+| Mementos - Sheriruth Chest #8 | 1347552863 | 0x5052065F | Mementos chest | Sheriruth; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
+| Mementos - Sheriruth Chest #9 | 1347552864 | 0x50520660 | Mementos chest | Sheriruth; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
+| Mementos - Sheriruth Chest #10 | 1347552865 | 0x50520661 | Mementos chest | Sheriruth; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
+| Mementos - Sheriruth Chest #11 | 1347552866 | 0x50520662 | Mementos chest | Sheriruth; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
+| Mementos - Sheriruth Chest #12 | 1347552867 | 0x50520663 | Mementos chest | Sheriruth; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
+| Mementos - Sheriruth Chest #13 | 1347552868 | 0x50520664 | Mementos chest | Sheriruth; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
+| Mementos - Sheriruth Chest #14 | 1347552869 | 0x50520665 | Mementos chest | Sheriruth; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
+| Mementos - Sheriruth Chest #15 | 1347552870 | 0x50520666 | Mementos chest | Sheriruth; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
+| Mementos - Sheriruth Chest #16 | 1347552871 | 0x50520667 | Mementos chest | Sheriruth; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
+| Mementos - Sheriruth Chest #17 | 1347552872 | 0x50520668 | Mementos chest | Sheriruth; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
+| Mementos - Sheriruth Chest #18 | 1347552873 | 0x50520669 | Mementos chest | Sheriruth; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
+| Mementos - Sheriruth Chest #19 | 1347552874 | 0x5052066A | Mementos chest | Sheriruth; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
+| Mementos - Sheriruth Chest #20 | 1347552875 | 0x5052066B | Mementos chest | Sheriruth; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Sheriruth Chest #21 | 1347552876 | 0x5052066C | Mementos chest | Sheriruth; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Sheriruth Chest #22 | 1347552877 | 0x5052066D | Mementos chest | Sheriruth; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Sheriruth Chest #23 | 1347552878 | 0x5052066E | Mementos chest | Sheriruth; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Sheriruth Chest #24 | 1347552879 | 0x5052066F | Mementos chest | Sheriruth; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Sheriruth Chest #25 | 1347552880 | 0x50520670 | Mementos chest | Sheriruth; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Sheriruth Chest #26 | 1347552881 | 0x50520671 | Mementos chest | Sheriruth; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Sheriruth Chest #27 | 1347552882 | 0x50520672 | Mementos chest | Sheriruth; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Sheriruth Chest #28 | 1347552883 | 0x50520673 | Mementos chest | Sheriruth; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Sheriruth Chest #29 | 1347552884 | 0x50520674 | Mementos chest | Sheriruth; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Sheriruth Chest #30 | 1347552885 | 0x50520675 | Mementos chest | Sheriruth; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Sheriruth Chest #31 | 1347552886 | 0x50520676 | Mementos chest | Sheriruth; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Sheriruth Chest #32 | 1347552887 | 0x50520677 | Mementos chest | Sheriruth; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Sheriruth Chest #33 | 1347552888 | 0x50520678 | Mementos chest | Sheriruth; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Sheriruth Chest #34 | 1347552889 | 0x50520679 | Mementos chest | Sheriruth; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Sheriruth Chest #35 | 1347552890 | 0x5052067A | Mementos chest | Sheriruth; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Sheriruth Chest #36 | 1347552891 | 0x5052067B | Mementos chest | Sheriruth; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Sheriruth Chest #37 | 1347552892 | 0x5052067C | Mementos chest | Sheriruth; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Sheriruth Chest #38 | 1347552893 | 0x5052067D | Mementos chest | Sheriruth; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Sheriruth Chest #39 | 1347552894 | 0x5052067E | Mementos chest | Sheriruth; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Sheriruth Chest #40 | 1347552895 | 0x5052067F | Mementos chest | Sheriruth; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Sheriruth Chest #41 | 1347552896 | 0x50520680 | Mementos chest | Sheriruth; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Sheriruth Chest #42 | 1347552897 | 0x50520681 | Mementos chest | Sheriruth; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Sheriruth Chest #43 | 1347552898 | 0x50520682 | Mementos chest | Sheriruth; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Sheriruth Chest #44 | 1347552899 | 0x50520683 | Mementos chest | Sheriruth; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Sheriruth Chest #45 | 1347552900 | 0x50520684 | Mementos chest | Sheriruth; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Sheriruth Chest #46 | 1347552901 | 0x50520685 | Mementos chest | Sheriruth; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Sheriruth Chest #47 | 1347552902 | 0x50520686 | Mementos chest | Sheriruth; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Sheriruth Chest #48 | 1347552903 | 0x50520687 | Mementos chest | Sheriruth; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Sheriruth Chest #49 | 1347552904 | 0x50520688 | Mementos chest | Sheriruth; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Sheriruth Chest #50 | 1347552905 | 0x50520689 | Mementos chest | Sheriruth; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Sheriruth Chest #51 | 1347552906 | 0x5052068A | Mementos chest | Sheriruth; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Sheriruth Chest #52 | 1347552907 | 0x5052068B | Mementos chest | Sheriruth; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Sheriruth Chest #53 | 1347552908 | 0x5052068C | Mementos chest | Sheriruth; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Sheriruth Chest #54 | 1347552909 | 0x5052068D | Mementos chest | Sheriruth; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Sheriruth Chest #55 | 1347552910 | 0x5052068E | Mementos chest | Sheriruth; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Sheriruth Chest #56 | 1347552911 | 0x5052068F | Mementos chest | Sheriruth; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Sheriruth Chest #57 | 1347552912 | 0x50520690 | Mementos chest | Sheriruth; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Sheriruth Chest #58 | 1347552913 | 0x50520691 | Mementos chest | Sheriruth; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Sheriruth Chest #59 | 1347552914 | 0x50520692 | Mementos chest | Sheriruth; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Sheriruth Chest #60 | 1347552915 | 0x50520693 | Mementos chest | Sheriruth; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Sheriruth Chest #61 | 1347552916 | 0x50520694 | Mementos chest | Sheriruth; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Sheriruth Chest #62 | 1347552917 | 0x50520695 | Mementos chest | Sheriruth; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Sheriruth Chest #63 | 1347552918 | 0x50520696 | Mementos chest | Sheriruth; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Sheriruth Chest #64 | 1347552919 | 0x50520697 | Mementos chest | Sheriruth; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Sheriruth Chest #65 | 1347552920 | 0x50520698 | Mementos chest | Sheriruth; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Sheriruth Chest #66 | 1347552921 | 0x50520699 | Mementos chest | Sheriruth; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Sheriruth Chest #67 | 1347552922 | 0x5052069A | Mementos chest | Sheriruth; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Sheriruth Chest #68 | 1347552923 | 0x5052069B | Mementos chest | Sheriruth; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Sheriruth Chest #69 | 1347552924 | 0x5052069C | Mementos chest | Sheriruth; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Sheriruth Chest #70 | 1347552925 | 0x5052069D | Mementos chest | Sheriruth; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Sheriruth Chest #71 | 1347552926 | 0x5052069E | Mementos chest | Sheriruth; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Sheriruth Chest #72 | 1347552927 | 0x5052069F | Mementos chest | Sheriruth; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Sheriruth Chest #73 | 1347552928 | 0x505206A0 | Mementos chest | Sheriruth; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Sheriruth Chest #74 | 1347552929 | 0x505206A1 | Mementos chest | Sheriruth; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Sheriruth Chest #75 | 1347552930 | 0x505206A2 | Mementos chest | Sheriruth; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Sheriruth Chest #76 | 1347552931 | 0x505206A3 | Mementos chest | Sheriruth; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Sheriruth Chest #77 | 1347552932 | 0x505206A4 | Mementos chest | Sheriruth; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Sheriruth Chest #78 | 1347552933 | 0x505206A5 | Mementos chest | Sheriruth; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Sheriruth Chest #79 | 1347552934 | 0x505206A6 | Mementos chest | Sheriruth; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Sheriruth Chest #80 | 1347552935 | 0x505206A7 | Mementos chest | Sheriruth; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Sheriruth Chest #81 | 1347552936 | 0x505206A8 | Mementos chest | Sheriruth; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Sheriruth Chest #82 | 1347552937 | 0x505206A9 | Mementos chest | Sheriruth; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Sheriruth Chest #83 | 1347552938 | 0x505206AA | Mementos chest | Sheriruth; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Sheriruth Chest #84 | 1347552939 | 0x505206AB | Mementos chest | Sheriruth; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Sheriruth Chest #85 | 1347552940 | 0x505206AC | Mementos chest | Sheriruth; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Sheriruth Chest #86 | 1347552941 | 0x505206AD | Mementos chest | Sheriruth; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Sheriruth Chest #87 | 1347552942 | 0x505206AE | Mementos chest | Sheriruth; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Sheriruth Chest #88 | 1347552943 | 0x505206AF | Mementos chest | Sheriruth; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Sheriruth Chest #89 | 1347552944 | 0x505206B0 | Mementos chest | Sheriruth; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Sheriruth Chest #90 | 1347552945 | 0x505206B1 | Mementos chest | Sheriruth; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Sheriruth Chest #91 | 1347552946 | 0x505206B2 | Mementos chest | Sheriruth; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Sheriruth Chest #92 | 1347552947 | 0x505206B3 | Mementos chest | Sheriruth; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Sheriruth Chest #93 | 1347552948 | 0x505206B4 | Mementos chest | Sheriruth; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Sheriruth Chest #94 | 1347552949 | 0x505206B5 | Mementos chest | Sheriruth; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Sheriruth Chest #95 | 1347552950 | 0x505206B6 | Mementos chest | Sheriruth; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Sheriruth Chest #96 | 1347552951 | 0x505206B7 | Mementos chest | Sheriruth; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Sheriruth Chest #97 | 1347552952 | 0x505206B8 | Mementos chest | Sheriruth; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Sheriruth Chest #98 | 1347552953 | 0x505206B9 | Mementos chest | Sheriruth; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Sheriruth Chest #99 | 1347552954 | 0x505206BA | Mementos chest | Sheriruth; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Sheriruth Chest #100 | 1347552955 | 0x505206BB | Mementos chest | Sheriruth; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
+| Mementos - Iweleth Chest #1 | 1347552956 | 0x505206BC | Mementos chest | Iweleth; regenerating chest check #1 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #2 | 1347552957 | 0x505206BD | Mementos chest | Iweleth; regenerating chest check #2 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #3 | 1347552958 | 0x505206BE | Mementos chest | Iweleth; regenerating chest check #3 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #4 | 1347552959 | 0x505206BF | Mementos chest | Iweleth; regenerating chest check #4 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #5 | 1347552960 | 0x505206C0 | Mementos chest | Iweleth; regenerating chest check #5 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #6 | 1347552961 | 0x505206C1 | Mementos chest | Iweleth; regenerating chest check #6 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #7 | 1347552962 | 0x505206C2 | Mementos chest | Iweleth; regenerating chest check #7 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #8 | 1347552963 | 0x505206C3 | Mementos chest | Iweleth; regenerating chest check #8 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #9 | 1347552964 | 0x505206C4 | Mementos chest | Iweleth; regenerating chest check #9 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #10 | 1347552965 | 0x505206C5 | Mementos chest | Iweleth; regenerating chest check #10 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #11 | 1347552966 | 0x505206C6 | Mementos chest | Iweleth; regenerating chest check #11 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #12 | 1347552967 | 0x505206C7 | Mementos chest | Iweleth; regenerating chest check #12 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #13 | 1347552968 | 0x505206C8 | Mementos chest | Iweleth; regenerating chest check #13 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #14 | 1347552969 | 0x505206C9 | Mementos chest | Iweleth; regenerating chest check #14 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #15 | 1347552970 | 0x505206CA | Mementos chest | Iweleth; regenerating chest check #15 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #16 | 1347552971 | 0x505206CB | Mementos chest | Iweleth; regenerating chest check #16 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #17 | 1347552972 | 0x505206CC | Mementos chest | Iweleth; regenerating chest check #17 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #18 | 1347552973 | 0x505206CD | Mementos chest | Iweleth; regenerating chest check #18 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #19 | 1347552974 | 0x505206CE | Mementos chest | Iweleth; regenerating chest check #19 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #20 | 1347552975 | 0x505206CF | Mementos chest | Iweleth; regenerating chest check #20 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #21 | 1347552976 | 0x505206D0 | Mementos chest | Iweleth; regenerating chest check #21 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #22 | 1347552977 | 0x505206D1 | Mementos chest | Iweleth; regenerating chest check #22 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #23 | 1347552978 | 0x505206D2 | Mementos chest | Iweleth; regenerating chest check #23 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #24 | 1347552979 | 0x505206D3 | Mementos chest | Iweleth; regenerating chest check #24 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #25 | 1347552980 | 0x505206D4 | Mementos chest | Iweleth; regenerating chest check #25 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #26 | 1347552981 | 0x505206D5 | Mementos chest | Iweleth; regenerating chest check #26 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #27 | 1347552982 | 0x505206D6 | Mementos chest | Iweleth; regenerating chest check #27 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #28 | 1347552983 | 0x505206D7 | Mementos chest | Iweleth; regenerating chest check #28 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #29 | 1347552984 | 0x505206D8 | Mementos chest | Iweleth; regenerating chest check #29 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #30 | 1347552985 | 0x505206D9 | Mementos chest | Iweleth; regenerating chest check #30 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #31 | 1347552986 | 0x505206DA | Mementos chest | Iweleth; regenerating chest check #31 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #32 | 1347552987 | 0x505206DB | Mementos chest | Iweleth; regenerating chest check #32 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #33 | 1347552988 | 0x505206DC | Mementos chest | Iweleth; regenerating chest check #33 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #34 | 1347552989 | 0x505206DD | Mementos chest | Iweleth; regenerating chest check #34 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #35 | 1347552990 | 0x505206DE | Mementos chest | Iweleth; regenerating chest check #35 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #36 | 1347552991 | 0x505206DF | Mementos chest | Iweleth; regenerating chest check #36 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #37 | 1347552992 | 0x505206E0 | Mementos chest | Iweleth; regenerating chest check #37 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #38 | 1347552993 | 0x505206E1 | Mementos chest | Iweleth; regenerating chest check #38 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #39 | 1347552994 | 0x505206E2 | Mementos chest | Iweleth; regenerating chest check #39 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #40 | 1347552995 | 0x505206E3 | Mementos chest | Iweleth; regenerating chest check #40 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #41 | 1347552996 | 0x505206E4 | Mementos chest | Iweleth; regenerating chest check #41 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #42 | 1347552997 | 0x505206E5 | Mementos chest | Iweleth; regenerating chest check #42 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #43 | 1347552998 | 0x505206E6 | Mementos chest | Iweleth; regenerating chest check #43 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #44 | 1347552999 | 0x505206E7 | Mementos chest | Iweleth; regenerating chest check #44 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #45 | 1347553000 | 0x505206E8 | Mementos chest | Iweleth; regenerating chest check #45 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #46 | 1347553001 | 0x505206E9 | Mementos chest | Iweleth; regenerating chest check #46 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #47 | 1347553002 | 0x505206EA | Mementos chest | Iweleth; regenerating chest check #47 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #48 | 1347553003 | 0x505206EB | Mementos chest | Iweleth; regenerating chest check #48 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #49 | 1347553004 | 0x505206EC | Mementos chest | Iweleth; regenerating chest check #49 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #50 | 1347553005 | 0x505206ED | Mementos chest | Iweleth; regenerating chest check #50 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #51 | 1347553006 | 0x505206EE | Mementos chest | Iweleth; regenerating chest check #51 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #52 | 1347553007 | 0x505206EF | Mementos chest | Iweleth; regenerating chest check #52 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #53 | 1347553008 | 0x505206F0 | Mementos chest | Iweleth; regenerating chest check #53 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #54 | 1347553009 | 0x505206F1 | Mementos chest | Iweleth; regenerating chest check #54 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #55 | 1347553010 | 0x505206F2 | Mementos chest | Iweleth; regenerating chest check #55 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #56 | 1347553011 | 0x505206F3 | Mementos chest | Iweleth; regenerating chest check #56 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #57 | 1347553012 | 0x505206F4 | Mementos chest | Iweleth; regenerating chest check #57 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #58 | 1347553013 | 0x505206F5 | Mementos chest | Iweleth; regenerating chest check #58 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #59 | 1347553014 | 0x505206F6 | Mementos chest | Iweleth; regenerating chest check #59 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #60 | 1347553015 | 0x505206F7 | Mementos chest | Iweleth; regenerating chest check #60 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #61 | 1347553016 | 0x505206F8 | Mementos chest | Iweleth; regenerating chest check #61 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #62 | 1347553017 | 0x505206F9 | Mementos chest | Iweleth; regenerating chest check #62 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #63 | 1347553018 | 0x505206FA | Mementos chest | Iweleth; regenerating chest check #63 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #64 | 1347553019 | 0x505206FB | Mementos chest | Iweleth; regenerating chest check #64 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #65 | 1347553020 | 0x505206FC | Mementos chest | Iweleth; regenerating chest check #65 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #66 | 1347553021 | 0x505206FD | Mementos chest | Iweleth; regenerating chest check #66 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #67 | 1347553022 | 0x505206FE | Mementos chest | Iweleth; regenerating chest check #67 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #68 | 1347553023 | 0x505206FF | Mementos chest | Iweleth; regenerating chest check #68 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #69 | 1347553024 | 0x50520700 | Mementos chest | Iweleth; regenerating chest check #69 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #70 | 1347553025 | 0x50520701 | Mementos chest | Iweleth; regenerating chest check #70 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #71 | 1347553026 | 0x50520702 | Mementos chest | Iweleth; regenerating chest check #71 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #72 | 1347553027 | 0x50520703 | Mementos chest | Iweleth; regenerating chest check #72 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #73 | 1347553028 | 0x50520704 | Mementos chest | Iweleth; regenerating chest check #73 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #74 | 1347553029 | 0x50520705 | Mementos chest | Iweleth; regenerating chest check #74 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #75 | 1347553030 | 0x50520706 | Mementos chest | Iweleth; regenerating chest check #75 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #76 | 1347553031 | 0x50520707 | Mementos chest | Iweleth; regenerating chest check #76 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #77 | 1347553032 | 0x50520708 | Mementos chest | Iweleth; regenerating chest check #77 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #78 | 1347553033 | 0x50520709 | Mementos chest | Iweleth; regenerating chest check #78 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #79 | 1347553034 | 0x5052070A | Mementos chest | Iweleth; regenerating chest check #79 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #80 | 1347553035 | 0x5052070B | Mementos chest | Iweleth; regenerating chest check #80 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #81 | 1347553036 | 0x5052070C | Mementos chest | Iweleth; regenerating chest check #81 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #82 | 1347553037 | 0x5052070D | Mementos chest | Iweleth; regenerating chest check #82 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #83 | 1347553038 | 0x5052070E | Mementos chest | Iweleth; regenerating chest check #83 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #84 | 1347553039 | 0x5052070F | Mementos chest | Iweleth; regenerating chest check #84 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #85 | 1347553040 | 0x50520710 | Mementos chest | Iweleth; regenerating chest check #85 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #86 | 1347553041 | 0x50520711 | Mementos chest | Iweleth; regenerating chest check #86 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #87 | 1347553042 | 0x50520712 | Mementos chest | Iweleth; regenerating chest check #87 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #88 | 1347553043 | 0x50520713 | Mementos chest | Iweleth; regenerating chest check #88 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #89 | 1347553044 | 0x50520714 | Mementos chest | Iweleth; regenerating chest check #89 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #90 | 1347553045 | 0x50520715 | Mementos chest | Iweleth; regenerating chest check #90 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #91 | 1347553046 | 0x50520716 | Mementos chest | Iweleth; regenerating chest check #91 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #92 | 1347553047 | 0x50520717 | Mementos chest | Iweleth; regenerating chest check #92 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #93 | 1347553048 | 0x50520718 | Mementos chest | Iweleth; regenerating chest check #93 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #94 | 1347553049 | 0x50520719 | Mementos chest | Iweleth; regenerating chest check #94 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #95 | 1347553050 | 0x5052071A | Mementos chest | Iweleth; regenerating chest check #95 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #96 | 1347553051 | 0x5052071B | Mementos chest | Iweleth; regenerating chest check #96 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #97 | 1347553052 | 0x5052071C | Mementos chest | Iweleth; regenerating chest check #97 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #98 | 1347553053 | 0x5052071D | Mementos chest | Iweleth; regenerating chest check #98 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #99 | 1347553054 | 0x5052071E | Mementos chest | Iweleth; regenerating chest check #99 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Iweleth Chest #100 | 1347553055 | 0x5052071F | Mementos chest | Iweleth; regenerating chest check #100 | Reserved Iweleth ID; no chests generated | No |
+| Mementos - Da'at Chest #1 | 1347553056 | 0x50520720 | Mementos chest | Da'at; regenerating chest check #1 | Path is at or before the goal tier; mementos_chests_per_path >= 1 | No |
+| Mementos - Da'at Chest #2 | 1347553057 | 0x50520721 | Mementos chest | Da'at; regenerating chest check #2 | Path is at or before the goal tier; mementos_chests_per_path >= 2 | No |
+| Mementos - Da'at Chest #3 | 1347553058 | 0x50520722 | Mementos chest | Da'at; regenerating chest check #3 | Path is at or before the goal tier; mementos_chests_per_path >= 3 | No |
+| Mementos - Da'at Chest #4 | 1347553059 | 0x50520723 | Mementos chest | Da'at; regenerating chest check #4 | Path is at or before the goal tier; mementos_chests_per_path >= 4 | No |
+| Mementos - Da'at Chest #5 | 1347553060 | 0x50520724 | Mementos chest | Da'at; regenerating chest check #5 | Path is at or before the goal tier; mementos_chests_per_path >= 5 | No |
+| Mementos - Da'at Chest #6 | 1347553061 | 0x50520725 | Mementos chest | Da'at; regenerating chest check #6 | Path is at or before the goal tier; mementos_chests_per_path >= 6 | No |
+| Mementos - Da'at Chest #7 | 1347553062 | 0x50520726 | Mementos chest | Da'at; regenerating chest check #7 | Path is at or before the goal tier; mementos_chests_per_path >= 7 | No |
+| Mementos - Da'at Chest #8 | 1347553063 | 0x50520727 | Mementos chest | Da'at; regenerating chest check #8 | Path is at or before the goal tier; mementos_chests_per_path >= 8 | No |
+| Mementos - Da'at Chest #9 | 1347553064 | 0x50520728 | Mementos chest | Da'at; regenerating chest check #9 | Path is at or before the goal tier; mementos_chests_per_path >= 9 | No |
+| Mementos - Da'at Chest #10 | 1347553065 | 0x50520729 | Mementos chest | Da'at; regenerating chest check #10 | Path is at or before the goal tier; mementos_chests_per_path >= 10 | No |
+| Mementos - Da'at Chest #11 | 1347553066 | 0x5052072A | Mementos chest | Da'at; regenerating chest check #11 | Path is at or before the goal tier; mementos_chests_per_path >= 11 | No |
+| Mementos - Da'at Chest #12 | 1347553067 | 0x5052072B | Mementos chest | Da'at; regenerating chest check #12 | Path is at or before the goal tier; mementos_chests_per_path >= 12 | No |
+| Mementos - Da'at Chest #13 | 1347553068 | 0x5052072C | Mementos chest | Da'at; regenerating chest check #13 | Path is at or before the goal tier; mementos_chests_per_path >= 13 | No |
+| Mementos - Da'at Chest #14 | 1347553069 | 0x5052072D | Mementos chest | Da'at; regenerating chest check #14 | Path is at or before the goal tier; mementos_chests_per_path >= 14 | No |
+| Mementos - Da'at Chest #15 | 1347553070 | 0x5052072E | Mementos chest | Da'at; regenerating chest check #15 | Path is at or before the goal tier; mementos_chests_per_path >= 15 | No |
+| Mementos - Da'at Chest #16 | 1347553071 | 0x5052072F | Mementos chest | Da'at; regenerating chest check #16 | Path is at or before the goal tier; mementos_chests_per_path >= 16 | No |
+| Mementos - Da'at Chest #17 | 1347553072 | 0x50520730 | Mementos chest | Da'at; regenerating chest check #17 | Path is at or before the goal tier; mementos_chests_per_path >= 17 | No |
+| Mementos - Da'at Chest #18 | 1347553073 | 0x50520731 | Mementos chest | Da'at; regenerating chest check #18 | Path is at or before the goal tier; mementos_chests_per_path >= 18 | No |
+| Mementos - Da'at Chest #19 | 1347553074 | 0x50520732 | Mementos chest | Da'at; regenerating chest check #19 | Path is at or before the goal tier; mementos_chests_per_path >= 19 | No |
+| Mementos - Da'at Chest #20 | 1347553075 | 0x50520733 | Mementos chest | Da'at; regenerating chest check #20 | Path is at or before the goal tier; mementos_chests_per_path >= 20 | No |
+| Mementos - Da'at Chest #21 | 1347553076 | 0x50520734 | Mementos chest | Da'at; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
+| Mementos - Da'at Chest #22 | 1347553077 | 0x50520735 | Mementos chest | Da'at; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
+| Mementos - Da'at Chest #23 | 1347553078 | 0x50520736 | Mementos chest | Da'at; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
+| Mementos - Da'at Chest #24 | 1347553079 | 0x50520737 | Mementos chest | Da'at; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
+| Mementos - Da'at Chest #25 | 1347553080 | 0x50520738 | Mementos chest | Da'at; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
+| Mementos - Da'at Chest #26 | 1347553081 | 0x50520739 | Mementos chest | Da'at; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
+| Mementos - Da'at Chest #27 | 1347553082 | 0x5052073A | Mementos chest | Da'at; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
+| Mementos - Da'at Chest #28 | 1347553083 | 0x5052073B | Mementos chest | Da'at; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
+| Mementos - Da'at Chest #29 | 1347553084 | 0x5052073C | Mementos chest | Da'at; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
+| Mementos - Da'at Chest #30 | 1347553085 | 0x5052073D | Mementos chest | Da'at; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
+| Mementos - Da'at Chest #31 | 1347553086 | 0x5052073E | Mementos chest | Da'at; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
+| Mementos - Da'at Chest #32 | 1347553087 | 0x5052073F | Mementos chest | Da'at; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
+| Mementos - Da'at Chest #33 | 1347553088 | 0x50520740 | Mementos chest | Da'at; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
+| Mementos - Da'at Chest #34 | 1347553089 | 0x50520741 | Mementos chest | Da'at; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
+| Mementos - Da'at Chest #35 | 1347553090 | 0x50520742 | Mementos chest | Da'at; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
+| Mementos - Da'at Chest #36 | 1347553091 | 0x50520743 | Mementos chest | Da'at; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
+| Mementos - Da'at Chest #37 | 1347553092 | 0x50520744 | Mementos chest | Da'at; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
+| Mementos - Da'at Chest #38 | 1347553093 | 0x50520745 | Mementos chest | Da'at; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
+| Mementos - Da'at Chest #39 | 1347553094 | 0x50520746 | Mementos chest | Da'at; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
+| Mementos - Da'at Chest #40 | 1347553095 | 0x50520747 | Mementos chest | Da'at; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
+| Mementos - Da'at Chest #41 | 1347553096 | 0x50520748 | Mementos chest | Da'at; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
+| Mementos - Da'at Chest #42 | 1347553097 | 0x50520749 | Mementos chest | Da'at; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
+| Mementos - Da'at Chest #43 | 1347553098 | 0x5052074A | Mementos chest | Da'at; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
+| Mementos - Da'at Chest #44 | 1347553099 | 0x5052074B | Mementos chest | Da'at; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
+| Mementos - Da'at Chest #45 | 1347553100 | 0x5052074C | Mementos chest | Da'at; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
+| Mementos - Da'at Chest #46 | 1347553101 | 0x5052074D | Mementos chest | Da'at; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
+| Mementos - Da'at Chest #47 | 1347553102 | 0x5052074E | Mementos chest | Da'at; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
+| Mementos - Da'at Chest #48 | 1347553103 | 0x5052074F | Mementos chest | Da'at; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
+| Mementos - Da'at Chest #49 | 1347553104 | 0x50520750 | Mementos chest | Da'at; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
+| Mementos - Da'at Chest #50 | 1347553105 | 0x50520751 | Mementos chest | Da'at; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
+| Mementos - Da'at Chest #51 | 1347553106 | 0x50520752 | Mementos chest | Da'at; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
+| Mementos - Da'at Chest #52 | 1347553107 | 0x50520753 | Mementos chest | Da'at; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
+| Mementos - Da'at Chest #53 | 1347553108 | 0x50520754 | Mementos chest | Da'at; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
+| Mementos - Da'at Chest #54 | 1347553109 | 0x50520755 | Mementos chest | Da'at; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
+| Mementos - Da'at Chest #55 | 1347553110 | 0x50520756 | Mementos chest | Da'at; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
+| Mementos - Da'at Chest #56 | 1347553111 | 0x50520757 | Mementos chest | Da'at; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
+| Mementos - Da'at Chest #57 | 1347553112 | 0x50520758 | Mementos chest | Da'at; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
+| Mementos - Da'at Chest #58 | 1347553113 | 0x50520759 | Mementos chest | Da'at; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
+| Mementos - Da'at Chest #59 | 1347553114 | 0x5052075A | Mementos chest | Da'at; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
+| Mementos - Da'at Chest #60 | 1347553115 | 0x5052075B | Mementos chest | Da'at; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
+| Mementos - Da'at Chest #61 | 1347553116 | 0x5052075C | Mementos chest | Da'at; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
+| Mementos - Da'at Chest #62 | 1347553117 | 0x5052075D | Mementos chest | Da'at; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
+| Mementos - Da'at Chest #63 | 1347553118 | 0x5052075E | Mementos chest | Da'at; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
+| Mementos - Da'at Chest #64 | 1347553119 | 0x5052075F | Mementos chest | Da'at; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
+| Mementos - Da'at Chest #65 | 1347553120 | 0x50520760 | Mementos chest | Da'at; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
+| Mementos - Da'at Chest #66 | 1347553121 | 0x50520761 | Mementos chest | Da'at; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
+| Mementos - Da'at Chest #67 | 1347553122 | 0x50520762 | Mementos chest | Da'at; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
+| Mementos - Da'at Chest #68 | 1347553123 | 0x50520763 | Mementos chest | Da'at; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
+| Mementos - Da'at Chest #69 | 1347553124 | 0x50520764 | Mementos chest | Da'at; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
+| Mementos - Da'at Chest #70 | 1347553125 | 0x50520765 | Mementos chest | Da'at; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
+| Mementos - Da'at Chest #71 | 1347553126 | 0x50520766 | Mementos chest | Da'at; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
+| Mementos - Da'at Chest #72 | 1347553127 | 0x50520767 | Mementos chest | Da'at; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
+| Mementos - Da'at Chest #73 | 1347553128 | 0x50520768 | Mementos chest | Da'at; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
+| Mementos - Da'at Chest #74 | 1347553129 | 0x50520769 | Mementos chest | Da'at; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
+| Mementos - Da'at Chest #75 | 1347553130 | 0x5052076A | Mementos chest | Da'at; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
+| Mementos - Da'at Chest #76 | 1347553131 | 0x5052076B | Mementos chest | Da'at; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
+| Mementos - Da'at Chest #77 | 1347553132 | 0x5052076C | Mementos chest | Da'at; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
+| Mementos - Da'at Chest #78 | 1347553133 | 0x5052076D | Mementos chest | Da'at; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
+| Mementos - Da'at Chest #79 | 1347553134 | 0x5052076E | Mementos chest | Da'at; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
+| Mementos - Da'at Chest #80 | 1347553135 | 0x5052076F | Mementos chest | Da'at; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
+| Mementos - Da'at Chest #81 | 1347553136 | 0x50520770 | Mementos chest | Da'at; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
+| Mementos - Da'at Chest #82 | 1347553137 | 0x50520771 | Mementos chest | Da'at; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
+| Mementos - Da'at Chest #83 | 1347553138 | 0x50520772 | Mementos chest | Da'at; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
+| Mementos - Da'at Chest #84 | 1347553139 | 0x50520773 | Mementos chest | Da'at; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
+| Mementos - Da'at Chest #85 | 1347553140 | 0x50520774 | Mementos chest | Da'at; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
+| Mementos - Da'at Chest #86 | 1347553141 | 0x50520775 | Mementos chest | Da'at; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
+| Mementos - Da'at Chest #87 | 1347553142 | 0x50520776 | Mementos chest | Da'at; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
+| Mementos - Da'at Chest #88 | 1347553143 | 0x50520777 | Mementos chest | Da'at; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
+| Mementos - Da'at Chest #89 | 1347553144 | 0x50520778 | Mementos chest | Da'at; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
+| Mementos - Da'at Chest #90 | 1347553145 | 0x50520779 | Mementos chest | Da'at; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
+| Mementos - Da'at Chest #91 | 1347553146 | 0x5052077A | Mementos chest | Da'at; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
+| Mementos - Da'at Chest #92 | 1347553147 | 0x5052077B | Mementos chest | Da'at; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
+| Mementos - Da'at Chest #93 | 1347553148 | 0x5052077C | Mementos chest | Da'at; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
+| Mementos - Da'at Chest #94 | 1347553149 | 0x5052077D | Mementos chest | Da'at; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
+| Mementos - Da'at Chest #95 | 1347553150 | 0x5052077E | Mementos chest | Da'at; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
+| Mementos - Da'at Chest #96 | 1347553151 | 0x5052077F | Mementos chest | Da'at; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
+| Mementos - Da'at Chest #97 | 1347553152 | 0x50520780 | Mementos chest | Da'at; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
+| Mementos - Da'at Chest #98 | 1347553153 | 0x50520781 | Mementos chest | Da'at; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
+| Mementos - Da'at Chest #99 | 1347553154 | 0x50520782 | Mementos chest | Da'at; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
+| Mementos - Da'at Chest #100 | 1347553155 | 0x50520783 | Mementos chest | Da'at; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
 | Compendium - Metatron | 1347553281 | 0x50520801 | Compendium | Persona ID 1; base level 89 | compendium_sanity up to the goal tier, or goal_compendium; Palace-access tier 9 | No |
 | Compendium - Beelzebub | 1347553282 | 0x50520802 | Compendium | Persona ID 2; base level 87 | compendium_sanity up to the goal tier, or goal_compendium; Palace-access tier 9 | No |
 | Compendium - Cu Chulainn | 1347553283 | 0x50520803 | Compendium | Persona ID 3; base level 76 | compendium_sanity up to the goal tier, or goal_compendium; Palace-access tier 9 | No |
@@ -3247,723 +3967,3 @@ The default world creates 265 checks: 134 Palace/finale chests, 16 Palace/card c
 | Shop Item #2498 | 1347556801 | 0x505215C1 | Numbered AP shop | Hub shop purchase #2498 | shop_item_count >= 2498 | No |
 | Shop Item #2499 | 1347556802 | 0x505215C2 | Numbered AP shop | Hub shop purchase #2499 | shop_item_count >= 2499 | No |
 | Shop Item #2500 | 1347556803 | 0x505215C3 | Numbered AP shop | Hub shop purchase #2500 | shop_item_count >= 2500 | No |
-| Mementos - Qimranut Chest #21 | 1347559424 | 0x50522000 | Mementos chest | Qimranut; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Qimranut Chest #22 | 1347559425 | 0x50522001 | Mementos chest | Qimranut; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Qimranut Chest #23 | 1347559426 | 0x50522002 | Mementos chest | Qimranut; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Qimranut Chest #24 | 1347559427 | 0x50522003 | Mementos chest | Qimranut; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Qimranut Chest #25 | 1347559428 | 0x50522004 | Mementos chest | Qimranut; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Qimranut Chest #26 | 1347559429 | 0x50522005 | Mementos chest | Qimranut; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Qimranut Chest #27 | 1347559430 | 0x50522006 | Mementos chest | Qimranut; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Qimranut Chest #28 | 1347559431 | 0x50522007 | Mementos chest | Qimranut; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Qimranut Chest #29 | 1347559432 | 0x50522008 | Mementos chest | Qimranut; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Qimranut Chest #30 | 1347559433 | 0x50522009 | Mementos chest | Qimranut; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Qimranut Chest #31 | 1347559434 | 0x5052200A | Mementos chest | Qimranut; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Qimranut Chest #32 | 1347559435 | 0x5052200B | Mementos chest | Qimranut; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Qimranut Chest #33 | 1347559436 | 0x5052200C | Mementos chest | Qimranut; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Qimranut Chest #34 | 1347559437 | 0x5052200D | Mementos chest | Qimranut; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Qimranut Chest #35 | 1347559438 | 0x5052200E | Mementos chest | Qimranut; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Qimranut Chest #36 | 1347559439 | 0x5052200F | Mementos chest | Qimranut; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Qimranut Chest #37 | 1347559440 | 0x50522010 | Mementos chest | Qimranut; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Qimranut Chest #38 | 1347559441 | 0x50522011 | Mementos chest | Qimranut; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Qimranut Chest #39 | 1347559442 | 0x50522012 | Mementos chest | Qimranut; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Qimranut Chest #40 | 1347559443 | 0x50522013 | Mementos chest | Qimranut; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Qimranut Chest #41 | 1347559444 | 0x50522014 | Mementos chest | Qimranut; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Qimranut Chest #42 | 1347559445 | 0x50522015 | Mementos chest | Qimranut; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Qimranut Chest #43 | 1347559446 | 0x50522016 | Mementos chest | Qimranut; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Qimranut Chest #44 | 1347559447 | 0x50522017 | Mementos chest | Qimranut; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Qimranut Chest #45 | 1347559448 | 0x50522018 | Mementos chest | Qimranut; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Qimranut Chest #46 | 1347559449 | 0x50522019 | Mementos chest | Qimranut; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Qimranut Chest #47 | 1347559450 | 0x5052201A | Mementos chest | Qimranut; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Qimranut Chest #48 | 1347559451 | 0x5052201B | Mementos chest | Qimranut; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Qimranut Chest #49 | 1347559452 | 0x5052201C | Mementos chest | Qimranut; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Qimranut Chest #50 | 1347559453 | 0x5052201D | Mementos chest | Qimranut; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Qimranut Chest #51 | 1347559454 | 0x5052201E | Mementos chest | Qimranut; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Qimranut Chest #52 | 1347559455 | 0x5052201F | Mementos chest | Qimranut; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Qimranut Chest #53 | 1347559456 | 0x50522020 | Mementos chest | Qimranut; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Qimranut Chest #54 | 1347559457 | 0x50522021 | Mementos chest | Qimranut; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Qimranut Chest #55 | 1347559458 | 0x50522022 | Mementos chest | Qimranut; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Qimranut Chest #56 | 1347559459 | 0x50522023 | Mementos chest | Qimranut; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Qimranut Chest #57 | 1347559460 | 0x50522024 | Mementos chest | Qimranut; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Qimranut Chest #58 | 1347559461 | 0x50522025 | Mementos chest | Qimranut; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Qimranut Chest #59 | 1347559462 | 0x50522026 | Mementos chest | Qimranut; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Qimranut Chest #60 | 1347559463 | 0x50522027 | Mementos chest | Qimranut; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Qimranut Chest #61 | 1347559464 | 0x50522028 | Mementos chest | Qimranut; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Qimranut Chest #62 | 1347559465 | 0x50522029 | Mementos chest | Qimranut; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Qimranut Chest #63 | 1347559466 | 0x5052202A | Mementos chest | Qimranut; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Qimranut Chest #64 | 1347559467 | 0x5052202B | Mementos chest | Qimranut; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Qimranut Chest #65 | 1347559468 | 0x5052202C | Mementos chest | Qimranut; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Qimranut Chest #66 | 1347559469 | 0x5052202D | Mementos chest | Qimranut; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Qimranut Chest #67 | 1347559470 | 0x5052202E | Mementos chest | Qimranut; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Qimranut Chest #68 | 1347559471 | 0x5052202F | Mementos chest | Qimranut; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Qimranut Chest #69 | 1347559472 | 0x50522030 | Mementos chest | Qimranut; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Qimranut Chest #70 | 1347559473 | 0x50522031 | Mementos chest | Qimranut; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Qimranut Chest #71 | 1347559474 | 0x50522032 | Mementos chest | Qimranut; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Qimranut Chest #72 | 1347559475 | 0x50522033 | Mementos chest | Qimranut; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Qimranut Chest #73 | 1347559476 | 0x50522034 | Mementos chest | Qimranut; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Qimranut Chest #74 | 1347559477 | 0x50522035 | Mementos chest | Qimranut; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Qimranut Chest #75 | 1347559478 | 0x50522036 | Mementos chest | Qimranut; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Qimranut Chest #76 | 1347559479 | 0x50522037 | Mementos chest | Qimranut; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Qimranut Chest #77 | 1347559480 | 0x50522038 | Mementos chest | Qimranut; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Qimranut Chest #78 | 1347559481 | 0x50522039 | Mementos chest | Qimranut; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Qimranut Chest #79 | 1347559482 | 0x5052203A | Mementos chest | Qimranut; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Qimranut Chest #80 | 1347559483 | 0x5052203B | Mementos chest | Qimranut; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Qimranut Chest #81 | 1347559484 | 0x5052203C | Mementos chest | Qimranut; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Qimranut Chest #82 | 1347559485 | 0x5052203D | Mementos chest | Qimranut; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Qimranut Chest #83 | 1347559486 | 0x5052203E | Mementos chest | Qimranut; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Qimranut Chest #84 | 1347559487 | 0x5052203F | Mementos chest | Qimranut; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Qimranut Chest #85 | 1347559488 | 0x50522040 | Mementos chest | Qimranut; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Qimranut Chest #86 | 1347559489 | 0x50522041 | Mementos chest | Qimranut; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Qimranut Chest #87 | 1347559490 | 0x50522042 | Mementos chest | Qimranut; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Qimranut Chest #88 | 1347559491 | 0x50522043 | Mementos chest | Qimranut; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Qimranut Chest #89 | 1347559492 | 0x50522044 | Mementos chest | Qimranut; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Qimranut Chest #90 | 1347559493 | 0x50522045 | Mementos chest | Qimranut; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Qimranut Chest #91 | 1347559494 | 0x50522046 | Mementos chest | Qimranut; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Qimranut Chest #92 | 1347559495 | 0x50522047 | Mementos chest | Qimranut; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Qimranut Chest #93 | 1347559496 | 0x50522048 | Mementos chest | Qimranut; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Qimranut Chest #94 | 1347559497 | 0x50522049 | Mementos chest | Qimranut; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Qimranut Chest #95 | 1347559498 | 0x5052204A | Mementos chest | Qimranut; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Qimranut Chest #96 | 1347559499 | 0x5052204B | Mementos chest | Qimranut; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Qimranut Chest #97 | 1347559500 | 0x5052204C | Mementos chest | Qimranut; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Qimranut Chest #98 | 1347559501 | 0x5052204D | Mementos chest | Qimranut; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Qimranut Chest #99 | 1347559502 | 0x5052204E | Mementos chest | Qimranut; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Qimranut Chest #100 | 1347559503 | 0x5052204F | Mementos chest | Qimranut; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
-| Mementos - Aiyatsbus Chest #21 | 1347559504 | 0x50522050 | Mementos chest | Aiyatsbus; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Aiyatsbus Chest #22 | 1347559505 | 0x50522051 | Mementos chest | Aiyatsbus; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Aiyatsbus Chest #23 | 1347559506 | 0x50522052 | Mementos chest | Aiyatsbus; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Aiyatsbus Chest #24 | 1347559507 | 0x50522053 | Mementos chest | Aiyatsbus; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Aiyatsbus Chest #25 | 1347559508 | 0x50522054 | Mementos chest | Aiyatsbus; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Aiyatsbus Chest #26 | 1347559509 | 0x50522055 | Mementos chest | Aiyatsbus; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Aiyatsbus Chest #27 | 1347559510 | 0x50522056 | Mementos chest | Aiyatsbus; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Aiyatsbus Chest #28 | 1347559511 | 0x50522057 | Mementos chest | Aiyatsbus; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Aiyatsbus Chest #29 | 1347559512 | 0x50522058 | Mementos chest | Aiyatsbus; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Aiyatsbus Chest #30 | 1347559513 | 0x50522059 | Mementos chest | Aiyatsbus; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Aiyatsbus Chest #31 | 1347559514 | 0x5052205A | Mementos chest | Aiyatsbus; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Aiyatsbus Chest #32 | 1347559515 | 0x5052205B | Mementos chest | Aiyatsbus; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Aiyatsbus Chest #33 | 1347559516 | 0x5052205C | Mementos chest | Aiyatsbus; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Aiyatsbus Chest #34 | 1347559517 | 0x5052205D | Mementos chest | Aiyatsbus; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Aiyatsbus Chest #35 | 1347559518 | 0x5052205E | Mementos chest | Aiyatsbus; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Aiyatsbus Chest #36 | 1347559519 | 0x5052205F | Mementos chest | Aiyatsbus; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Aiyatsbus Chest #37 | 1347559520 | 0x50522060 | Mementos chest | Aiyatsbus; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Aiyatsbus Chest #38 | 1347559521 | 0x50522061 | Mementos chest | Aiyatsbus; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Aiyatsbus Chest #39 | 1347559522 | 0x50522062 | Mementos chest | Aiyatsbus; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Aiyatsbus Chest #40 | 1347559523 | 0x50522063 | Mementos chest | Aiyatsbus; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Aiyatsbus Chest #41 | 1347559524 | 0x50522064 | Mementos chest | Aiyatsbus; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Aiyatsbus Chest #42 | 1347559525 | 0x50522065 | Mementos chest | Aiyatsbus; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Aiyatsbus Chest #43 | 1347559526 | 0x50522066 | Mementos chest | Aiyatsbus; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Aiyatsbus Chest #44 | 1347559527 | 0x50522067 | Mementos chest | Aiyatsbus; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Aiyatsbus Chest #45 | 1347559528 | 0x50522068 | Mementos chest | Aiyatsbus; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Aiyatsbus Chest #46 | 1347559529 | 0x50522069 | Mementos chest | Aiyatsbus; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Aiyatsbus Chest #47 | 1347559530 | 0x5052206A | Mementos chest | Aiyatsbus; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Aiyatsbus Chest #48 | 1347559531 | 0x5052206B | Mementos chest | Aiyatsbus; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Aiyatsbus Chest #49 | 1347559532 | 0x5052206C | Mementos chest | Aiyatsbus; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Aiyatsbus Chest #50 | 1347559533 | 0x5052206D | Mementos chest | Aiyatsbus; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Aiyatsbus Chest #51 | 1347559534 | 0x5052206E | Mementos chest | Aiyatsbus; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Aiyatsbus Chest #52 | 1347559535 | 0x5052206F | Mementos chest | Aiyatsbus; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Aiyatsbus Chest #53 | 1347559536 | 0x50522070 | Mementos chest | Aiyatsbus; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Aiyatsbus Chest #54 | 1347559537 | 0x50522071 | Mementos chest | Aiyatsbus; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Aiyatsbus Chest #55 | 1347559538 | 0x50522072 | Mementos chest | Aiyatsbus; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Aiyatsbus Chest #56 | 1347559539 | 0x50522073 | Mementos chest | Aiyatsbus; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Aiyatsbus Chest #57 | 1347559540 | 0x50522074 | Mementos chest | Aiyatsbus; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Aiyatsbus Chest #58 | 1347559541 | 0x50522075 | Mementos chest | Aiyatsbus; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Aiyatsbus Chest #59 | 1347559542 | 0x50522076 | Mementos chest | Aiyatsbus; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Aiyatsbus Chest #60 | 1347559543 | 0x50522077 | Mementos chest | Aiyatsbus; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Aiyatsbus Chest #61 | 1347559544 | 0x50522078 | Mementos chest | Aiyatsbus; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Aiyatsbus Chest #62 | 1347559545 | 0x50522079 | Mementos chest | Aiyatsbus; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Aiyatsbus Chest #63 | 1347559546 | 0x5052207A | Mementos chest | Aiyatsbus; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Aiyatsbus Chest #64 | 1347559547 | 0x5052207B | Mementos chest | Aiyatsbus; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Aiyatsbus Chest #65 | 1347559548 | 0x5052207C | Mementos chest | Aiyatsbus; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Aiyatsbus Chest #66 | 1347559549 | 0x5052207D | Mementos chest | Aiyatsbus; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Aiyatsbus Chest #67 | 1347559550 | 0x5052207E | Mementos chest | Aiyatsbus; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Aiyatsbus Chest #68 | 1347559551 | 0x5052207F | Mementos chest | Aiyatsbus; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Aiyatsbus Chest #69 | 1347559552 | 0x50522080 | Mementos chest | Aiyatsbus; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Aiyatsbus Chest #70 | 1347559553 | 0x50522081 | Mementos chest | Aiyatsbus; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Aiyatsbus Chest #71 | 1347559554 | 0x50522082 | Mementos chest | Aiyatsbus; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Aiyatsbus Chest #72 | 1347559555 | 0x50522083 | Mementos chest | Aiyatsbus; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Aiyatsbus Chest #73 | 1347559556 | 0x50522084 | Mementos chest | Aiyatsbus; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Aiyatsbus Chest #74 | 1347559557 | 0x50522085 | Mementos chest | Aiyatsbus; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Aiyatsbus Chest #75 | 1347559558 | 0x50522086 | Mementos chest | Aiyatsbus; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Aiyatsbus Chest #76 | 1347559559 | 0x50522087 | Mementos chest | Aiyatsbus; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Aiyatsbus Chest #77 | 1347559560 | 0x50522088 | Mementos chest | Aiyatsbus; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Aiyatsbus Chest #78 | 1347559561 | 0x50522089 | Mementos chest | Aiyatsbus; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Aiyatsbus Chest #79 | 1347559562 | 0x5052208A | Mementos chest | Aiyatsbus; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Aiyatsbus Chest #80 | 1347559563 | 0x5052208B | Mementos chest | Aiyatsbus; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Aiyatsbus Chest #81 | 1347559564 | 0x5052208C | Mementos chest | Aiyatsbus; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Aiyatsbus Chest #82 | 1347559565 | 0x5052208D | Mementos chest | Aiyatsbus; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Aiyatsbus Chest #83 | 1347559566 | 0x5052208E | Mementos chest | Aiyatsbus; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Aiyatsbus Chest #84 | 1347559567 | 0x5052208F | Mementos chest | Aiyatsbus; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Aiyatsbus Chest #85 | 1347559568 | 0x50522090 | Mementos chest | Aiyatsbus; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Aiyatsbus Chest #86 | 1347559569 | 0x50522091 | Mementos chest | Aiyatsbus; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Aiyatsbus Chest #87 | 1347559570 | 0x50522092 | Mementos chest | Aiyatsbus; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Aiyatsbus Chest #88 | 1347559571 | 0x50522093 | Mementos chest | Aiyatsbus; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Aiyatsbus Chest #89 | 1347559572 | 0x50522094 | Mementos chest | Aiyatsbus; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Aiyatsbus Chest #90 | 1347559573 | 0x50522095 | Mementos chest | Aiyatsbus; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Aiyatsbus Chest #91 | 1347559574 | 0x50522096 | Mementos chest | Aiyatsbus; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Aiyatsbus Chest #92 | 1347559575 | 0x50522097 | Mementos chest | Aiyatsbus; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Aiyatsbus Chest #93 | 1347559576 | 0x50522098 | Mementos chest | Aiyatsbus; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Aiyatsbus Chest #94 | 1347559577 | 0x50522099 | Mementos chest | Aiyatsbus; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Aiyatsbus Chest #95 | 1347559578 | 0x5052209A | Mementos chest | Aiyatsbus; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Aiyatsbus Chest #96 | 1347559579 | 0x5052209B | Mementos chest | Aiyatsbus; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Aiyatsbus Chest #97 | 1347559580 | 0x5052209C | Mementos chest | Aiyatsbus; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Aiyatsbus Chest #98 | 1347559581 | 0x5052209D | Mementos chest | Aiyatsbus; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Aiyatsbus Chest #99 | 1347559582 | 0x5052209E | Mementos chest | Aiyatsbus; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Aiyatsbus Chest #100 | 1347559583 | 0x5052209F | Mementos chest | Aiyatsbus; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
-| Mementos - Chemdah Chest #21 | 1347559584 | 0x505220A0 | Mementos chest | Chemdah; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Chemdah Chest #22 | 1347559585 | 0x505220A1 | Mementos chest | Chemdah; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Chemdah Chest #23 | 1347559586 | 0x505220A2 | Mementos chest | Chemdah; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Chemdah Chest #24 | 1347559587 | 0x505220A3 | Mementos chest | Chemdah; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Chemdah Chest #25 | 1347559588 | 0x505220A4 | Mementos chest | Chemdah; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Chemdah Chest #26 | 1347559589 | 0x505220A5 | Mementos chest | Chemdah; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Chemdah Chest #27 | 1347559590 | 0x505220A6 | Mementos chest | Chemdah; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Chemdah Chest #28 | 1347559591 | 0x505220A7 | Mementos chest | Chemdah; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Chemdah Chest #29 | 1347559592 | 0x505220A8 | Mementos chest | Chemdah; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Chemdah Chest #30 | 1347559593 | 0x505220A9 | Mementos chest | Chemdah; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Chemdah Chest #31 | 1347559594 | 0x505220AA | Mementos chest | Chemdah; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Chemdah Chest #32 | 1347559595 | 0x505220AB | Mementos chest | Chemdah; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Chemdah Chest #33 | 1347559596 | 0x505220AC | Mementos chest | Chemdah; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Chemdah Chest #34 | 1347559597 | 0x505220AD | Mementos chest | Chemdah; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Chemdah Chest #35 | 1347559598 | 0x505220AE | Mementos chest | Chemdah; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Chemdah Chest #36 | 1347559599 | 0x505220AF | Mementos chest | Chemdah; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Chemdah Chest #37 | 1347559600 | 0x505220B0 | Mementos chest | Chemdah; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Chemdah Chest #38 | 1347559601 | 0x505220B1 | Mementos chest | Chemdah; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Chemdah Chest #39 | 1347559602 | 0x505220B2 | Mementos chest | Chemdah; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Chemdah Chest #40 | 1347559603 | 0x505220B3 | Mementos chest | Chemdah; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Chemdah Chest #41 | 1347559604 | 0x505220B4 | Mementos chest | Chemdah; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Chemdah Chest #42 | 1347559605 | 0x505220B5 | Mementos chest | Chemdah; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Chemdah Chest #43 | 1347559606 | 0x505220B6 | Mementos chest | Chemdah; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Chemdah Chest #44 | 1347559607 | 0x505220B7 | Mementos chest | Chemdah; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Chemdah Chest #45 | 1347559608 | 0x505220B8 | Mementos chest | Chemdah; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Chemdah Chest #46 | 1347559609 | 0x505220B9 | Mementos chest | Chemdah; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Chemdah Chest #47 | 1347559610 | 0x505220BA | Mementos chest | Chemdah; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Chemdah Chest #48 | 1347559611 | 0x505220BB | Mementos chest | Chemdah; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Chemdah Chest #49 | 1347559612 | 0x505220BC | Mementos chest | Chemdah; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Chemdah Chest #50 | 1347559613 | 0x505220BD | Mementos chest | Chemdah; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Chemdah Chest #51 | 1347559614 | 0x505220BE | Mementos chest | Chemdah; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Chemdah Chest #52 | 1347559615 | 0x505220BF | Mementos chest | Chemdah; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Chemdah Chest #53 | 1347559616 | 0x505220C0 | Mementos chest | Chemdah; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Chemdah Chest #54 | 1347559617 | 0x505220C1 | Mementos chest | Chemdah; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Chemdah Chest #55 | 1347559618 | 0x505220C2 | Mementos chest | Chemdah; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Chemdah Chest #56 | 1347559619 | 0x505220C3 | Mementos chest | Chemdah; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Chemdah Chest #57 | 1347559620 | 0x505220C4 | Mementos chest | Chemdah; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Chemdah Chest #58 | 1347559621 | 0x505220C5 | Mementos chest | Chemdah; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Chemdah Chest #59 | 1347559622 | 0x505220C6 | Mementos chest | Chemdah; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Chemdah Chest #60 | 1347559623 | 0x505220C7 | Mementos chest | Chemdah; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Chemdah Chest #61 | 1347559624 | 0x505220C8 | Mementos chest | Chemdah; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Chemdah Chest #62 | 1347559625 | 0x505220C9 | Mementos chest | Chemdah; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Chemdah Chest #63 | 1347559626 | 0x505220CA | Mementos chest | Chemdah; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Chemdah Chest #64 | 1347559627 | 0x505220CB | Mementos chest | Chemdah; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Chemdah Chest #65 | 1347559628 | 0x505220CC | Mementos chest | Chemdah; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Chemdah Chest #66 | 1347559629 | 0x505220CD | Mementos chest | Chemdah; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Chemdah Chest #67 | 1347559630 | 0x505220CE | Mementos chest | Chemdah; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Chemdah Chest #68 | 1347559631 | 0x505220CF | Mementos chest | Chemdah; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Chemdah Chest #69 | 1347559632 | 0x505220D0 | Mementos chest | Chemdah; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Chemdah Chest #70 | 1347559633 | 0x505220D1 | Mementos chest | Chemdah; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Chemdah Chest #71 | 1347559634 | 0x505220D2 | Mementos chest | Chemdah; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Chemdah Chest #72 | 1347559635 | 0x505220D3 | Mementos chest | Chemdah; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Chemdah Chest #73 | 1347559636 | 0x505220D4 | Mementos chest | Chemdah; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Chemdah Chest #74 | 1347559637 | 0x505220D5 | Mementos chest | Chemdah; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Chemdah Chest #75 | 1347559638 | 0x505220D6 | Mementos chest | Chemdah; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Chemdah Chest #76 | 1347559639 | 0x505220D7 | Mementos chest | Chemdah; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Chemdah Chest #77 | 1347559640 | 0x505220D8 | Mementos chest | Chemdah; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Chemdah Chest #78 | 1347559641 | 0x505220D9 | Mementos chest | Chemdah; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Chemdah Chest #79 | 1347559642 | 0x505220DA | Mementos chest | Chemdah; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Chemdah Chest #80 | 1347559643 | 0x505220DB | Mementos chest | Chemdah; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Chemdah Chest #81 | 1347559644 | 0x505220DC | Mementos chest | Chemdah; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Chemdah Chest #82 | 1347559645 | 0x505220DD | Mementos chest | Chemdah; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Chemdah Chest #83 | 1347559646 | 0x505220DE | Mementos chest | Chemdah; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Chemdah Chest #84 | 1347559647 | 0x505220DF | Mementos chest | Chemdah; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Chemdah Chest #85 | 1347559648 | 0x505220E0 | Mementos chest | Chemdah; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Chemdah Chest #86 | 1347559649 | 0x505220E1 | Mementos chest | Chemdah; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Chemdah Chest #87 | 1347559650 | 0x505220E2 | Mementos chest | Chemdah; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Chemdah Chest #88 | 1347559651 | 0x505220E3 | Mementos chest | Chemdah; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Chemdah Chest #89 | 1347559652 | 0x505220E4 | Mementos chest | Chemdah; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Chemdah Chest #90 | 1347559653 | 0x505220E5 | Mementos chest | Chemdah; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Chemdah Chest #91 | 1347559654 | 0x505220E6 | Mementos chest | Chemdah; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Chemdah Chest #92 | 1347559655 | 0x505220E7 | Mementos chest | Chemdah; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Chemdah Chest #93 | 1347559656 | 0x505220E8 | Mementos chest | Chemdah; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Chemdah Chest #94 | 1347559657 | 0x505220E9 | Mementos chest | Chemdah; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Chemdah Chest #95 | 1347559658 | 0x505220EA | Mementos chest | Chemdah; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Chemdah Chest #96 | 1347559659 | 0x505220EB | Mementos chest | Chemdah; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Chemdah Chest #97 | 1347559660 | 0x505220EC | Mementos chest | Chemdah; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Chemdah Chest #98 | 1347559661 | 0x505220ED | Mementos chest | Chemdah; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Chemdah Chest #99 | 1347559662 | 0x505220EE | Mementos chest | Chemdah; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Chemdah Chest #100 | 1347559663 | 0x505220EF | Mementos chest | Chemdah; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
-| Mementos - Kaitul Chest #21 | 1347559664 | 0x505220F0 | Mementos chest | Kaitul; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Kaitul Chest #22 | 1347559665 | 0x505220F1 | Mementos chest | Kaitul; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Kaitul Chest #23 | 1347559666 | 0x505220F2 | Mementos chest | Kaitul; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Kaitul Chest #24 | 1347559667 | 0x505220F3 | Mementos chest | Kaitul; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Kaitul Chest #25 | 1347559668 | 0x505220F4 | Mementos chest | Kaitul; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Kaitul Chest #26 | 1347559669 | 0x505220F5 | Mementos chest | Kaitul; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Kaitul Chest #27 | 1347559670 | 0x505220F6 | Mementos chest | Kaitul; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Kaitul Chest #28 | 1347559671 | 0x505220F7 | Mementos chest | Kaitul; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Kaitul Chest #29 | 1347559672 | 0x505220F8 | Mementos chest | Kaitul; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Kaitul Chest #30 | 1347559673 | 0x505220F9 | Mementos chest | Kaitul; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Kaitul Chest #31 | 1347559674 | 0x505220FA | Mementos chest | Kaitul; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Kaitul Chest #32 | 1347559675 | 0x505220FB | Mementos chest | Kaitul; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Kaitul Chest #33 | 1347559676 | 0x505220FC | Mementos chest | Kaitul; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Kaitul Chest #34 | 1347559677 | 0x505220FD | Mementos chest | Kaitul; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Kaitul Chest #35 | 1347559678 | 0x505220FE | Mementos chest | Kaitul; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Kaitul Chest #36 | 1347559679 | 0x505220FF | Mementos chest | Kaitul; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Kaitul Chest #37 | 1347559680 | 0x50522100 | Mementos chest | Kaitul; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Kaitul Chest #38 | 1347559681 | 0x50522101 | Mementos chest | Kaitul; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Kaitul Chest #39 | 1347559682 | 0x50522102 | Mementos chest | Kaitul; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Kaitul Chest #40 | 1347559683 | 0x50522103 | Mementos chest | Kaitul; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Kaitul Chest #41 | 1347559684 | 0x50522104 | Mementos chest | Kaitul; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Kaitul Chest #42 | 1347559685 | 0x50522105 | Mementos chest | Kaitul; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Kaitul Chest #43 | 1347559686 | 0x50522106 | Mementos chest | Kaitul; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Kaitul Chest #44 | 1347559687 | 0x50522107 | Mementos chest | Kaitul; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Kaitul Chest #45 | 1347559688 | 0x50522108 | Mementos chest | Kaitul; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Kaitul Chest #46 | 1347559689 | 0x50522109 | Mementos chest | Kaitul; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Kaitul Chest #47 | 1347559690 | 0x5052210A | Mementos chest | Kaitul; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Kaitul Chest #48 | 1347559691 | 0x5052210B | Mementos chest | Kaitul; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Kaitul Chest #49 | 1347559692 | 0x5052210C | Mementos chest | Kaitul; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Kaitul Chest #50 | 1347559693 | 0x5052210D | Mementos chest | Kaitul; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Kaitul Chest #51 | 1347559694 | 0x5052210E | Mementos chest | Kaitul; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Kaitul Chest #52 | 1347559695 | 0x5052210F | Mementos chest | Kaitul; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Kaitul Chest #53 | 1347559696 | 0x50522110 | Mementos chest | Kaitul; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Kaitul Chest #54 | 1347559697 | 0x50522111 | Mementos chest | Kaitul; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Kaitul Chest #55 | 1347559698 | 0x50522112 | Mementos chest | Kaitul; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Kaitul Chest #56 | 1347559699 | 0x50522113 | Mementos chest | Kaitul; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Kaitul Chest #57 | 1347559700 | 0x50522114 | Mementos chest | Kaitul; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Kaitul Chest #58 | 1347559701 | 0x50522115 | Mementos chest | Kaitul; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Kaitul Chest #59 | 1347559702 | 0x50522116 | Mementos chest | Kaitul; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Kaitul Chest #60 | 1347559703 | 0x50522117 | Mementos chest | Kaitul; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Kaitul Chest #61 | 1347559704 | 0x50522118 | Mementos chest | Kaitul; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Kaitul Chest #62 | 1347559705 | 0x50522119 | Mementos chest | Kaitul; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Kaitul Chest #63 | 1347559706 | 0x5052211A | Mementos chest | Kaitul; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Kaitul Chest #64 | 1347559707 | 0x5052211B | Mementos chest | Kaitul; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Kaitul Chest #65 | 1347559708 | 0x5052211C | Mementos chest | Kaitul; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Kaitul Chest #66 | 1347559709 | 0x5052211D | Mementos chest | Kaitul; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Kaitul Chest #67 | 1347559710 | 0x5052211E | Mementos chest | Kaitul; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Kaitul Chest #68 | 1347559711 | 0x5052211F | Mementos chest | Kaitul; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Kaitul Chest #69 | 1347559712 | 0x50522120 | Mementos chest | Kaitul; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Kaitul Chest #70 | 1347559713 | 0x50522121 | Mementos chest | Kaitul; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Kaitul Chest #71 | 1347559714 | 0x50522122 | Mementos chest | Kaitul; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Kaitul Chest #72 | 1347559715 | 0x50522123 | Mementos chest | Kaitul; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Kaitul Chest #73 | 1347559716 | 0x50522124 | Mementos chest | Kaitul; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Kaitul Chest #74 | 1347559717 | 0x50522125 | Mementos chest | Kaitul; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Kaitul Chest #75 | 1347559718 | 0x50522126 | Mementos chest | Kaitul; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Kaitul Chest #76 | 1347559719 | 0x50522127 | Mementos chest | Kaitul; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Kaitul Chest #77 | 1347559720 | 0x50522128 | Mementos chest | Kaitul; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Kaitul Chest #78 | 1347559721 | 0x50522129 | Mementos chest | Kaitul; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Kaitul Chest #79 | 1347559722 | 0x5052212A | Mementos chest | Kaitul; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Kaitul Chest #80 | 1347559723 | 0x5052212B | Mementos chest | Kaitul; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Kaitul Chest #81 | 1347559724 | 0x5052212C | Mementos chest | Kaitul; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Kaitul Chest #82 | 1347559725 | 0x5052212D | Mementos chest | Kaitul; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Kaitul Chest #83 | 1347559726 | 0x5052212E | Mementos chest | Kaitul; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Kaitul Chest #84 | 1347559727 | 0x5052212F | Mementos chest | Kaitul; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Kaitul Chest #85 | 1347559728 | 0x50522130 | Mementos chest | Kaitul; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Kaitul Chest #86 | 1347559729 | 0x50522131 | Mementos chest | Kaitul; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Kaitul Chest #87 | 1347559730 | 0x50522132 | Mementos chest | Kaitul; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Kaitul Chest #88 | 1347559731 | 0x50522133 | Mementos chest | Kaitul; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Kaitul Chest #89 | 1347559732 | 0x50522134 | Mementos chest | Kaitul; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Kaitul Chest #90 | 1347559733 | 0x50522135 | Mementos chest | Kaitul; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Kaitul Chest #91 | 1347559734 | 0x50522136 | Mementos chest | Kaitul; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Kaitul Chest #92 | 1347559735 | 0x50522137 | Mementos chest | Kaitul; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Kaitul Chest #93 | 1347559736 | 0x50522138 | Mementos chest | Kaitul; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Kaitul Chest #94 | 1347559737 | 0x50522139 | Mementos chest | Kaitul; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Kaitul Chest #95 | 1347559738 | 0x5052213A | Mementos chest | Kaitul; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Kaitul Chest #96 | 1347559739 | 0x5052213B | Mementos chest | Kaitul; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Kaitul Chest #97 | 1347559740 | 0x5052213C | Mementos chest | Kaitul; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Kaitul Chest #98 | 1347559741 | 0x5052213D | Mementos chest | Kaitul; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Kaitul Chest #99 | 1347559742 | 0x5052213E | Mementos chest | Kaitul; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Kaitul Chest #100 | 1347559743 | 0x5052213F | Mementos chest | Kaitul; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
-| Mementos - Akzeriyyuth Chest #21 | 1347559744 | 0x50522140 | Mementos chest | Akzeriyyuth; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Akzeriyyuth Chest #22 | 1347559745 | 0x50522141 | Mementos chest | Akzeriyyuth; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Akzeriyyuth Chest #23 | 1347559746 | 0x50522142 | Mementos chest | Akzeriyyuth; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Akzeriyyuth Chest #24 | 1347559747 | 0x50522143 | Mementos chest | Akzeriyyuth; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Akzeriyyuth Chest #25 | 1347559748 | 0x50522144 | Mementos chest | Akzeriyyuth; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Akzeriyyuth Chest #26 | 1347559749 | 0x50522145 | Mementos chest | Akzeriyyuth; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Akzeriyyuth Chest #27 | 1347559750 | 0x50522146 | Mementos chest | Akzeriyyuth; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Akzeriyyuth Chest #28 | 1347559751 | 0x50522147 | Mementos chest | Akzeriyyuth; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Akzeriyyuth Chest #29 | 1347559752 | 0x50522148 | Mementos chest | Akzeriyyuth; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Akzeriyyuth Chest #30 | 1347559753 | 0x50522149 | Mementos chest | Akzeriyyuth; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Akzeriyyuth Chest #31 | 1347559754 | 0x5052214A | Mementos chest | Akzeriyyuth; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Akzeriyyuth Chest #32 | 1347559755 | 0x5052214B | Mementos chest | Akzeriyyuth; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Akzeriyyuth Chest #33 | 1347559756 | 0x5052214C | Mementos chest | Akzeriyyuth; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Akzeriyyuth Chest #34 | 1347559757 | 0x5052214D | Mementos chest | Akzeriyyuth; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Akzeriyyuth Chest #35 | 1347559758 | 0x5052214E | Mementos chest | Akzeriyyuth; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Akzeriyyuth Chest #36 | 1347559759 | 0x5052214F | Mementos chest | Akzeriyyuth; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Akzeriyyuth Chest #37 | 1347559760 | 0x50522150 | Mementos chest | Akzeriyyuth; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Akzeriyyuth Chest #38 | 1347559761 | 0x50522151 | Mementos chest | Akzeriyyuth; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Akzeriyyuth Chest #39 | 1347559762 | 0x50522152 | Mementos chest | Akzeriyyuth; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Akzeriyyuth Chest #40 | 1347559763 | 0x50522153 | Mementos chest | Akzeriyyuth; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Akzeriyyuth Chest #41 | 1347559764 | 0x50522154 | Mementos chest | Akzeriyyuth; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Akzeriyyuth Chest #42 | 1347559765 | 0x50522155 | Mementos chest | Akzeriyyuth; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Akzeriyyuth Chest #43 | 1347559766 | 0x50522156 | Mementos chest | Akzeriyyuth; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Akzeriyyuth Chest #44 | 1347559767 | 0x50522157 | Mementos chest | Akzeriyyuth; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Akzeriyyuth Chest #45 | 1347559768 | 0x50522158 | Mementos chest | Akzeriyyuth; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Akzeriyyuth Chest #46 | 1347559769 | 0x50522159 | Mementos chest | Akzeriyyuth; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Akzeriyyuth Chest #47 | 1347559770 | 0x5052215A | Mementos chest | Akzeriyyuth; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Akzeriyyuth Chest #48 | 1347559771 | 0x5052215B | Mementos chest | Akzeriyyuth; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Akzeriyyuth Chest #49 | 1347559772 | 0x5052215C | Mementos chest | Akzeriyyuth; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Akzeriyyuth Chest #50 | 1347559773 | 0x5052215D | Mementos chest | Akzeriyyuth; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Akzeriyyuth Chest #51 | 1347559774 | 0x5052215E | Mementos chest | Akzeriyyuth; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Akzeriyyuth Chest #52 | 1347559775 | 0x5052215F | Mementos chest | Akzeriyyuth; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Akzeriyyuth Chest #53 | 1347559776 | 0x50522160 | Mementos chest | Akzeriyyuth; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Akzeriyyuth Chest #54 | 1347559777 | 0x50522161 | Mementos chest | Akzeriyyuth; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Akzeriyyuth Chest #55 | 1347559778 | 0x50522162 | Mementos chest | Akzeriyyuth; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Akzeriyyuth Chest #56 | 1347559779 | 0x50522163 | Mementos chest | Akzeriyyuth; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Akzeriyyuth Chest #57 | 1347559780 | 0x50522164 | Mementos chest | Akzeriyyuth; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Akzeriyyuth Chest #58 | 1347559781 | 0x50522165 | Mementos chest | Akzeriyyuth; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Akzeriyyuth Chest #59 | 1347559782 | 0x50522166 | Mementos chest | Akzeriyyuth; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Akzeriyyuth Chest #60 | 1347559783 | 0x50522167 | Mementos chest | Akzeriyyuth; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Akzeriyyuth Chest #61 | 1347559784 | 0x50522168 | Mementos chest | Akzeriyyuth; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Akzeriyyuth Chest #62 | 1347559785 | 0x50522169 | Mementos chest | Akzeriyyuth; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Akzeriyyuth Chest #63 | 1347559786 | 0x5052216A | Mementos chest | Akzeriyyuth; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Akzeriyyuth Chest #64 | 1347559787 | 0x5052216B | Mementos chest | Akzeriyyuth; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Akzeriyyuth Chest #65 | 1347559788 | 0x5052216C | Mementos chest | Akzeriyyuth; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Akzeriyyuth Chest #66 | 1347559789 | 0x5052216D | Mementos chest | Akzeriyyuth; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Akzeriyyuth Chest #67 | 1347559790 | 0x5052216E | Mementos chest | Akzeriyyuth; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Akzeriyyuth Chest #68 | 1347559791 | 0x5052216F | Mementos chest | Akzeriyyuth; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Akzeriyyuth Chest #69 | 1347559792 | 0x50522170 | Mementos chest | Akzeriyyuth; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Akzeriyyuth Chest #70 | 1347559793 | 0x50522171 | Mementos chest | Akzeriyyuth; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Akzeriyyuth Chest #71 | 1347559794 | 0x50522172 | Mementos chest | Akzeriyyuth; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Akzeriyyuth Chest #72 | 1347559795 | 0x50522173 | Mementos chest | Akzeriyyuth; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Akzeriyyuth Chest #73 | 1347559796 | 0x50522174 | Mementos chest | Akzeriyyuth; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Akzeriyyuth Chest #74 | 1347559797 | 0x50522175 | Mementos chest | Akzeriyyuth; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Akzeriyyuth Chest #75 | 1347559798 | 0x50522176 | Mementos chest | Akzeriyyuth; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Akzeriyyuth Chest #76 | 1347559799 | 0x50522177 | Mementos chest | Akzeriyyuth; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Akzeriyyuth Chest #77 | 1347559800 | 0x50522178 | Mementos chest | Akzeriyyuth; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Akzeriyyuth Chest #78 | 1347559801 | 0x50522179 | Mementos chest | Akzeriyyuth; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Akzeriyyuth Chest #79 | 1347559802 | 0x5052217A | Mementos chest | Akzeriyyuth; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Akzeriyyuth Chest #80 | 1347559803 | 0x5052217B | Mementos chest | Akzeriyyuth; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Akzeriyyuth Chest #81 | 1347559804 | 0x5052217C | Mementos chest | Akzeriyyuth; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Akzeriyyuth Chest #82 | 1347559805 | 0x5052217D | Mementos chest | Akzeriyyuth; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Akzeriyyuth Chest #83 | 1347559806 | 0x5052217E | Mementos chest | Akzeriyyuth; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Akzeriyyuth Chest #84 | 1347559807 | 0x5052217F | Mementos chest | Akzeriyyuth; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Akzeriyyuth Chest #85 | 1347559808 | 0x50522180 | Mementos chest | Akzeriyyuth; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Akzeriyyuth Chest #86 | 1347559809 | 0x50522181 | Mementos chest | Akzeriyyuth; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Akzeriyyuth Chest #87 | 1347559810 | 0x50522182 | Mementos chest | Akzeriyyuth; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Akzeriyyuth Chest #88 | 1347559811 | 0x50522183 | Mementos chest | Akzeriyyuth; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Akzeriyyuth Chest #89 | 1347559812 | 0x50522184 | Mementos chest | Akzeriyyuth; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Akzeriyyuth Chest #90 | 1347559813 | 0x50522185 | Mementos chest | Akzeriyyuth; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Akzeriyyuth Chest #91 | 1347559814 | 0x50522186 | Mementos chest | Akzeriyyuth; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Akzeriyyuth Chest #92 | 1347559815 | 0x50522187 | Mementos chest | Akzeriyyuth; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Akzeriyyuth Chest #93 | 1347559816 | 0x50522188 | Mementos chest | Akzeriyyuth; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Akzeriyyuth Chest #94 | 1347559817 | 0x50522189 | Mementos chest | Akzeriyyuth; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Akzeriyyuth Chest #95 | 1347559818 | 0x5052218A | Mementos chest | Akzeriyyuth; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Akzeriyyuth Chest #96 | 1347559819 | 0x5052218B | Mementos chest | Akzeriyyuth; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Akzeriyyuth Chest #97 | 1347559820 | 0x5052218C | Mementos chest | Akzeriyyuth; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Akzeriyyuth Chest #98 | 1347559821 | 0x5052218D | Mementos chest | Akzeriyyuth; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Akzeriyyuth Chest #99 | 1347559822 | 0x5052218E | Mementos chest | Akzeriyyuth; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Akzeriyyuth Chest #100 | 1347559823 | 0x5052218F | Mementos chest | Akzeriyyuth; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
-| Mementos - Adyeshach Chest #21 | 1347559824 | 0x50522190 | Mementos chest | Adyeshach; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Adyeshach Chest #22 | 1347559825 | 0x50522191 | Mementos chest | Adyeshach; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Adyeshach Chest #23 | 1347559826 | 0x50522192 | Mementos chest | Adyeshach; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Adyeshach Chest #24 | 1347559827 | 0x50522193 | Mementos chest | Adyeshach; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Adyeshach Chest #25 | 1347559828 | 0x50522194 | Mementos chest | Adyeshach; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Adyeshach Chest #26 | 1347559829 | 0x50522195 | Mementos chest | Adyeshach; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Adyeshach Chest #27 | 1347559830 | 0x50522196 | Mementos chest | Adyeshach; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Adyeshach Chest #28 | 1347559831 | 0x50522197 | Mementos chest | Adyeshach; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Adyeshach Chest #29 | 1347559832 | 0x50522198 | Mementos chest | Adyeshach; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Adyeshach Chest #30 | 1347559833 | 0x50522199 | Mementos chest | Adyeshach; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Adyeshach Chest #31 | 1347559834 | 0x5052219A | Mementos chest | Adyeshach; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Adyeshach Chest #32 | 1347559835 | 0x5052219B | Mementos chest | Adyeshach; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Adyeshach Chest #33 | 1347559836 | 0x5052219C | Mementos chest | Adyeshach; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Adyeshach Chest #34 | 1347559837 | 0x5052219D | Mementos chest | Adyeshach; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Adyeshach Chest #35 | 1347559838 | 0x5052219E | Mementos chest | Adyeshach; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Adyeshach Chest #36 | 1347559839 | 0x5052219F | Mementos chest | Adyeshach; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Adyeshach Chest #37 | 1347559840 | 0x505221A0 | Mementos chest | Adyeshach; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Adyeshach Chest #38 | 1347559841 | 0x505221A1 | Mementos chest | Adyeshach; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Adyeshach Chest #39 | 1347559842 | 0x505221A2 | Mementos chest | Adyeshach; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Adyeshach Chest #40 | 1347559843 | 0x505221A3 | Mementos chest | Adyeshach; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Adyeshach Chest #41 | 1347559844 | 0x505221A4 | Mementos chest | Adyeshach; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Adyeshach Chest #42 | 1347559845 | 0x505221A5 | Mementos chest | Adyeshach; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Adyeshach Chest #43 | 1347559846 | 0x505221A6 | Mementos chest | Adyeshach; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Adyeshach Chest #44 | 1347559847 | 0x505221A7 | Mementos chest | Adyeshach; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Adyeshach Chest #45 | 1347559848 | 0x505221A8 | Mementos chest | Adyeshach; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Adyeshach Chest #46 | 1347559849 | 0x505221A9 | Mementos chest | Adyeshach; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Adyeshach Chest #47 | 1347559850 | 0x505221AA | Mementos chest | Adyeshach; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Adyeshach Chest #48 | 1347559851 | 0x505221AB | Mementos chest | Adyeshach; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Adyeshach Chest #49 | 1347559852 | 0x505221AC | Mementos chest | Adyeshach; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Adyeshach Chest #50 | 1347559853 | 0x505221AD | Mementos chest | Adyeshach; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Adyeshach Chest #51 | 1347559854 | 0x505221AE | Mementos chest | Adyeshach; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Adyeshach Chest #52 | 1347559855 | 0x505221AF | Mementos chest | Adyeshach; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Adyeshach Chest #53 | 1347559856 | 0x505221B0 | Mementos chest | Adyeshach; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Adyeshach Chest #54 | 1347559857 | 0x505221B1 | Mementos chest | Adyeshach; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Adyeshach Chest #55 | 1347559858 | 0x505221B2 | Mementos chest | Adyeshach; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Adyeshach Chest #56 | 1347559859 | 0x505221B3 | Mementos chest | Adyeshach; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Adyeshach Chest #57 | 1347559860 | 0x505221B4 | Mementos chest | Adyeshach; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Adyeshach Chest #58 | 1347559861 | 0x505221B5 | Mementos chest | Adyeshach; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Adyeshach Chest #59 | 1347559862 | 0x505221B6 | Mementos chest | Adyeshach; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Adyeshach Chest #60 | 1347559863 | 0x505221B7 | Mementos chest | Adyeshach; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Adyeshach Chest #61 | 1347559864 | 0x505221B8 | Mementos chest | Adyeshach; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Adyeshach Chest #62 | 1347559865 | 0x505221B9 | Mementos chest | Adyeshach; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Adyeshach Chest #63 | 1347559866 | 0x505221BA | Mementos chest | Adyeshach; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Adyeshach Chest #64 | 1347559867 | 0x505221BB | Mementos chest | Adyeshach; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Adyeshach Chest #65 | 1347559868 | 0x505221BC | Mementos chest | Adyeshach; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Adyeshach Chest #66 | 1347559869 | 0x505221BD | Mementos chest | Adyeshach; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Adyeshach Chest #67 | 1347559870 | 0x505221BE | Mementos chest | Adyeshach; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Adyeshach Chest #68 | 1347559871 | 0x505221BF | Mementos chest | Adyeshach; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Adyeshach Chest #69 | 1347559872 | 0x505221C0 | Mementos chest | Adyeshach; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Adyeshach Chest #70 | 1347559873 | 0x505221C1 | Mementos chest | Adyeshach; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Adyeshach Chest #71 | 1347559874 | 0x505221C2 | Mementos chest | Adyeshach; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Adyeshach Chest #72 | 1347559875 | 0x505221C3 | Mementos chest | Adyeshach; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Adyeshach Chest #73 | 1347559876 | 0x505221C4 | Mementos chest | Adyeshach; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Adyeshach Chest #74 | 1347559877 | 0x505221C5 | Mementos chest | Adyeshach; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Adyeshach Chest #75 | 1347559878 | 0x505221C6 | Mementos chest | Adyeshach; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Adyeshach Chest #76 | 1347559879 | 0x505221C7 | Mementos chest | Adyeshach; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Adyeshach Chest #77 | 1347559880 | 0x505221C8 | Mementos chest | Adyeshach; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Adyeshach Chest #78 | 1347559881 | 0x505221C9 | Mementos chest | Adyeshach; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Adyeshach Chest #79 | 1347559882 | 0x505221CA | Mementos chest | Adyeshach; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Adyeshach Chest #80 | 1347559883 | 0x505221CB | Mementos chest | Adyeshach; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Adyeshach Chest #81 | 1347559884 | 0x505221CC | Mementos chest | Adyeshach; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Adyeshach Chest #82 | 1347559885 | 0x505221CD | Mementos chest | Adyeshach; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Adyeshach Chest #83 | 1347559886 | 0x505221CE | Mementos chest | Adyeshach; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Adyeshach Chest #84 | 1347559887 | 0x505221CF | Mementos chest | Adyeshach; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Adyeshach Chest #85 | 1347559888 | 0x505221D0 | Mementos chest | Adyeshach; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Adyeshach Chest #86 | 1347559889 | 0x505221D1 | Mementos chest | Adyeshach; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Adyeshach Chest #87 | 1347559890 | 0x505221D2 | Mementos chest | Adyeshach; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Adyeshach Chest #88 | 1347559891 | 0x505221D3 | Mementos chest | Adyeshach; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Adyeshach Chest #89 | 1347559892 | 0x505221D4 | Mementos chest | Adyeshach; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Adyeshach Chest #90 | 1347559893 | 0x505221D5 | Mementos chest | Adyeshach; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Adyeshach Chest #91 | 1347559894 | 0x505221D6 | Mementos chest | Adyeshach; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Adyeshach Chest #92 | 1347559895 | 0x505221D7 | Mementos chest | Adyeshach; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Adyeshach Chest #93 | 1347559896 | 0x505221D8 | Mementos chest | Adyeshach; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Adyeshach Chest #94 | 1347559897 | 0x505221D9 | Mementos chest | Adyeshach; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Adyeshach Chest #95 | 1347559898 | 0x505221DA | Mementos chest | Adyeshach; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Adyeshach Chest #96 | 1347559899 | 0x505221DB | Mementos chest | Adyeshach; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Adyeshach Chest #97 | 1347559900 | 0x505221DC | Mementos chest | Adyeshach; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Adyeshach Chest #98 | 1347559901 | 0x505221DD | Mementos chest | Adyeshach; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Adyeshach Chest #99 | 1347559902 | 0x505221DE | Mementos chest | Adyeshach; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Adyeshach Chest #100 | 1347559903 | 0x505221DF | Mementos chest | Adyeshach; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
-| Mementos - Sheriruth Chest #21 | 1347559904 | 0x505221E0 | Mementos chest | Sheriruth; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Sheriruth Chest #22 | 1347559905 | 0x505221E1 | Mementos chest | Sheriruth; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Sheriruth Chest #23 | 1347559906 | 0x505221E2 | Mementos chest | Sheriruth; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Sheriruth Chest #24 | 1347559907 | 0x505221E3 | Mementos chest | Sheriruth; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Sheriruth Chest #25 | 1347559908 | 0x505221E4 | Mementos chest | Sheriruth; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Sheriruth Chest #26 | 1347559909 | 0x505221E5 | Mementos chest | Sheriruth; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Sheriruth Chest #27 | 1347559910 | 0x505221E6 | Mementos chest | Sheriruth; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Sheriruth Chest #28 | 1347559911 | 0x505221E7 | Mementos chest | Sheriruth; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Sheriruth Chest #29 | 1347559912 | 0x505221E8 | Mementos chest | Sheriruth; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Sheriruth Chest #30 | 1347559913 | 0x505221E9 | Mementos chest | Sheriruth; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Sheriruth Chest #31 | 1347559914 | 0x505221EA | Mementos chest | Sheriruth; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Sheriruth Chest #32 | 1347559915 | 0x505221EB | Mementos chest | Sheriruth; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Sheriruth Chest #33 | 1347559916 | 0x505221EC | Mementos chest | Sheriruth; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Sheriruth Chest #34 | 1347559917 | 0x505221ED | Mementos chest | Sheriruth; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Sheriruth Chest #35 | 1347559918 | 0x505221EE | Mementos chest | Sheriruth; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Sheriruth Chest #36 | 1347559919 | 0x505221EF | Mementos chest | Sheriruth; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Sheriruth Chest #37 | 1347559920 | 0x505221F0 | Mementos chest | Sheriruth; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Sheriruth Chest #38 | 1347559921 | 0x505221F1 | Mementos chest | Sheriruth; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Sheriruth Chest #39 | 1347559922 | 0x505221F2 | Mementos chest | Sheriruth; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Sheriruth Chest #40 | 1347559923 | 0x505221F3 | Mementos chest | Sheriruth; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Sheriruth Chest #41 | 1347559924 | 0x505221F4 | Mementos chest | Sheriruth; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Sheriruth Chest #42 | 1347559925 | 0x505221F5 | Mementos chest | Sheriruth; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Sheriruth Chest #43 | 1347559926 | 0x505221F6 | Mementos chest | Sheriruth; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Sheriruth Chest #44 | 1347559927 | 0x505221F7 | Mementos chest | Sheriruth; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Sheriruth Chest #45 | 1347559928 | 0x505221F8 | Mementos chest | Sheriruth; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Sheriruth Chest #46 | 1347559929 | 0x505221F9 | Mementos chest | Sheriruth; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Sheriruth Chest #47 | 1347559930 | 0x505221FA | Mementos chest | Sheriruth; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Sheriruth Chest #48 | 1347559931 | 0x505221FB | Mementos chest | Sheriruth; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Sheriruth Chest #49 | 1347559932 | 0x505221FC | Mementos chest | Sheriruth; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Sheriruth Chest #50 | 1347559933 | 0x505221FD | Mementos chest | Sheriruth; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Sheriruth Chest #51 | 1347559934 | 0x505221FE | Mementos chest | Sheriruth; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Sheriruth Chest #52 | 1347559935 | 0x505221FF | Mementos chest | Sheriruth; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Sheriruth Chest #53 | 1347559936 | 0x50522200 | Mementos chest | Sheriruth; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Sheriruth Chest #54 | 1347559937 | 0x50522201 | Mementos chest | Sheriruth; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Sheriruth Chest #55 | 1347559938 | 0x50522202 | Mementos chest | Sheriruth; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Sheriruth Chest #56 | 1347559939 | 0x50522203 | Mementos chest | Sheriruth; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Sheriruth Chest #57 | 1347559940 | 0x50522204 | Mementos chest | Sheriruth; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Sheriruth Chest #58 | 1347559941 | 0x50522205 | Mementos chest | Sheriruth; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Sheriruth Chest #59 | 1347559942 | 0x50522206 | Mementos chest | Sheriruth; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Sheriruth Chest #60 | 1347559943 | 0x50522207 | Mementos chest | Sheriruth; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Sheriruth Chest #61 | 1347559944 | 0x50522208 | Mementos chest | Sheriruth; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Sheriruth Chest #62 | 1347559945 | 0x50522209 | Mementos chest | Sheriruth; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Sheriruth Chest #63 | 1347559946 | 0x5052220A | Mementos chest | Sheriruth; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Sheriruth Chest #64 | 1347559947 | 0x5052220B | Mementos chest | Sheriruth; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Sheriruth Chest #65 | 1347559948 | 0x5052220C | Mementos chest | Sheriruth; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Sheriruth Chest #66 | 1347559949 | 0x5052220D | Mementos chest | Sheriruth; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Sheriruth Chest #67 | 1347559950 | 0x5052220E | Mementos chest | Sheriruth; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Sheriruth Chest #68 | 1347559951 | 0x5052220F | Mementos chest | Sheriruth; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Sheriruth Chest #69 | 1347559952 | 0x50522210 | Mementos chest | Sheriruth; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Sheriruth Chest #70 | 1347559953 | 0x50522211 | Mementos chest | Sheriruth; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Sheriruth Chest #71 | 1347559954 | 0x50522212 | Mementos chest | Sheriruth; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Sheriruth Chest #72 | 1347559955 | 0x50522213 | Mementos chest | Sheriruth; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Sheriruth Chest #73 | 1347559956 | 0x50522214 | Mementos chest | Sheriruth; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Sheriruth Chest #74 | 1347559957 | 0x50522215 | Mementos chest | Sheriruth; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Sheriruth Chest #75 | 1347559958 | 0x50522216 | Mementos chest | Sheriruth; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Sheriruth Chest #76 | 1347559959 | 0x50522217 | Mementos chest | Sheriruth; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Sheriruth Chest #77 | 1347559960 | 0x50522218 | Mementos chest | Sheriruth; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Sheriruth Chest #78 | 1347559961 | 0x50522219 | Mementos chest | Sheriruth; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Sheriruth Chest #79 | 1347559962 | 0x5052221A | Mementos chest | Sheriruth; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Sheriruth Chest #80 | 1347559963 | 0x5052221B | Mementos chest | Sheriruth; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Sheriruth Chest #81 | 1347559964 | 0x5052221C | Mementos chest | Sheriruth; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Sheriruth Chest #82 | 1347559965 | 0x5052221D | Mementos chest | Sheriruth; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Sheriruth Chest #83 | 1347559966 | 0x5052221E | Mementos chest | Sheriruth; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Sheriruth Chest #84 | 1347559967 | 0x5052221F | Mementos chest | Sheriruth; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Sheriruth Chest #85 | 1347559968 | 0x50522220 | Mementos chest | Sheriruth; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Sheriruth Chest #86 | 1347559969 | 0x50522221 | Mementos chest | Sheriruth; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Sheriruth Chest #87 | 1347559970 | 0x50522222 | Mementos chest | Sheriruth; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Sheriruth Chest #88 | 1347559971 | 0x50522223 | Mementos chest | Sheriruth; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Sheriruth Chest #89 | 1347559972 | 0x50522224 | Mementos chest | Sheriruth; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Sheriruth Chest #90 | 1347559973 | 0x50522225 | Mementos chest | Sheriruth; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Sheriruth Chest #91 | 1347559974 | 0x50522226 | Mementos chest | Sheriruth; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Sheriruth Chest #92 | 1347559975 | 0x50522227 | Mementos chest | Sheriruth; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Sheriruth Chest #93 | 1347559976 | 0x50522228 | Mementos chest | Sheriruth; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Sheriruth Chest #94 | 1347559977 | 0x50522229 | Mementos chest | Sheriruth; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Sheriruth Chest #95 | 1347559978 | 0x5052222A | Mementos chest | Sheriruth; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Sheriruth Chest #96 | 1347559979 | 0x5052222B | Mementos chest | Sheriruth; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Sheriruth Chest #97 | 1347559980 | 0x5052222C | Mementos chest | Sheriruth; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Sheriruth Chest #98 | 1347559981 | 0x5052222D | Mementos chest | Sheriruth; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Sheriruth Chest #99 | 1347559982 | 0x5052222E | Mementos chest | Sheriruth; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Sheriruth Chest #100 | 1347559983 | 0x5052222F | Mementos chest | Sheriruth; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |
-| Mementos - Iweleth Chest #21 | 1347559984 | 0x50522230 | Mementos chest | Iweleth; regenerating chest check #21 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #22 | 1347559985 | 0x50522231 | Mementos chest | Iweleth; regenerating chest check #22 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #23 | 1347559986 | 0x50522232 | Mementos chest | Iweleth; regenerating chest check #23 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #24 | 1347559987 | 0x50522233 | Mementos chest | Iweleth; regenerating chest check #24 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #25 | 1347559988 | 0x50522234 | Mementos chest | Iweleth; regenerating chest check #25 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #26 | 1347559989 | 0x50522235 | Mementos chest | Iweleth; regenerating chest check #26 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #27 | 1347559990 | 0x50522236 | Mementos chest | Iweleth; regenerating chest check #27 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #28 | 1347559991 | 0x50522237 | Mementos chest | Iweleth; regenerating chest check #28 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #29 | 1347559992 | 0x50522238 | Mementos chest | Iweleth; regenerating chest check #29 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #30 | 1347559993 | 0x50522239 | Mementos chest | Iweleth; regenerating chest check #30 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #31 | 1347559994 | 0x5052223A | Mementos chest | Iweleth; regenerating chest check #31 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #32 | 1347559995 | 0x5052223B | Mementos chest | Iweleth; regenerating chest check #32 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #33 | 1347559996 | 0x5052223C | Mementos chest | Iweleth; regenerating chest check #33 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #34 | 1347559997 | 0x5052223D | Mementos chest | Iweleth; regenerating chest check #34 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #35 | 1347559998 | 0x5052223E | Mementos chest | Iweleth; regenerating chest check #35 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #36 | 1347559999 | 0x5052223F | Mementos chest | Iweleth; regenerating chest check #36 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #37 | 1347560000 | 0x50522240 | Mementos chest | Iweleth; regenerating chest check #37 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #38 | 1347560001 | 0x50522241 | Mementos chest | Iweleth; regenerating chest check #38 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #39 | 1347560002 | 0x50522242 | Mementos chest | Iweleth; regenerating chest check #39 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #40 | 1347560003 | 0x50522243 | Mementos chest | Iweleth; regenerating chest check #40 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #41 | 1347560004 | 0x50522244 | Mementos chest | Iweleth; regenerating chest check #41 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #42 | 1347560005 | 0x50522245 | Mementos chest | Iweleth; regenerating chest check #42 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #43 | 1347560006 | 0x50522246 | Mementos chest | Iweleth; regenerating chest check #43 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #44 | 1347560007 | 0x50522247 | Mementos chest | Iweleth; regenerating chest check #44 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #45 | 1347560008 | 0x50522248 | Mementos chest | Iweleth; regenerating chest check #45 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #46 | 1347560009 | 0x50522249 | Mementos chest | Iweleth; regenerating chest check #46 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #47 | 1347560010 | 0x5052224A | Mementos chest | Iweleth; regenerating chest check #47 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #48 | 1347560011 | 0x5052224B | Mementos chest | Iweleth; regenerating chest check #48 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #49 | 1347560012 | 0x5052224C | Mementos chest | Iweleth; regenerating chest check #49 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #50 | 1347560013 | 0x5052224D | Mementos chest | Iweleth; regenerating chest check #50 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #51 | 1347560014 | 0x5052224E | Mementos chest | Iweleth; regenerating chest check #51 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #52 | 1347560015 | 0x5052224F | Mementos chest | Iweleth; regenerating chest check #52 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #53 | 1347560016 | 0x50522250 | Mementos chest | Iweleth; regenerating chest check #53 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #54 | 1347560017 | 0x50522251 | Mementos chest | Iweleth; regenerating chest check #54 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #55 | 1347560018 | 0x50522252 | Mementos chest | Iweleth; regenerating chest check #55 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #56 | 1347560019 | 0x50522253 | Mementos chest | Iweleth; regenerating chest check #56 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #57 | 1347560020 | 0x50522254 | Mementos chest | Iweleth; regenerating chest check #57 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #58 | 1347560021 | 0x50522255 | Mementos chest | Iweleth; regenerating chest check #58 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #59 | 1347560022 | 0x50522256 | Mementos chest | Iweleth; regenerating chest check #59 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #60 | 1347560023 | 0x50522257 | Mementos chest | Iweleth; regenerating chest check #60 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #61 | 1347560024 | 0x50522258 | Mementos chest | Iweleth; regenerating chest check #61 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #62 | 1347560025 | 0x50522259 | Mementos chest | Iweleth; regenerating chest check #62 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #63 | 1347560026 | 0x5052225A | Mementos chest | Iweleth; regenerating chest check #63 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #64 | 1347560027 | 0x5052225B | Mementos chest | Iweleth; regenerating chest check #64 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #65 | 1347560028 | 0x5052225C | Mementos chest | Iweleth; regenerating chest check #65 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #66 | 1347560029 | 0x5052225D | Mementos chest | Iweleth; regenerating chest check #66 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #67 | 1347560030 | 0x5052225E | Mementos chest | Iweleth; regenerating chest check #67 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #68 | 1347560031 | 0x5052225F | Mementos chest | Iweleth; regenerating chest check #68 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #69 | 1347560032 | 0x50522260 | Mementos chest | Iweleth; regenerating chest check #69 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #70 | 1347560033 | 0x50522261 | Mementos chest | Iweleth; regenerating chest check #70 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #71 | 1347560034 | 0x50522262 | Mementos chest | Iweleth; regenerating chest check #71 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #72 | 1347560035 | 0x50522263 | Mementos chest | Iweleth; regenerating chest check #72 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #73 | 1347560036 | 0x50522264 | Mementos chest | Iweleth; regenerating chest check #73 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #74 | 1347560037 | 0x50522265 | Mementos chest | Iweleth; regenerating chest check #74 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #75 | 1347560038 | 0x50522266 | Mementos chest | Iweleth; regenerating chest check #75 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #76 | 1347560039 | 0x50522267 | Mementos chest | Iweleth; regenerating chest check #76 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #77 | 1347560040 | 0x50522268 | Mementos chest | Iweleth; regenerating chest check #77 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #78 | 1347560041 | 0x50522269 | Mementos chest | Iweleth; regenerating chest check #78 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #79 | 1347560042 | 0x5052226A | Mementos chest | Iweleth; regenerating chest check #79 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #80 | 1347560043 | 0x5052226B | Mementos chest | Iweleth; regenerating chest check #80 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #81 | 1347560044 | 0x5052226C | Mementos chest | Iweleth; regenerating chest check #81 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #82 | 1347560045 | 0x5052226D | Mementos chest | Iweleth; regenerating chest check #82 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #83 | 1347560046 | 0x5052226E | Mementos chest | Iweleth; regenerating chest check #83 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #84 | 1347560047 | 0x5052226F | Mementos chest | Iweleth; regenerating chest check #84 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #85 | 1347560048 | 0x50522270 | Mementos chest | Iweleth; regenerating chest check #85 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #86 | 1347560049 | 0x50522271 | Mementos chest | Iweleth; regenerating chest check #86 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #87 | 1347560050 | 0x50522272 | Mementos chest | Iweleth; regenerating chest check #87 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #88 | 1347560051 | 0x50522273 | Mementos chest | Iweleth; regenerating chest check #88 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #89 | 1347560052 | 0x50522274 | Mementos chest | Iweleth; regenerating chest check #89 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #90 | 1347560053 | 0x50522275 | Mementos chest | Iweleth; regenerating chest check #90 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #91 | 1347560054 | 0x50522276 | Mementos chest | Iweleth; regenerating chest check #91 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #92 | 1347560055 | 0x50522277 | Mementos chest | Iweleth; regenerating chest check #92 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #93 | 1347560056 | 0x50522278 | Mementos chest | Iweleth; regenerating chest check #93 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #94 | 1347560057 | 0x50522279 | Mementos chest | Iweleth; regenerating chest check #94 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #95 | 1347560058 | 0x5052227A | Mementos chest | Iweleth; regenerating chest check #95 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #96 | 1347560059 | 0x5052227B | Mementos chest | Iweleth; regenerating chest check #96 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #97 | 1347560060 | 0x5052227C | Mementos chest | Iweleth; regenerating chest check #97 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #98 | 1347560061 | 0x5052227D | Mementos chest | Iweleth; regenerating chest check #98 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #99 | 1347560062 | 0x5052227E | Mementos chest | Iweleth; regenerating chest check #99 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Iweleth Chest #100 | 1347560063 | 0x5052227F | Mementos chest | Iweleth; regenerating chest check #100 | Reserved Iweleth ID; no chests generated | No |
-| Mementos - Da'at Chest #21 | 1347560064 | 0x50522280 | Mementos chest | Da'at; regenerating chest check #21 | Path is at or before the goal tier; mementos_chests_per_path >= 21 | No |
-| Mementos - Da'at Chest #22 | 1347560065 | 0x50522281 | Mementos chest | Da'at; regenerating chest check #22 | Path is at or before the goal tier; mementos_chests_per_path >= 22 | No |
-| Mementos - Da'at Chest #23 | 1347560066 | 0x50522282 | Mementos chest | Da'at; regenerating chest check #23 | Path is at or before the goal tier; mementos_chests_per_path >= 23 | No |
-| Mementos - Da'at Chest #24 | 1347560067 | 0x50522283 | Mementos chest | Da'at; regenerating chest check #24 | Path is at or before the goal tier; mementos_chests_per_path >= 24 | No |
-| Mementos - Da'at Chest #25 | 1347560068 | 0x50522284 | Mementos chest | Da'at; regenerating chest check #25 | Path is at or before the goal tier; mementos_chests_per_path >= 25 | No |
-| Mementos - Da'at Chest #26 | 1347560069 | 0x50522285 | Mementos chest | Da'at; regenerating chest check #26 | Path is at or before the goal tier; mementos_chests_per_path >= 26 | No |
-| Mementos - Da'at Chest #27 | 1347560070 | 0x50522286 | Mementos chest | Da'at; regenerating chest check #27 | Path is at or before the goal tier; mementos_chests_per_path >= 27 | No |
-| Mementos - Da'at Chest #28 | 1347560071 | 0x50522287 | Mementos chest | Da'at; regenerating chest check #28 | Path is at or before the goal tier; mementos_chests_per_path >= 28 | No |
-| Mementos - Da'at Chest #29 | 1347560072 | 0x50522288 | Mementos chest | Da'at; regenerating chest check #29 | Path is at or before the goal tier; mementos_chests_per_path >= 29 | No |
-| Mementos - Da'at Chest #30 | 1347560073 | 0x50522289 | Mementos chest | Da'at; regenerating chest check #30 | Path is at or before the goal tier; mementos_chests_per_path >= 30 | No |
-| Mementos - Da'at Chest #31 | 1347560074 | 0x5052228A | Mementos chest | Da'at; regenerating chest check #31 | Path is at or before the goal tier; mementos_chests_per_path >= 31 | No |
-| Mementos - Da'at Chest #32 | 1347560075 | 0x5052228B | Mementos chest | Da'at; regenerating chest check #32 | Path is at or before the goal tier; mementos_chests_per_path >= 32 | No |
-| Mementos - Da'at Chest #33 | 1347560076 | 0x5052228C | Mementos chest | Da'at; regenerating chest check #33 | Path is at or before the goal tier; mementos_chests_per_path >= 33 | No |
-| Mementos - Da'at Chest #34 | 1347560077 | 0x5052228D | Mementos chest | Da'at; regenerating chest check #34 | Path is at or before the goal tier; mementos_chests_per_path >= 34 | No |
-| Mementos - Da'at Chest #35 | 1347560078 | 0x5052228E | Mementos chest | Da'at; regenerating chest check #35 | Path is at or before the goal tier; mementos_chests_per_path >= 35 | No |
-| Mementos - Da'at Chest #36 | 1347560079 | 0x5052228F | Mementos chest | Da'at; regenerating chest check #36 | Path is at or before the goal tier; mementos_chests_per_path >= 36 | No |
-| Mementos - Da'at Chest #37 | 1347560080 | 0x50522290 | Mementos chest | Da'at; regenerating chest check #37 | Path is at or before the goal tier; mementos_chests_per_path >= 37 | No |
-| Mementos - Da'at Chest #38 | 1347560081 | 0x50522291 | Mementos chest | Da'at; regenerating chest check #38 | Path is at or before the goal tier; mementos_chests_per_path >= 38 | No |
-| Mementos - Da'at Chest #39 | 1347560082 | 0x50522292 | Mementos chest | Da'at; regenerating chest check #39 | Path is at or before the goal tier; mementos_chests_per_path >= 39 | No |
-| Mementos - Da'at Chest #40 | 1347560083 | 0x50522293 | Mementos chest | Da'at; regenerating chest check #40 | Path is at or before the goal tier; mementos_chests_per_path >= 40 | No |
-| Mementos - Da'at Chest #41 | 1347560084 | 0x50522294 | Mementos chest | Da'at; regenerating chest check #41 | Path is at or before the goal tier; mementos_chests_per_path >= 41 | No |
-| Mementos - Da'at Chest #42 | 1347560085 | 0x50522295 | Mementos chest | Da'at; regenerating chest check #42 | Path is at or before the goal tier; mementos_chests_per_path >= 42 | No |
-| Mementos - Da'at Chest #43 | 1347560086 | 0x50522296 | Mementos chest | Da'at; regenerating chest check #43 | Path is at or before the goal tier; mementos_chests_per_path >= 43 | No |
-| Mementos - Da'at Chest #44 | 1347560087 | 0x50522297 | Mementos chest | Da'at; regenerating chest check #44 | Path is at or before the goal tier; mementos_chests_per_path >= 44 | No |
-| Mementos - Da'at Chest #45 | 1347560088 | 0x50522298 | Mementos chest | Da'at; regenerating chest check #45 | Path is at or before the goal tier; mementos_chests_per_path >= 45 | No |
-| Mementos - Da'at Chest #46 | 1347560089 | 0x50522299 | Mementos chest | Da'at; regenerating chest check #46 | Path is at or before the goal tier; mementos_chests_per_path >= 46 | No |
-| Mementos - Da'at Chest #47 | 1347560090 | 0x5052229A | Mementos chest | Da'at; regenerating chest check #47 | Path is at or before the goal tier; mementos_chests_per_path >= 47 | No |
-| Mementos - Da'at Chest #48 | 1347560091 | 0x5052229B | Mementos chest | Da'at; regenerating chest check #48 | Path is at or before the goal tier; mementos_chests_per_path >= 48 | No |
-| Mementos - Da'at Chest #49 | 1347560092 | 0x5052229C | Mementos chest | Da'at; regenerating chest check #49 | Path is at or before the goal tier; mementos_chests_per_path >= 49 | No |
-| Mementos - Da'at Chest #50 | 1347560093 | 0x5052229D | Mementos chest | Da'at; regenerating chest check #50 | Path is at or before the goal tier; mementos_chests_per_path >= 50 | No |
-| Mementos - Da'at Chest #51 | 1347560094 | 0x5052229E | Mementos chest | Da'at; regenerating chest check #51 | Path is at or before the goal tier; mementos_chests_per_path >= 51 | No |
-| Mementos - Da'at Chest #52 | 1347560095 | 0x5052229F | Mementos chest | Da'at; regenerating chest check #52 | Path is at or before the goal tier; mementos_chests_per_path >= 52 | No |
-| Mementos - Da'at Chest #53 | 1347560096 | 0x505222A0 | Mementos chest | Da'at; regenerating chest check #53 | Path is at or before the goal tier; mementos_chests_per_path >= 53 | No |
-| Mementos - Da'at Chest #54 | 1347560097 | 0x505222A1 | Mementos chest | Da'at; regenerating chest check #54 | Path is at or before the goal tier; mementos_chests_per_path >= 54 | No |
-| Mementos - Da'at Chest #55 | 1347560098 | 0x505222A2 | Mementos chest | Da'at; regenerating chest check #55 | Path is at or before the goal tier; mementos_chests_per_path >= 55 | No |
-| Mementos - Da'at Chest #56 | 1347560099 | 0x505222A3 | Mementos chest | Da'at; regenerating chest check #56 | Path is at or before the goal tier; mementos_chests_per_path >= 56 | No |
-| Mementos - Da'at Chest #57 | 1347560100 | 0x505222A4 | Mementos chest | Da'at; regenerating chest check #57 | Path is at or before the goal tier; mementos_chests_per_path >= 57 | No |
-| Mementos - Da'at Chest #58 | 1347560101 | 0x505222A5 | Mementos chest | Da'at; regenerating chest check #58 | Path is at or before the goal tier; mementos_chests_per_path >= 58 | No |
-| Mementos - Da'at Chest #59 | 1347560102 | 0x505222A6 | Mementos chest | Da'at; regenerating chest check #59 | Path is at or before the goal tier; mementos_chests_per_path >= 59 | No |
-| Mementos - Da'at Chest #60 | 1347560103 | 0x505222A7 | Mementos chest | Da'at; regenerating chest check #60 | Path is at or before the goal tier; mementos_chests_per_path >= 60 | No |
-| Mementos - Da'at Chest #61 | 1347560104 | 0x505222A8 | Mementos chest | Da'at; regenerating chest check #61 | Path is at or before the goal tier; mementos_chests_per_path >= 61 | No |
-| Mementos - Da'at Chest #62 | 1347560105 | 0x505222A9 | Mementos chest | Da'at; regenerating chest check #62 | Path is at or before the goal tier; mementos_chests_per_path >= 62 | No |
-| Mementos - Da'at Chest #63 | 1347560106 | 0x505222AA | Mementos chest | Da'at; regenerating chest check #63 | Path is at or before the goal tier; mementos_chests_per_path >= 63 | No |
-| Mementos - Da'at Chest #64 | 1347560107 | 0x505222AB | Mementos chest | Da'at; regenerating chest check #64 | Path is at or before the goal tier; mementos_chests_per_path >= 64 | No |
-| Mementos - Da'at Chest #65 | 1347560108 | 0x505222AC | Mementos chest | Da'at; regenerating chest check #65 | Path is at or before the goal tier; mementos_chests_per_path >= 65 | No |
-| Mementos - Da'at Chest #66 | 1347560109 | 0x505222AD | Mementos chest | Da'at; regenerating chest check #66 | Path is at or before the goal tier; mementos_chests_per_path >= 66 | No |
-| Mementos - Da'at Chest #67 | 1347560110 | 0x505222AE | Mementos chest | Da'at; regenerating chest check #67 | Path is at or before the goal tier; mementos_chests_per_path >= 67 | No |
-| Mementos - Da'at Chest #68 | 1347560111 | 0x505222AF | Mementos chest | Da'at; regenerating chest check #68 | Path is at or before the goal tier; mementos_chests_per_path >= 68 | No |
-| Mementos - Da'at Chest #69 | 1347560112 | 0x505222B0 | Mementos chest | Da'at; regenerating chest check #69 | Path is at or before the goal tier; mementos_chests_per_path >= 69 | No |
-| Mementos - Da'at Chest #70 | 1347560113 | 0x505222B1 | Mementos chest | Da'at; regenerating chest check #70 | Path is at or before the goal tier; mementos_chests_per_path >= 70 | No |
-| Mementos - Da'at Chest #71 | 1347560114 | 0x505222B2 | Mementos chest | Da'at; regenerating chest check #71 | Path is at or before the goal tier; mementos_chests_per_path >= 71 | No |
-| Mementos - Da'at Chest #72 | 1347560115 | 0x505222B3 | Mementos chest | Da'at; regenerating chest check #72 | Path is at or before the goal tier; mementos_chests_per_path >= 72 | No |
-| Mementos - Da'at Chest #73 | 1347560116 | 0x505222B4 | Mementos chest | Da'at; regenerating chest check #73 | Path is at or before the goal tier; mementos_chests_per_path >= 73 | No |
-| Mementos - Da'at Chest #74 | 1347560117 | 0x505222B5 | Mementos chest | Da'at; regenerating chest check #74 | Path is at or before the goal tier; mementos_chests_per_path >= 74 | No |
-| Mementos - Da'at Chest #75 | 1347560118 | 0x505222B6 | Mementos chest | Da'at; regenerating chest check #75 | Path is at or before the goal tier; mementos_chests_per_path >= 75 | No |
-| Mementos - Da'at Chest #76 | 1347560119 | 0x505222B7 | Mementos chest | Da'at; regenerating chest check #76 | Path is at or before the goal tier; mementos_chests_per_path >= 76 | No |
-| Mementos - Da'at Chest #77 | 1347560120 | 0x505222B8 | Mementos chest | Da'at; regenerating chest check #77 | Path is at or before the goal tier; mementos_chests_per_path >= 77 | No |
-| Mementos - Da'at Chest #78 | 1347560121 | 0x505222B9 | Mementos chest | Da'at; regenerating chest check #78 | Path is at or before the goal tier; mementos_chests_per_path >= 78 | No |
-| Mementos - Da'at Chest #79 | 1347560122 | 0x505222BA | Mementos chest | Da'at; regenerating chest check #79 | Path is at or before the goal tier; mementos_chests_per_path >= 79 | No |
-| Mementos - Da'at Chest #80 | 1347560123 | 0x505222BB | Mementos chest | Da'at; regenerating chest check #80 | Path is at or before the goal tier; mementos_chests_per_path >= 80 | No |
-| Mementos - Da'at Chest #81 | 1347560124 | 0x505222BC | Mementos chest | Da'at; regenerating chest check #81 | Path is at or before the goal tier; mementos_chests_per_path >= 81 | No |
-| Mementos - Da'at Chest #82 | 1347560125 | 0x505222BD | Mementos chest | Da'at; regenerating chest check #82 | Path is at or before the goal tier; mementos_chests_per_path >= 82 | No |
-| Mementos - Da'at Chest #83 | 1347560126 | 0x505222BE | Mementos chest | Da'at; regenerating chest check #83 | Path is at or before the goal tier; mementos_chests_per_path >= 83 | No |
-| Mementos - Da'at Chest #84 | 1347560127 | 0x505222BF | Mementos chest | Da'at; regenerating chest check #84 | Path is at or before the goal tier; mementos_chests_per_path >= 84 | No |
-| Mementos - Da'at Chest #85 | 1347560128 | 0x505222C0 | Mementos chest | Da'at; regenerating chest check #85 | Path is at or before the goal tier; mementos_chests_per_path >= 85 | No |
-| Mementos - Da'at Chest #86 | 1347560129 | 0x505222C1 | Mementos chest | Da'at; regenerating chest check #86 | Path is at or before the goal tier; mementos_chests_per_path >= 86 | No |
-| Mementos - Da'at Chest #87 | 1347560130 | 0x505222C2 | Mementos chest | Da'at; regenerating chest check #87 | Path is at or before the goal tier; mementos_chests_per_path >= 87 | No |
-| Mementos - Da'at Chest #88 | 1347560131 | 0x505222C3 | Mementos chest | Da'at; regenerating chest check #88 | Path is at or before the goal tier; mementos_chests_per_path >= 88 | No |
-| Mementos - Da'at Chest #89 | 1347560132 | 0x505222C4 | Mementos chest | Da'at; regenerating chest check #89 | Path is at or before the goal tier; mementos_chests_per_path >= 89 | No |
-| Mementos - Da'at Chest #90 | 1347560133 | 0x505222C5 | Mementos chest | Da'at; regenerating chest check #90 | Path is at or before the goal tier; mementos_chests_per_path >= 90 | No |
-| Mementos - Da'at Chest #91 | 1347560134 | 0x505222C6 | Mementos chest | Da'at; regenerating chest check #91 | Path is at or before the goal tier; mementos_chests_per_path >= 91 | No |
-| Mementos - Da'at Chest #92 | 1347560135 | 0x505222C7 | Mementos chest | Da'at; regenerating chest check #92 | Path is at or before the goal tier; mementos_chests_per_path >= 92 | No |
-| Mementos - Da'at Chest #93 | 1347560136 | 0x505222C8 | Mementos chest | Da'at; regenerating chest check #93 | Path is at or before the goal tier; mementos_chests_per_path >= 93 | No |
-| Mementos - Da'at Chest #94 | 1347560137 | 0x505222C9 | Mementos chest | Da'at; regenerating chest check #94 | Path is at or before the goal tier; mementos_chests_per_path >= 94 | No |
-| Mementos - Da'at Chest #95 | 1347560138 | 0x505222CA | Mementos chest | Da'at; regenerating chest check #95 | Path is at or before the goal tier; mementos_chests_per_path >= 95 | No |
-| Mementos - Da'at Chest #96 | 1347560139 | 0x505222CB | Mementos chest | Da'at; regenerating chest check #96 | Path is at or before the goal tier; mementos_chests_per_path >= 96 | No |
-| Mementos - Da'at Chest #97 | 1347560140 | 0x505222CC | Mementos chest | Da'at; regenerating chest check #97 | Path is at or before the goal tier; mementos_chests_per_path >= 97 | No |
-| Mementos - Da'at Chest #98 | 1347560141 | 0x505222CD | Mementos chest | Da'at; regenerating chest check #98 | Path is at or before the goal tier; mementos_chests_per_path >= 98 | No |
-| Mementos - Da'at Chest #99 | 1347560142 | 0x505222CE | Mementos chest | Da'at; regenerating chest check #99 | Path is at or before the goal tier; mementos_chests_per_path >= 99 | No |
-| Mementos - Da'at Chest #100 | 1347560143 | 0x505222CF | Mementos chest | Da'at; regenerating chest check #100 | Path is at or before the goal tier; mementos_chests_per_path >= 100 | No |

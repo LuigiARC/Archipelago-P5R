@@ -124,18 +124,8 @@ MEMENTOS_PATHS = (
 # Keep Iweleth's old block reserved in the datapackage. Has no chests.
 MEMENTOS_CHEST_PATH_INDICES = tuple(i for i in range(len(MEMENTOS_PATHS)) if i != 7)
 MEMENTOS_CHESTS_PER_PATH_MAX = MementosChestsPerPath.range_end
-MEMENTOS_LEGACY_CHESTS_PER_PATH = 20
-MEMENTOS_GENERIC_CHEST_EXTENSION_BASE_ID = 0x5052_2000
 MEMENTOS_GENERIC_CHEST_MAX = len(MEMENTOS_PATHS) * MEMENTOS_CHESTS_PER_PATH_MAX
 MEMENTOS_GENERIC_CHEST_BASE_ID = 0x5052_0400
-
-
-def _mementos_generic_chest_id(path_index: int, n: int) -> int:
-    if n <= MEMENTOS_LEGACY_CHESTS_PER_PATH:
-        return MEMENTOS_GENERIC_CHEST_BASE_ID + path_index * MEMENTOS_LEGACY_CHESTS_PER_PATH + n - 1
-    return (MEMENTOS_GENERIC_CHEST_EXTENSION_BASE_ID
-            + path_index * (MEMENTOS_CHESTS_PER_PATH_MAX - MEMENTOS_LEGACY_CHESTS_PER_PATH)
-            + n - MEMENTOS_LEGACY_CHESTS_PER_PATH - 1)
 
 
 def _mementos_generic_chest_name(path_index: int, n: int) -> str:
@@ -249,7 +239,8 @@ class Persona5RoyalWorld(World):
         **{ability["name"]: ability["location_id"] for ability in CONFIDANT_ABILITIES},
         **{persona["name"]: persona["location_id"] for persona in PERSONAS},
         **{
-            name: _mementos_generic_chest_id(path_index, n)
+            name: MEMENTOS_GENERIC_CHEST_BASE_ID
+            + path_index * MEMENTOS_CHESTS_PER_PATH_MAX + n - 1
             for (path_index, n), name in MEMENTOS_GENERIC_CHEST_NAMES.items()
         },
     }
@@ -624,7 +615,7 @@ class Persona5RoyalWorld(World):
         goal_keys = self.goal_palace_keys()
         total_locations = self.total_location_count()
         return {
-            "client_version": 19,
+            "client_version": 20,
             "active_location_ids": sorted(location.address for location in self.multiworld.get_locations(self.player)),
             "goal_stage": self.goal_stage(),
             "goal_yaldabaoth": "yaldabaoth" in goal_keys,
@@ -666,7 +657,6 @@ class Persona5RoyalWorld(World):
             "depths_access_tier": PALACE_BY_KEY["yaldabaoth"]["progressive_index"],
             "mementos_chests_per_path_max": MEMENTOS_CHESTS_PER_PATH_MAX,
             "mementos_generic_chest_base_id": MEMENTOS_GENERIC_CHEST_BASE_ID,
-            "mementos_generic_chest_extension_base_id": MEMENTOS_GENERIC_CHEST_EXTENSION_BASE_ID,
             "progressive_palace_access": bool(self.options.progressive_palace_access.value),
             "xp_multiplier": self.options.xp_multiplier.value,
             "money_multiplier": self.options.money_multiplier.value,
