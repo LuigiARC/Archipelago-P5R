@@ -1,9 +1,14 @@
 from dataclasses import dataclass
 from collections import Counter
+from .items import CATALOG as ITEM_CATALOG
 from Options import (
     DeathLink as BaseDeathLink, OptionError, OptionSet, PerGameCommonOptions, Range,
     StartInventory, StartInventoryPool, Toggle,
 )
+
+
+CATEGORY_ITEM_COUNTS = Counter(item["category"] for item in ITEM_CATALOG["native_items"]
+                               if item["randomized"])
 
 
 PALACE_KEYS = frozenset({
@@ -37,7 +42,7 @@ class MementosChestsPerPath(Range):
 
     display_name = "Mementos Chests Per Path"
     range_start = 1
-    range_end = 20
+    range_end = 100
     default = 5
 
 
@@ -53,8 +58,8 @@ class ShopItemCount(Range):
 
     display_name = "Shop Item Count"
     range_start = 0
-    range_end = 500
-    default = 20
+    range_end = 2500
+    default = 80
 
 
 class ShopMinimumPrice(Range):
@@ -81,7 +86,7 @@ class GoalCompendium(Toggle):
 
 class ProgressivePalaceAccess(Toggle):
     """Whether Palace access/calling-card permissions come from two shared progressive items
-    (on, default) or from 8 distinct per-Palace items instead (off).
+    (on, default) or from 9 distinct per-Palace items instead (off).
     """
 
     display_name = "Progressive Palace Access"
@@ -166,7 +171,7 @@ class CategoryItemCount(Range):
     Only one copy of each weapon or armor item per character who can equip it.
     """
     range_start = 0
-    range_end = 500
+    range_end = max(CATEGORY_ITEM_COUNTS.values())
     default = 0
 
     def __init__(self, value):
@@ -191,74 +196,82 @@ class CategoryItemCount(Range):
 
 
 class RandomizeMeleeWeapons(CategoryItemCount):
-    """Individual melee weapon rewards: set to 0 to disable (range 0–500).
+    """Individual melee weapon rewards: set to 0 to disable (range 0–195).
     195 individual items. Example: Rebel Knife.
     One weapon in the pool possible per character who can equip them.
 
     """
+    range_end = CATEGORY_ITEM_COUNTS["melee_weapon"]
     display_name = "Melee Weapon Pool Count"
     default = 20
 
 
 class RandomizeGuns(CategoryItemCount):
-    """Individual gun rewards: set to 0 to disable (range 0–500).
+    """Individual gun rewards: set to 0 to disable (range 0–106).
     106 individual items. Example: Tkachev.
     One weapon in the pool possible per character who can equip them.
     """
+    range_end = CATEGORY_ITEM_COUNTS["ranged_weapon"]
     display_name = "Gun Pool Count"
     default = 15
 
 
 class RandomizeArmor(CategoryItemCount):
-    """Individual armor rewards: set to 0 to disable (range 0–500).
+    """Individual armor rewards: set to 0 to disable (range 0–200).
     200 individual items. Example: Dark Undershirt.
     One copy per character who can equip it
     """
+    range_end = CATEGORY_ITEM_COUNTS["armor"]
     display_name = "Armor Pool Count"
     default = 25
 
 
 class RandomizeAccessories(CategoryItemCount):
-    """Individual accessory rewards: set to 0 to disable (range 0–500).
+    """Individual accessory rewards: set to 0 to disable (range 0–439).
     439 individual items. Example: Hip Glasses.
     Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
     """
+    range_end = CATEGORY_ITEM_COUNTS["accessory"]
     display_name = "Accessory Pool Count"
     default = 25
 
 
 class RandomizeConsumables(CategoryItemCount):
-    """Individual consumable rewards: set to 0 to disable (range 0–500).
+    """Individual consumable rewards: set to 0 to disable (range 0–551).
     551 individual items. Example: Soma.
     Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
     """
+    range_end = CATEGORY_ITEM_COUNTS["consumable"]
     display_name = "Consumable Pool Count"
     default = -1
 
 
 class RandomizeMaterials(CategoryItemCount):
-    """Individual material rewards: set to 0 to disable (range 0–500).
+    """Individual material rewards: set to 0 to disable (range 0–168).
     168 individual items. Example: Gold Coin.
     Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
     """
+    range_end = CATEGORY_ITEM_COUNTS["material"]
     display_name = "Material Pool Count"
     default = 0
 
 
 class RandomizeSkillCards(CategoryItemCount):
-    """Individual skill card rewards: set to 0 to disable (range 0–500).
+    """Individual skill card rewards: set to 0 to disable (range 0–459).
     459 individual items. Example: Agi.
     Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
     """
+    range_end = CATEGORY_ITEM_COUNTS["skill_card"]
     display_name = "Skill Card Pool Count"
     default = 30
 
 
 class RandomizeOutfits(CategoryItemCount):
-    """Individual outfit rewards: set to 0 to disable (range 0–500).
+    """Individual outfit rewards: set to 0 to disable (range 0–273).
     273 individual items. Example: Shujin Uniform.
     Duplicates allowed; counts must fit available slots. Explicit counts exclude bundles.
     """
+    range_end = CATEGORY_ITEM_COUNTS["outfit"]
     display_name = "Outfit Pool Count"
     default = 0
 

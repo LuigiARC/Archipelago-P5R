@@ -1,6 +1,6 @@
 # Items
 
-2606 registered AP item names, including 2512 individual native items.
+2607 registered AP item names, including 2512 individual native items.
 
 ## Categorization
 
@@ -34,6 +34,7 @@ Weapons, armor, functional accessories, skill cards and usable battle/field supp
 | 2nd Mate Badge | 1347625179 | 0x505320DB | Accessories | 0x20DB ×1 | Random reward | Useful | 1 | — | randomize_accessories |
 | 31 | 1347629687 | 0x50533277 | Consumables / infiltration tools | 0x3277 ×1 | Random reward | Filler | — | — | randomize_consumables |
 | 48-Sided 3D Puzzle | 1347629604 | 0x50533224 | Consumables / infiltration tools | 0x3224 ×1 | Random reward | Filler | — | — | randomize_consumables |
+| 5,000 Yen | 1347555330 | 0x50521002 | AP progression / event / party reward | — (AP logic/reward) | Empty filler | Filler | — | — | All randomization categories disabled |
 | ABCs of Crafting | 1347629734 | 0x505332A6 | Consumables / infiltration tools | 0x32A6 ×1 | Random reward | Filler | — | — | randomize_consumables |
 | AR-X | 1347649677 | 0x5053808D | Ranged weapons / guns | 0x808D ×1 | Random reward | Useful | 3 | attack: 215, accuracy: 75, rounds: 10 | randomize_guns |
 | ARM PC | 1347625206 | 0x505320F6 | Accessories | 0x20F6 ×1 | Random reward | Useful | 4 | — | randomize_accessories |
@@ -567,6 +568,7 @@ Weapons, armor, functional accessories, skill cards and usable battle/field supp
 | Demonica Suit (Outfit 0x7111) | 1347645713 | 0x50537111 | Outfits | 0x7111 ×1 | Random reward | Filler | — | — | randomize_outfits |
 | Demonica Suit (Outfit 0x7112) | 1347645714 | 0x50537112 | Outfits | 0x7112 ×1 | Random reward | Filler | — | — | randomize_outfits |
 | Demonica Suit (Outfit 0x7113) | 1347645715 | 0x50537113 | Outfits | 0x7113 ×1 | Random reward | Filler | — | — | randomize_outfits |
+| Depths of Mementos Palace | 1347555368 | 0x50521028 | AP progression / event / party reward | — (AP logic/reward) | Progression / reward pool | Progression | — | — | — |
 | Designer Perfume | 1347629145 | 0x50533059 | Consumables / infiltration tools | 0x3059 ×1 | Random reward | Filler | — | — | randomize_consumables |
 | Designer Shades | 1347625038 | 0x5053204E | Accessories | 0x204E ×1 | Random reward | Useful | 1 | — | randomize_accessories |
 | Desire and Hope | 1347633229 | 0x5053404D | Key items | 0x404D ×1 | Starting only | Filler | — | — | — |
@@ -2383,7 +2385,6 @@ Weapons, armor, functional accessories, skill cards and usable battle/field supp
 | Tentarafoo | 1347641401 | 0x50536039 | Skill cards | 0x6039 ×1 | Random reward | Useful | — | — | randomize_skill_cards |
 | Terror Claw | 1347641484 | 0x5053608C | Skill cards | 0x608C ×1 | Random reward | Useful | — | — | randomize_skill_cards |
 | Terror Claw Belt | 1347625368 | 0x50532198 | Accessories | 0x2198 ×1 | Random reward | Useful | 1 | — | randomize_accessories |
-| Test Filler | 1347555330 | 0x50521002 | AP progression / event / party reward | — (AP logic/reward) | Empty filler | Filler | — | — | All randomization categories disabled |
 | Tetra Break | 1347641542 | 0x505360C6 | Skill cards | 0x60C6 ×1 | Random reward | Useful | — | — | randomize_skill_cards |
 | Tetra Hammer | 1347629256 | 0x505330C8 | Consumables / infiltration tools | 0x30C8 ×1 | Random reward | Useful | — | — | randomize_consumables |
 | Tetraja | 1347641541 | 0x505360C5 | Skill cards | 0x60C5 ×1 | Random reward | Useful | — | — | randomize_skill_cards |

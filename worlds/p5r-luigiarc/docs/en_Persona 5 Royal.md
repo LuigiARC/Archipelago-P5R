@@ -5,16 +5,16 @@ This is a palaces-only implementation, which means you don't interact with the c
 
 ## Features and available checks
 
-The default configuration provides **231 checks**:
+The default configuration provides **265 checks**:
 
-- **155 named Palace chest checks**, with vanilla rewards replaced by their scouted AP items.
-- **Eight calling-card checks** and **eight Palace-completion checks**.
-- **20 numbered AP shop checks** by default, configurable from 0 to 500. The default price range is 1,000–10,000 yen. Shop checks unlock across the eight Palace-access tiers.
-- **40 Mementos chest checks** by default: five checks in each of eight chest-bearing Paths, configurable from 1 to 20 per Path.
-- **232 optional Persona-registration checks** through Compendium Sanity. Enabling these increases the default total to **463 checks**.
+- **134 named Palace/finale chest checks**, with vanilla rewards replaced by their scouted AP items.
+- **Eight calling-card checks**, **seven Palace-completion checks**, and **Yaldabaoth boss completion check**.
+- **80 numbered AP shop checks** by default, configurable from 0 to 2,500. The default price range is 1,000–10,000 yen. Shop checks unlock across the eight Palace-access tiers through Yaldabaoth.
+- **35 Mementos chest checks** by default: five checks in each of seven chest-bearing Paths, configurable from 1 to 100 per Path.
+- **232 optional Persona-registration checks** through Compendium Sanity. Enabling these increases the default total to **454 checks**.
 
 ## Available goals
-- One or multiple **Palace-clear goals**: Kamoshida, Madarame, Kaneshiro, Futaba, Okumura, Sae, Shido or Mementos. The default is **Shido**.
+- One or multiple **Palace-clear goals**: Kamoshida, Madarame, Kaneshiro, Futaba, Okumura, Sae, Shido, Yaldabaoth or Maruki. The default is **Yaldabaoth**.
 - Compendium completion, which can be used alone or alongside Palace goals. The default is **disabled**.
 
 ## Gameplay features

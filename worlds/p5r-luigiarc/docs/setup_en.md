@@ -70,7 +70,7 @@ Set the top-level `name` to your desired slot name, up to 16 characters. This is
 name you enter in the client's Connection menu; it must match the generated slot.
 Keep the `game` value and game-options section named `Persona 5 Royal (luigiarc)`.
 
-The defaults use Yaldabaoth as the goal, 20 shop checks priced from 1,000 to 10,000 yen,
+The defaults use Yaldabaoth as the goal, 80 shop checks priced from 1,000 to 10,000 yen,
 five chest checks per Mementos Path, and DeathLink enabled with 30% received damage.
 See the [game details](en_Persona%205%20Royal.md) for the available checks and features.
 

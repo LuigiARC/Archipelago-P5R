@@ -8,7 +8,7 @@ from worlds.AutoWorld import WebWorld, World
 from worlds.generic.Rules import set_rule
 from Options import OptionError
 
-from .options import ITEM_CATEGORY_OPTIONS, Persona5RoyalOptions
+from .options import ITEM_CATEGORY_OPTIONS, Persona5RoyalOptions, ShopItemCount, MementosChestsPerPath
 from .catalog_data import catalog_bytes
 from .locations import CATALOG as CHEST_DOCUMENT
 from .palaces import CATALOG as PALACE_DOCUMENT
@@ -82,12 +82,14 @@ LABORATORY_CLEAR_NAME = "Laboratory of Melancholy - Palace Clear"
 PALACE_BY_KEY = {palace["key"]: palace for palace in PALACES}
 YALDABAOTH_CLEAR_NAME = "Qliphoth World - Defeat Yaldabaoth"
 YALDABAOTH_CLEAR_ID = 0x5052_0188
-GOAL_BY_KEY = {**PALACE_BY_KEY, "yaldabaoth": {
-    "name": YALDABAOTH_CLEAR_NAME, "location_id": YALDABAOTH_CLEAR_ID,
-}}
+GOAL_BY_KEY = PALACE_BY_KEY
 DEFAULT_GOAL_KEYS = frozenset({"yaldabaoth"})
+CALLING_CARD_CHEST_NAMES = frozenset({
+    "Pyramid of Wrath - Chamber of Emptiness Chest",
+    "Spaceport of Greed - Weapon Maintenance Infiltration Chest",
+})
 SHOP_LOCATION_BASE_ID = 0x5052_0C00
-SHOP_ITEM_COUNT_MAX = 500
+SHOP_ITEM_COUNT_MAX = ShopItemCount.range_end
 SHOP_LOCATION_NAMES = {n: f"Shop Item #{n}" for n in range(1, SHOP_ITEM_COUNT_MAX + 1)}
 
 # Two shared progressive items replace 16 distinct per-Palace items
@@ -98,7 +100,7 @@ PROGRESSIVE_CALLING_CARD_ID = PALACE_DOCUMENT["progressive_calling_card_item_id"
 
 
 def _palace_base_name(palace: dict) -> str:
-    return palace["name"].rsplit(" - ", 1)[0]
+    return "Depths of Mementos" if palace["key"] == "yaldabaoth" else palace["name"].rsplit(" - ", 1)[0]
 
 
 def _palace_merged_item_name(palace: dict) -> str:
@@ -121,9 +123,19 @@ MEMENTOS_PATHS = (
 )
 # Keep Iweleth's old block reserved in the datapackage. Has no chests.
 MEMENTOS_CHEST_PATH_INDICES = tuple(i for i in range(len(MEMENTOS_PATHS)) if i != 7)
-MEMENTOS_CHESTS_PER_PATH_MAX = 20
+MEMENTOS_CHESTS_PER_PATH_MAX = MementosChestsPerPath.range_end
+MEMENTOS_LEGACY_CHESTS_PER_PATH = 20
+MEMENTOS_GENERIC_CHEST_EXTENSION_BASE_ID = 0x5052_2000
 MEMENTOS_GENERIC_CHEST_MAX = len(MEMENTOS_PATHS) * MEMENTOS_CHESTS_PER_PATH_MAX
 MEMENTOS_GENERIC_CHEST_BASE_ID = 0x5052_0400
+
+
+def _mementos_generic_chest_id(path_index: int, n: int) -> int:
+    if n <= MEMENTOS_LEGACY_CHESTS_PER_PATH:
+        return MEMENTOS_GENERIC_CHEST_BASE_ID + path_index * MEMENTOS_LEGACY_CHESTS_PER_PATH + n - 1
+    return (MEMENTOS_GENERIC_CHEST_EXTENSION_BASE_ID
+            + path_index * (MEMENTOS_CHESTS_PER_PATH_MAX - MEMENTOS_LEGACY_CHESTS_PER_PATH)
+            + n - MEMENTOS_LEGACY_CHESTS_PER_PATH - 1)
 
 
 def _mementos_generic_chest_name(path_index: int, n: int) -> str:
@@ -237,16 +249,15 @@ class Persona5RoyalWorld(World):
         **{ability["name"]: ability["location_id"] for ability in CONFIDANT_ABILITIES},
         **{persona["name"]: persona["location_id"] for persona in PERSONAS},
         **{
-            name: MEMENTOS_GENERIC_CHEST_BASE_ID
-            + path_index * MEMENTOS_CHESTS_PER_PATH_MAX + n - 1
+            name: _mementos_generic_chest_id(path_index, n)
             for (path_index, n), name in MEMENTOS_GENERIC_CHEST_NAMES.items()
         },
     }
 
     def goal_stage(self) -> int:
         if self.options.goal_compendium.value:
-            return 16
-        return max(15 if key == "yaldabaoth" else PALACE_BY_KEY[key]["progressive_index"] * 2
+            return 18
+        return max(PALACE_BY_KEY[key]["progressive_index"] * 2
                    for key in self.goal_palace_keys())
 
     def palace_access_tiers(self) -> int:
@@ -258,19 +269,23 @@ class Persona5RoyalWorld(World):
 
     def active_chests(self) -> list[dict]:
         areas = {PALACE_BASE_NAMES[palace["key"]] for palace in self.active_palaces()}
-        if self.goal_stage() >= 15:
+        if self.goal_stage() >= 16:
             areas.update({"Depths of Mementos", "Qliphoth World"})
         return [chest for chest in CHESTS if chest["palace"] in areas]
+
+    def _persona_access_tier(self, persona_id: int) -> int:
+        tier = persona_level_tier(persona_id)
+        return 9 if tier == 8 else tier
 
     def active_personas(self) -> list[dict]:
         if not self.compendium_sanity_enabled():
             return []
         return [persona for persona in PERSONAS
-                if persona_level_tier(persona["persona_id"]) <= self.palace_access_tiers()]
+                if self._persona_access_tier(persona["persona_id"]) <= self.palace_access_tiers()]
 
     def active_mementos_path_indices(self) -> tuple[int, ...]:
         return tuple(index for index in MEMENTOS_CHEST_PATH_INDICES
-                     if index <= self.palace_access_tiers())
+                     if (9 if index == 8 else index) <= self.palace_access_tiers())
 
     def create_regions(self) -> None:
         menu = Region("Menu", self.player, self.multiworld)
@@ -310,9 +325,6 @@ class Persona5RoyalWorld(World):
                 )
                 for n in range(1, self.options.mementos_chests_per_path.value + 1)
             )
-        if "yaldabaoth" in self.goal_palace_keys():
-            menu.locations.append(Persona5RoyalLocation(
-                self.player, YALDABAOTH_CLEAR_NAME, YALDABAOTH_CLEAR_ID, menu))
         self.multiworld.regions.append(menu)
 
     def goal_palace_keys(self) -> list[str]:
@@ -388,10 +400,19 @@ class Persona5RoyalWorld(World):
         }
         requested_total = sum(requested.values())
         if requested_total > reward_count:
+            missing = requested_total - reward_count
+            required_shops = self.options.shop_item_count.value + missing
+            shop_advice = (
+                f"Set shop_item_count to at least {required_shops} with the current other checks or enable sanities. "
+                if required_shops <= SHOP_ITEM_COUNT_MAX else
+                f"fixing this using only shops would require shop_item_count: {required_shops}, "
+                f"above its maximum of {SHOP_ITEM_COUNT_MAX}. "
+            )
             raise OptionError(
                 f"{self.player_name}: category item counts request {requested_total} entries, "
                 f"but only {reward_count} reward slots are available after required items. "
-                "Lower category counts or add checks (shops, Mementos chests, Compendium Sanity)."
+                f"Need {missing} more reward checks. {shop_advice}"
+                "Lower category counts or add Mementos chests or Sanity checks."
             )
         rewards = []
         equipment_counts = Counter()
@@ -450,7 +471,6 @@ class Persona5RoyalWorld(World):
     def total_location_count(self) -> int:
         return (
             len(self.active_chests()) + len(self.active_palaces()) * 2 + self.options.shop_item_count.value
-            + int("yaldabaoth" in self.goal_palace_keys())
             + len(self.active_personas())
             + len(self.active_mementos_path_indices()) * self.options.mementos_chests_per_path.value
         )
@@ -517,18 +537,21 @@ class Persona5RoyalWorld(World):
     def set_rules(self) -> None:
         if self.compendium_sanity_enabled():
             for persona in self.active_personas():
-                tier = persona_level_tier(persona["persona_id"])
+                tier = self._persona_access_tier(persona["persona_id"])
                 set_rule(
                     self.get_location(persona["name"]),
                     lambda state, tier=tier: self._palace_progress_met(state, tier),
                 )
 
         for palace in self.active_palaces():
-            # Exploring the Palace's chests only needs Palace access.
             for chest in CHESTS_BY_PALACE_BASE_NAME.get(PALACE_BASE_NAMES[palace["key"]], []):
                 set_rule(
                     self.get_location(chest["name"]),
-                    lambda state, palace=palace: self._palace_access_met(state, palace),
+                    lambda state, palace=palace, chest=chest: (
+                        self._palace_calling_card_met(state, palace)
+                        if chest["name"] in CALLING_CARD_CHEST_NAMES
+                        else self._palace_access_met(state, palace)
+                    ),
                 )
             set_rule(
                 self.get_location(palace["calling_card_name"]),
@@ -540,10 +563,6 @@ class Persona5RoyalWorld(World):
                 self.get_location(palace["name"]),
                 lambda state, palace=palace: self._palace_calling_card_met(state, palace),
             )
-
-        if "yaldabaoth" in self.goal_palace_keys():
-            set_rule(self.get_location(YALDABAOTH_CLEAR_NAME),
-                     lambda state: self._palace_calling_card_met(state, PALACE_BY_KEY["shido"]))
 
         for path_index in self.active_mementos_path_indices():
             if path_index == 0:
@@ -559,18 +578,18 @@ class Persona5RoyalWorld(World):
         for chest in (chest for chest in self.active_chests() if chest["palace"] == "Depths of Mementos"):
             set_rule(
                 self.get_location(chest["name"]),
-                lambda state: self._palace_access_met(state, PALACE_BY_KEY["shido"]),
+                lambda state: self._palace_access_met(state, PALACE_BY_KEY["yaldabaoth"]),
             )
 
         for chest in (chest for chest in self.active_chests() if chest["palace"] == "Qliphoth World"):
             set_rule(
                 self.get_location(chest["name"]),
-                lambda state: self._palace_access_met(state, PALACE_BY_KEY["shido"]),
+                lambda state: self._palace_calling_card_met(state, PALACE_BY_KEY["yaldabaoth"]),
             )
             
         for n in range(1, self.options.shop_item_count.value + 1):
             # Spread purchases across the Palace tiers before goal.
-            tier = 1 + ((n - 1) * (self.palace_access_tiers() - 1) // max(1, self.options.shop_item_count.value - 1))
+            tier = 1 + ((n - 1) * self.palace_access_tiers() // max(1, self.options.shop_item_count.value))
             set_rule(
                 self.get_location(SHOP_LOCATION_NAMES[n]),
                 lambda state, tier=tier: self._palace_progress_met(state, tier),
@@ -588,6 +607,11 @@ class Persona5RoyalWorld(World):
                     PALACE_CLEAR_TOKEN_NAME, self.player, palace_required
                 ))
             )
+            if getattr(self.multiworld, "generation_is_fake", False):
+                palace_complete = all(
+                    self._palace_calling_card_met(state, PALACE_BY_KEY[key])
+                    for key in goal_keys
+                )
             compendium_complete = (
                 not compendium_required
                 or state.has(COMPENDIUM_ENTRY_TOKEN_NAME, self.player, len(PERSONAS))
@@ -600,7 +624,7 @@ class Persona5RoyalWorld(World):
         goal_keys = self.goal_palace_keys()
         total_locations = self.total_location_count()
         return {
-            "client_version": 16,
+            "client_version": 19,
             "active_location_ids": sorted(location.address for location in self.multiworld.get_locations(self.player)),
             "goal_stage": self.goal_stage(),
             "goal_yaldabaoth": "yaldabaoth" in goal_keys,
@@ -639,9 +663,10 @@ class Persona5RoyalWorld(World):
             "mementos_chests_per_path": self.options.mementos_chests_per_path.value,
             "mementos_path_count": len(MEMENTOS_PATHS),
             "mementos_chest_path_ids": [index + 1 for index in self.active_mementos_path_indices()],
-            "depths_access_tier": PALACE_BY_KEY["shido"]["progressive_index"],
+            "depths_access_tier": PALACE_BY_KEY["yaldabaoth"]["progressive_index"],
             "mementos_chests_per_path_max": MEMENTOS_CHESTS_PER_PATH_MAX,
             "mementos_generic_chest_base_id": MEMENTOS_GENERIC_CHEST_BASE_ID,
+            "mementos_generic_chest_extension_base_id": MEMENTOS_GENERIC_CHEST_EXTENSION_BASE_ID,
             "progressive_palace_access": bool(self.options.progressive_palace_access.value),
             "xp_multiplier": self.options.xp_multiplier.value,
             "money_multiplier": self.options.money_multiplier.value,
